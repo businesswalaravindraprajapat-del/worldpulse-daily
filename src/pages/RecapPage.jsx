@@ -77,7 +77,7 @@ export default function RecapPage({ articles, lang, onNavigate }) {
               className="timeline-card"
               onClick={() => onNavigate(`/article/${item.slug}`)}
             >
-              <img src={item.image} alt={item[displayLang].title} loading="lazy" />
+              <img src={item.image} alt={item[displayLang].title} loading="eager" />
               <div className="timeline-content">
                 <div className="meta-row">
                   <span className="cat-tag">{item.category}</span>

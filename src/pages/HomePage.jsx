@@ -151,7 +151,7 @@ export default function HomePage({
                     className="digest-item"
                     onClick={() => onNavigate(`/article/${story.slug}`)}
                   >
-                    <img src={story.image} alt={story[displayLang].title} loading="lazy" />
+                    <img src={story.image} alt={story[displayLang].title} loading="eager" />
                     <div>
                       <div className="meta-row" style={{ fontSize: 11 }}>
                         <span>{story.countryFlag} {story.countryLabel[displayLang]}</span>
@@ -178,11 +178,11 @@ export default function HomePage({
                 {feedStories.map((story, idx) => (
                   <React.Fragment key={story.id}>
                     <article
-                      className="news-card"
+                      className={`news-card ${feedStories.length % 2 === 1 && idx === feedStories.length - 1 ? 'span-wide' : ''}`}
                       onClick={() => onNavigate(`/article/${story.slug}`)}
                     >
                       <div className="card-img-wrap">
-                        <img src={story.image} alt={story[displayLang].title} loading="lazy" />
+                        <img src={story.image} alt={story[displayLang].title} loading="eager" />
                         <span className="media-badge">
                           {story.countryFlag} {story.badge[displayLang]}
                         </span>

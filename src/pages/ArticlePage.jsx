@@ -221,7 +221,7 @@ export default function ArticlePage({ article, allArticles, lang, dualMode, onTo
           {related.map((r) => (
             <article key={r.id} className="news-card" onClick={() => onNavigate(`/article/${r.slug}`)}>
               <div className="card-img-wrap">
-                <img src={r.image} alt={r[displayLang].title} loading="lazy" />
+                <img src={r.image} alt={r[displayLang].title} loading="eager" />
               </div>
               <div className="card-body">
                 <div className="meta-row">
