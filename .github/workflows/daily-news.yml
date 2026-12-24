@@ -1,0 +1,58 @@
+name: Daily WorldPulse News & Deploy
+
+on:
+  schedule:
+    # 08:00 AM IST (02:30 UTC) and 06:00 PM IST (12:30 UTC)
+    - cron: '30 2,12 * * *'
+  workflow_dispatch:
+  push:
+    branches: ['main']
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  publish-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Fetch latest global headlines & generate bilingual posts
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: npm run publish:daily
+
+      - name: Commit newly published news (if changed)
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: |
+          if [ -n "$(git status --porcelain src/data/)" ]; then
+            git config user.name "WorldPulse Daily Bot"
+            git config user.email "bot@worldpulse-daily.local"
+            git add src/data/articles.json src/data/trending.json
+            git commit -m "chore: auto-publish daily global news digest"
+            git push
+          fi
+
+      - name: Build site & generate SEO sitemap/RSS
+        run: npm run build
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+      - name: Deploy to GitHub Pages
+        uses: actions/deploy-pages@v4

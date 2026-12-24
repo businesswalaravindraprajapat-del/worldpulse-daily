@@ -1,0 +1,20 @@
+[
+  {
+    "topic": "Daily Global Morning Briefing",
+    "category": "world",
+    "countryCode": "GLOBAL",
+    "note": "Auto-replaced by live RSS headlines + optional Gemini bilingual rewrite when scripts/fetch-daily-news.mjs runs."
+  },
+  {
+    "topic": "Daily Health & Wellness Watch",
+    "category": "health",
+    "countryCode": "GLOBAL",
+    "note": "Pulls verified WHO / public health advisories and summarizes simply in Hindi & English."
+  },
+  {
+    "topic": "India & Tech Trends Digest",
+    "category": "tech",
+    "countryCode": "IN",
+    "note": "Highlights the biggest viral tech, AI, and space developments searched by Indian & global readers."
+  }
+]

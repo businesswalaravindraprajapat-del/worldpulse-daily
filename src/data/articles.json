@@ -1,0 +1,556 @@
+[
+  {
+    "id": "spacex-starship-flight-16-double-catch",
+    "slug": "spacex-starship-flight-16-double-catch",
+    "date": "2026-12-22",
+    "timeIst": "22:32 UTC+05:30",
+    "category": "tech",
+    "tags": ["viral", "science", "space"],
+    "countryCode": "US",
+    "countryLabel": { "en": "United States", "hi": "अमेरिका" },
+    "countryFlag": "🇺🇸",
+    "badge": { "en": "Trending #1", "hi": "ट्रेंडिंग #1" },
+    "featured": true,
+    "location": { "en": "Starbase, Texas, USA", "hi": "स्टारबेस, टेक्सास, अमेरिका" },
+    "image": "./images/starship_catch.jpg",
+    "imageCaption": {
+      "en": "Illustration representing Starship Flight 16's historic launch tower recovery at Starbase, Texas.",
+      "hi": "स्टारबेस, टेक्सास में स्टारशिप फ़्लाइट 16 की ऐतिहासिक लॉन्च टॉवर रिकवरी का प्रतीकात्मक दृश्य।"
+    },
+    "sourceName": "The Guardian / SpaceX",
+    "sourceUrl": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture",
+    "readTime": "4 min",
+    "keywords": ["SpaceX Starship Flight 16", "first full rocket recovery", "Starlink V3", "Elon Musk", "NASA Artemis III"],
+    "en": {
+      "title": "SpaceX Makes History: Starship Flight 16 Completes First Full Orbital Rocket Recovery",
+      "summary": "After lifting off from Starbase, Texas, SpaceX caught both the Super Heavy V3 booster and the returning Ship 43 spacecraft in giant launch-tower arms — a milestone first in spaceflight history.",
+      "locationDetail": "Starbase Launch Complex, Boca Chica, Texas, United States",
+      "whyItMatters": "Full reusability of both rocket stages could dramatically cut launch costs, accelerate global Starlink coverage, and unlock NASA's upcoming Artemis III lunar missions.",
+      "keyFacts": [
+        "Super Heavy booster B23 was caught by Tower 2 arms ~6.5 minutes after liftoff.",
+        "Ship 43 spent roughly 22.5 hours in orbit, completing 14 laps around Earth.",
+        "Deployed 24 next-generation Starlink V3 satellites before returning through Earth's atmosphere.",
+        "NASA Administrator Jared Isaacman praised the achievement ahead of Florida Starship flights in 2027."
+      ],
+      "body": [
+        "On December 22, 2026, SpaceX achieved what aerospace engineers have called the holy grail of modern rocketry: recovering both stages of an orbital-class rocket intact at its launch pad.",
+        "Flight 16 lifted off from Starbase in Texas using Block 3 vehicles — Super Heavy booster B23 and upper stage Ship 43. Within six and a half minutes, the massive booster descended vertically and settled into the mechanical 'chopstick' arms of the launch tower, even after its flight computer automatically compensated for one shut-down center engine.",
+        "Meanwhile, Ship 43 pushed onward into orbit, deploying 24 Starlink V3 satellites — three equipped with cameras to inspect the heat shield during flight. After passing return safety checkpoints over the Pacific, Ship 43 executed a controlled deorbit burn roughly 22 hours and 32 minutes after launch.",
+        "Roaring back through Earth's atmosphere, the spacecraft lost just two of its roughly 19,000 heat shield tiles before flipping upright and landing directly into the tower arms. NASA Administrator Jared Isaacman, who watched the launch in person, called it 'an extraordinary threshold crossed in space exploration.'"
+      ]
+    },
+    "hi": {
+      "title": "SpaceX ने रचा इतिहास: Starship Flight 16 के दोनों हिस्से पहली बार लॉन्च टॉवर ने सुरक्षित पकड़े",
+      "summary": "टेक्सास के स्टारबेस से उड़ान भरने के बाद SpaceX ने सुपर हेवी बूस्टर और कक्षा से लौटते शिप 43 — दोनों को पहली बार विशाल रोबोटिक आर्म्स से सुरक्षित कैच किया।",
+      "locationDetail": "स्टारबेस लॉन्च कॉम्प्लेक्स, बोका चिका, टेक्सास, अमेरिका",
+      "whyItMatters": "पूरे रॉकेट का दोबारा उपयोग होने से अंतरिक्ष यात्रा का खर्च तेजी से कम होगा, इंटरनेट सैटेलाइट नेटवर्क मजबूत होगा और NASA के चंद्र मिशन (Artemis III) को बड़ी गति मिलेगी।",
+      "keyFacts": [
+        "बूस्टर B23 को लॉन्च के लगभग 6.5 मिनट बाद टॉवर 2 की आर्म्स ने सुरक्षित पकड़ लिया।",
+        "शिप 43 ने करीब 22.5 घंटे अंतरिक्ष में बिताए और पृथ्वी के 14 चक्कर लगाए।",
+        "वापसी से पहले इसने 24 अगली पीढ़ी के Starlink V3 सैटेलाइट कक्षा में स्थापित किए।",
+        "NASA प्रमुख जेरेड आइजैकमैन ने इसे अंतरिक्ष विज्ञान की सबसे बड़ी छलांग बताया।"
+      ],
+      "body": [
+        "22 दिसंबर 2026 को SpaceX ने वह कर दिखाया जिसे अंतरिक्ष विज्ञान में लंबे समय से 'असंभव जैसा' माना जाता था — एक विशाल ऑर्बिटल रॉकेट के दोनों हिस्सों की धरती पर पूरी तरह सुरक्षित वापसी।",
+        "टेक्सास के स्टारबेस से फ़्लाइट 16 ने ब्लॉक-3 के बूस्टर B23 और शिप 43 के साथ उड़ान भरी। लिफ़्टऑफ़ के महज साढ़े छह मिनट बाद बूस्टर वापस लौटा और टॉवर की विशाल यांत्रिक 'चॉपस्टिक' भुजाओं में सटीक ढंग से थम गया।",
+        "दूसरी ओर, शिप 43 पृथ्वी की कक्षा में पहुंचा और 24 Starlink V3 सैटेलाइट छोड़े। करीब 22 घंटे और 32 मिनट बाद सभी सुरक्षा जांच पार करके इसने वायुमंडल में दोबारा प्रवेश किया।",
+        "लगभग 19,000 हीट-शील्ड टाइलों में से केवल दो टाइलें अलग हुईं और यान सुरक्षित रूप से वापस लॉन्च टॉवर की बांहों में उतर गया। यह उपलब्धि भविष्य के चंद्रमा और मंगल अभियानों का रास्ता और करीब ले आई है।"
+      ]
+    }
+  },
+  {
+    "id": "cat-2026-results-india-markets-dec-24",
+    "slug": "cat-2026-results-india-markets-dec-24",
+    "date": "2026-12-24",
+    "timeIst": "08:15 IST",
+    "category": "education",
+    "tags": ["trending", "india", "markets"],
+    "countryCode": "IN",
+    "countryLabel": { "en": "India", "hi": "भारत" },
+    "countryFlag": "🇮🇳",
+    "badge": { "en": "Today · Dec 24", "hi": "आज · 24 दिसंबर" },
+    "featured": false,
+    "location": { "en": "Indore & Mumbai, India", "hi": "इंदौर और मुंबई, भारत" },
+    "image": "./images/india_campus_students.jpg",
+    "imageCaption": {
+      "en": "Indian management aspirants across campuses respond as CAT 2026 results go live ahead of IIM admissions.",
+      "hi": "CAT 2026 के नतीजे जारी होते ही देश भर के MBA अभ्यर्थियों में IIM दाखिलों को लेकर उत्साह।"
+    },
+    "sourceName": "The Indian Express",
+    "sourceUrl": "https://indianexpress.com/article/education/today-news-headlines-for-school-assembly-december-24-2026-lok-sabha-parliament-winter-session-donald-trump-shreyas-iyer-iaf-htt-40-ankur-pakistan-afghanistan-attack-stock-market-sensex-nifty-cat-2026-11017859/",
+    "readTime": "3 min",
+    "keywords": ["CAT 2026 result", "IIM Indore", "MBA admissions India", "Sensex Nifty Dec 24"],
+    "en": {
+      "title": "IIM Indore Releases CAT 2026 Results: Admissions Race Begins Across India's Top B-Schools",
+      "summary": "Candidates can now download their official CAT 2026 scorecards as India's premier management institutes prepare shortlist cutoffs for the 2027 academic session.",
+      "locationDetail": "IIM Indore & Participating Management Institutes across India",
+      "whyItMatters": "CAT determines admission into 21 IIMs and hundreds of top B-schools, making today's release one of India's most-searched education updates.",
+      "keyFacts": [
+        "Results published online by convening institute IIM Indore for CAT 2026.",
+        "Shortlisting for Written Ability Test (WAT) and Personal Interviews (PI) begins immediately.",
+        "Non-IIM partner colleges across Mumbai, Delhi, Bengaluru and Pune also accept CAT 2026 percentiles."
+      ],
+      "body": [
+        "The Indian Institute of Management (IIM) Indore officially released the results for the Common Admission Test (CAT) 2026, triggering a nationwide surge in searches for percentile cutoffs, call predictors, and interview schedules.",
+        "Scorecards are accessible through the official CAT portal using candidate login credentials. Alongside the overall percentile, students can review sectional scores across Verbal Ability & Reading Comprehension, Data Interpretation & Logical Reasoning, and Quantitative Aptitude.",
+        "Over the next two weeks, individual IIM campuses will release their minimum qualifying cutoffs and invite shortlisted applicants to Written Ability Tests and Personal Interviews ahead of final 2027–29 batch offers."
+      ]
+    },
+    "hi": {
+      "title": "IIM इंदौर ने जारी किए CAT 2026 के नतीजे: देश के शीर्ष B-स्कूलों में दाखिले की दौड़ शुरू",
+      "summary": "उम्मीदवार अब अपना स्कोरकार्ड डाउनलोड कर सकते हैं। नतीजे आते ही सभी IIM और शीर्ष मैनेजमेंट कॉलेजों के शॉर्टलिस्ट कटऑफ़ का इंतज़ार तेज हो गया है।",
+      "locationDetail": "IIM इंदौर और देश भर के मैनेजमेंट संस्थान, भारत",
+      "whyItMatters": "देश के 21 IIM और सैकड़ों प्रमुख MBA संस्थानों में प्रवेश CAT के स्कोर पर निर्भर करता है, इसलिए आज यह भारत में सबसे ज़्यादा खोजी जाने वाली ख़बरों में शामिल है।",
+      "keyFacts": [
+        "इस वर्ष CAT 2026 के आयोजनकर्ता संस्थान IIM इंदौर ने नतीजे ऑनलाइन जारी किए।",
+        "अब लिखित परीक्षा (WAT) और पर्सनल इंटरव्यू (PI) के लिए शॉर्टलिस्टिंग शुरू होगी।",
+        "IIM के अलावा दिल्ली, मुंबई, बेंगलुरु और पुणे के बड़े कॉलेज भी इसी स्कोर से प्रवेश देते हैं।"
+      ],
+      "body": [
+        "भारतीय प्रबंधन संस्थान (IIM) इंदौर ने कॉमन एडमिशन टेस्ट (CAT) 2026 के परिणाम आधिकारिक रूप से घोषित कर दिए हैं। परिणाम जारी होते ही छात्र कटऑफ़ और इंटरव्यू शेड्यूल की जानकारी खोजने में जुट गए हैं।",
+        "अभ्यर्थी अपने लॉगिन विवरण के जरिए पोर्टल से स्कोरकार्ड डाउनलोड कर सकते हैं। इसमें कुल पर्सेंटाइल के साथ-साथ तीनों सेक्शन के अलग-अलग अंक भी शामिल हैं।",
+        "आने वाले हफ़्तों में विभिन्न IIM संस्थान 2027–29 सत्र के लिए अपने कॉल लेटर और इंटरव्यू की तिथियां घोषित करेंगे।"
+      ]
+    }
+  },
+  {
+    "id": "global-markets-nvidia-dec-24-2026",
+    "slug": "global-markets-nvidia-dec-24-2026",
+    "date": "2026-12-24",
+    "timeIst": "07:40 IST",
+    "category": "business",
+    "tags": ["markets", "trending", "tech"],
+    "countryCode": "GLOBAL",
+    "countryLabel": { "en": "Global / Asia", "hi": "वैश्विक / एशिया" },
+    "countryFlag": "🌐",
+    "badge": { "en": "Markets · Dec 24", "hi": "बाज़ार · 24 दिसंबर" },
+    "featured": false,
+    "location": { "en": "Tokyo, Hong Kong, New York & Mumbai", "hi": "टोक्यो, हांगकांग, न्यूयॉर्क और मुंबई" },
+    "image": "./images/global_markets_desk.jpg",
+    "imageCaption": {
+      "en": "Asian financial markets open higher on Dec 24 morning as easing crude oil steadies investor sentiment.",
+      "hi": "कच्चे तेल की कीमतों में नरमी और Wall Street की बढ़त के बाद 24 दिसंबर को एशियाई बाज़ारों में सकारात्मक शुरुआत।"
+    },
+    "sourceName": "HDFC Sky / Global Markets",
+    "sourceUrl": "https://hdfcsky.com/news/global-markets-today-december-24-2026-asia-rises-wall-street-gains-on-nvidia-oil-prices-ease-india-sees-cautious-open",
+    "readTime": "3 min",
+    "keywords": ["global stock market Dec 24 2026", "Sensex Nifty today", "Nvidia stock", "oil prices ease"],
+    "en": {
+      "title": "Global Markets Rise Ahead of Christmas Eve as Asia Gains, Oil Eases and India Eyes Cautious Open",
+      "summary": "Asian equities tracked Wall Street's rebound led by semiconductor stocks while softening crude prices gave relief to energy-importing economies including India.",
+      "locationDetail": "Major Exchanges — Tokyo, Hong Kong, Mumbai (NSE/BSE), New York",
+      "whyItMatters": "Easing crude oil prices and steadier global equities affect inflation, fuel costs, tech investments, and year-end portfolio flows worldwide.",
+      "keyFacts": [
+        "Wall Street climbed on fresh institutional buying in Nvidia and AI hardware peers.",
+        "Asian indices traded higher during thin pre-Christmas holiday trading volume.",
+        "Benchmark crude oil slipped slightly, calming inflation concerns for Indian equities."
+      ],
+      "body": [
+        "Heading into the final trading stretch of 2026, global stock markets showed resilience on December 24 as Asian indices edged higher following gains on Wall Street.",
+        "Technology shares drew renewed attention after a volatile week driven by U.S. export-control headlines. Meanwhile, softer crude oil prices provided modest breathing room for emerging Asian markets, especially India.",
+        "Market analysts note that holiday-shortened sessions in the U.S. and Europe mean lower trading volumes, so investors in Mumbai are watching Sensex and Nifty opens cautiously while tracking foreign institutional flows."
+      ]
+    },
+    "hi": {
+      "title": "क्रिसमस ईव से पहले वैश्विक बाज़ारों में बढ़त: एशिया चढ़ा, कच्चा तेल नरम, भारत में सतर्क शुरुआत के संकेत",
+      "summary": "वॉल स्ट्रीट पर सेमीकंडक्टर शेयरों की रिकवरी के बाद एशियाई बाज़ार मजबूत खुले। कच्चे तेल में नरमी से भारत जैसे आयातक देशों को राहत मिली है।",
+      "locationDetail": "टोक्यो, हांगकांग, मुंबई (NSE/BSE) और न्यूयॉर्क बाज़ार",
+      "whyItMatters": "कच्चे तेल के भाव और वैश्विक टेक शेयरों की चाल सीधे महंगाई, निवेश और साल के अंत के पोर्टफ़ोलियो पर असर डालती है।",
+      "keyFacts": [
+        "Nvidia और प्रमुख AI टेक कंपनियों में खरीदारी लौटने से अमेरिकी बाज़ार चढ़े।",
+        "क्रिसमस से पहले कम वॉल्यूम के बावजूद एशियाई शेयर सूचकांक हरे निशान में रहे।",
+        "कच्चे तेल में हल्की गिरावट से भारतीय निवेशकों की चिंता कुछ कम हुई।"
+      ],
+      "body": [
+        "साल 2026 के आख़िरी कारोबारी हफ़्ते में प्रवेश करते हुए 24 दिसंबर की सुबह वैश्विक बाज़ारों ने मजबूती दिखाई। वॉल स्ट्रीट से मिले सकारात्मक संकेतों का असर एशियाई बाज़ारों पर साफ दिखा।",
+        "अमेरिका के नए चिप निर्यात नियमों के बाद आए उतार-चढ़ाव के बीच टेक्नोलॉजी सेक्टर में दोबारा दिलचस्पी लौटती दिखी। वहीं कच्चे तेल की कीमतों में नरमी भारत के लिए राहत भरा संकेत है।",
+        "विश्लेषकों का कहना है कि क्रिसमस अवकाश के कारण अमेरिका और यूरोप में ट्रेडिंग वॉल्यूम कम है, इसलिए भारतीय बाज़ार (Sensex और Nifty) में सधी और सतर्क शुरुआत की उम्मीद है।"
+      ]
+    }
+  },
+  {
+    "id": "delhi-dense-fog-airport-delays-dec-23",
+    "slug": "delhi-dense-fog-airport-delays-dec-23",
+    "date": "2026-12-23",
+    "timeIst": "10:20 IST",
+    "category": "world",
+    "tags": ["india", "viral", "weather"],
+    "countryCode": "IN",
+    "countryLabel": { "en": "India", "hi": "भारत" },
+    "countryFlag": "🇮🇳",
+    "badge": { "en": "Kal · Dec 23", "hi": "कल · 23 दिसंबर" },
+    "featured": false,
+    "location": { "en": "New Delhi, India", "hi": "नई दिल्ली, भारत" },
+    "image": "./images/delhi_fog_airport.jpg",
+    "imageCaption": {
+      "en": "Thick winter fog across northern India reduced runway visibility sharply at Delhi's IGI Airport.",
+      "hi": "उत्तर भारत में घने कोहरे से दिल्ली IGI एयरपोर्ट पर रनवे विजिबिलिटी काफी घट गई।"
+    },
+    "sourceName": "The Hindu",
+    "sourceUrl": "https://www.thehindu.com/news/top-news-of-the-day-december-23-2026/article71848789.ece",
+    "readTime": "3 min",
+    "keywords": ["Delhi fog flights delayed", "IGI Airport Dec 23 2026", "winter weather India"],
+    "en": {
+      "title": "Dense Fog Disrupts Delhi IGI Airport: Over 150 Flights Delayed, 20+ Cancelled",
+      "summary": "Severe winter mist dragged runway visual range down to 75 metres at Indira Gandhi International Airport, stranding passengers inside parked aircraft for hours.",
+      "locationDetail": "Indira Gandhi International (IGI) Airport, New Delhi, India",
+      "whyItMatters": "Peak holiday travel across northern India faces recurring delays, prompting airlines to advise live status checks before heading to terminals.",
+      "keyFacts": [
+        "Runway Visual Range (RVR) dipped as low as 75 metres at peak fog hours.",
+        "Flightradar24 data recorded 150+ delayed flights and over 20 cancellations.",
+        "CAT-III B certified aircraft and crews prioritized for low-visibility landings."
+      ],
+      "body": [
+        "A thick blanket of winter fog engulfed the National Capital Region on December 23, severely disrupting flight schedules at Delhi's Indira Gandhi International (IGI) Airport during one of the busiest travel weeks of the year.",
+        "Visibility dropped sharply in the early hours, with runway visual range touching just 75 metres in some sectors. According to tracking data cited by The Hindu, more than 150 flights suffered delays and over 20 services were cancelled.",
+        "Several travellers reported sitting inside aircraft on the tarmac while waiting for clearance windows. Airlines issued advisories urging passengers to monitor real-time flight alerts and allow extra buffer time for connecting trains and road journeys."
+      ]
+    },
+    "hi": {
+      "title": "घने कोहरे से दिल्ली एयरपोर्ट पर असर: 150 से अधिक उड़ानें लेट, 20 से ज़्यादा रद्द",
+      "summary": "इंदिरा गांधी अंतरराष्ट्रीय एयरपोर्ट पर विजिबिलिटी गिरकर 75 मीटर तक पहुंच गई, जिससे क्रिसमस यात्रा के दौरान हज़ारों यात्री घंटों विमानों के अंदर और टर्मिनल पर फंसे रहे।",
+      "locationDetail": "इंदिरा गांधी अंतरराष्ट्रीय (IGI) एयरपोर्ट, नई दिल्ली, भारत",
+      "whyItMatters": "दिसंबर के पीक ट्रैवल सीजन में उत्तर भारत में कोहरे का सीधा असर घरेलू और अंतरराष्ट्रीय उड़ानों व कनेक्टिंग ट्रेनों पर पड़ रहा है।",
+      "keyFacts": [
+        "रनवे विजिबिलिटी रेंज (RVR) सुबह के वक्त घटकर महज 75 मीटर रह गई।",
+        "Flightradar24 के अनुसार 150 से अधिक उड़ानें देर से चलीं और 20+ सेवाएं रद्द हुईं।",
+        "एयरलाइंस ने यात्रियों से एयरपोर्ट निकलने से पहले लाइव स्टेटस चेक करने की अपील की है।"
+      ],
+      "body": [
+        "23 दिसंबर की सुबह दिल्ली-एनसीआर में छाए घने कोहरे ने इंदिरा गांधी अंतरराष्ट्रीय (IGI) एयरपोर्ट पर हवाई यातायात की रफ्तार थाम दी। साल के अंत की छुट्टियों के चलते एयरपोर्ट पर भारी भीड़ थी।",
+        "कोहरे के कारण कई हिस्सों में रनवे की दृश्यता घटकर केवल 75 मीटर तक पहुंच गई। रिपोर्ट के अनुसार 150 से ज़्यादा उड़ानें देरी से रवाना हुईं या उतरीं, जबकि 20 से अधिक उड़ानें रद्द करनी पड़ीं।",
+        "कई यात्रियों ने सोशल मीडिया पर वीडियो साझा किए कि उन्हें क्लियरेंस के इंतज़ार में लंबे समय तक विमान के भीतर ही बैठना पड़ा। एयरलाइंस ने मौसम सुधरने तक यात्रियों को अतिरिक्त समय लेकर निकलने की सलाह दी है।"
+      ]
+    }
+  },
+  {
+    "id": "clint-eastwood-passes-away-at-96",
+    "slug": "clint-eastwood-passes-away-at-96",
+    "date": "2026-12-23",
+    "timeIst": "18:45 IST",
+    "category": "entertainment",
+    "tags": ["viral", "world", "culture"],
+    "countryCode": "US",
+    "countryLabel": { "en": "United States", "hi": "अमेरिका" },
+    "countryFlag": "🇺🇸",
+    "badge": { "en": "Global Tribute", "hi": "वैश्विक श्रद्धांजलि" },
+    "featured": false,
+    "location": { "en": "California, United States", "hi": "कैलिफ़ोर्निया, अमेरिका" },
+    "image": "./images/hollywood_cinema_tribute.jpg",
+    "imageCaption": {
+      "en": "World cinema mourns the passing of legendary actor and four-time Oscar-winning filmmaker Clint Eastwood at 96.",
+      "hi": "विश्व सिनेमा ने महान अभिनेता और ऑस्कर विजेता निर्देशक क्लिंट ईस्टवुड को 96 वर्ष की उम्र में दी श्रद्धांजलि।"
+    },
+    "sourceName": "The Hindu",
+    "sourceUrl": "https://www.thehindu.com/news/top-news-of-the-day-december-23-2026/article71848789.ece",
+    "readTime": "4 min",
+    "keywords": ["Clint Eastwood death", "Clint Eastwood 96", "Oscar winner", "cinema tribute 2026"],
+    "en": {
+      "title": "Cinema Icon Clint Eastwood Dies at 96: Remembering Seven Decades of Unforgettable Film",
+      "summary": "From classic spaghetti Westerns to Oscar-winning directorial masterpieces, Clint Eastwood shaped global storytelling for more than seventy years.",
+      "locationDetail": "United States (Tributes pouring in worldwide)",
+      "whyItMatters": "Eastwood was one of the last living icons of Hollywood's golden transition from classic studio Westerns to prestige modern filmmaking.",
+      "keyFacts": [
+        "Passed away at age 96 after a landmark seven-decade acting and directing career.",
+        "Won four Academy Awards, including Best Director for Unforgiven and Million Dollar Baby.",
+        "Global fans, filmmakers and festivals are sharing tributes to his iconic roles."
+      ],
+      "body": [
+        "Tributes poured in from filmmakers and movie lovers across every continent on December 23 following the passing of iconic Western actor and Oscar-winning director Clint Eastwood at the age of 96.",
+        "First rising to worldwide fame through Sergio Leone's Dollars Trilogy and later the Dirty Harry series, Eastwood reinvented himself as one of cinema's most respected directors with classics such as Unforgiven, Mystic River, Million Dollar Baby, and Gran Torino.",
+        "Celebrated for his minimalist visual style and razor-sharp pacing, Eastwood continued directing well into his nineties — leaving behind an extraordinary body of work that influenced generations of storytellers around the world."
+      ]
+    },
+    "hi": {
+      "title": "हॉलीवुड के दिग्गज क्लिंट ईस्टवुड का 96 वर्ष की उम्र में निधन: सिनेमा के एक युग का अंत",
+      "summary": "क्लासिक वेस्टर्न फ़िल्मों से लेकर ऑस्कर विजेता निर्देशन तक, सात दशकों से ज़्यादा समय तक विश्व सिनेमा पर राज करने वाले क्लिंट ईस्टवुड को दुनिया भर से श्रद्धांजलि मिल रही है।",
+      "locationDetail": "अमेरिका (दुनिया भर से श्रद्धांजलियां)",
+      "whyItMatters": "क्लिंट ईस्टवुड उन चुनिंदा कलाकारों में थे जिन्होंने अभिनय के साथ-साथ निर्देशन में भी इतिहास रचकर विश्व सिनेमा को नई दिशा दी।",
+      "keyFacts": [
+        "96 वर्ष की आयु में निधन; सात दशक से अधिक लंबा अभिनय व निर्देशन सफ़र।",
+        "'Unforgiven' और 'Million Dollar Baby' सहित चार ऑस्कर पुरस्कार जीते।",
+        "दुनिया भर के फ़िल्मकार और दर्शक उनकी कालजयी फ़िल्मों को याद कर रहे हैं।"
+      ],
+      "body": [
+        "23 दिसंबर को महान अभिनेता और ऑस्कर विजेता निर्देशक क्लिंट ईस्टवुड के 96 वर्ष की उम्र में निधन की ख़बर से विश्व सिनेमा में शोक की लहर दौड़ गई।",
+        "वेस्टर्न फ़िल्मों में अपने यादगार अंदाज़ से दुनिया भर के करोड़ों दर्शकों के दिल जीतने वाले ईस्टवुड ने बाद में निर्देशक के रूप में भी 'अनफ़ॉर्गिवेन', 'मिलियन डॉलर बेबी' और 'मिस्टिक रिवर' जैसी ऐतिहासिक फ़िल्में बनाईं।",
+        "सादगी भरा सशक्त निर्देशन और गहरी कहानियों की वजह से उनकी फ़िल्में आने वाली पीढ़ियों के फ़िल्मकारों के लिए हमेशा प्रेरणा बनी रहेंगी।"
+      ]
+    }
+  },
+  {
+    "id": "kenya-declared-ebola-free-dec-23",
+    "slug": "kenya-declared-ebola-free-dec-23",
+    "date": "2026-12-23",
+    "timeIst": "15:10 IST",
+    "category": "health",
+    "tags": ["health", "world", "positive"],
+    "countryCode": "KE",
+    "countryLabel": { "en": "Kenya", "hi": "केन्या" },
+    "countryFlag": "🇰🇪",
+    "badge": { "en": "Health Milestone", "hi": "स्वास्थ्य उपलब्धि" },
+    "featured": false,
+    "location": { "en": "Nairobi, Kenya", "hi": "नैरोबी, केन्या" },
+    "image": "./images/kenya_health_recovery.jpg",
+    "imageCaption": {
+      "en": "Health teams in Kenya celebrated completing the mandatory 42-day zero-transmission countdown.",
+      "hi": "केन्या में स्वास्थ्य कर्मियों ने अनिवार्य 42 दिन की निगरानी पूरी कर देश को इबोला-मुक्त घोषित किया।"
+    },
+    "sourceName": "NaTHNaC / TravelHealthPro",
+    "sourceUrl": "https://travelhealthpro.org.uk/outbreaks",
+    "readTime": "3 min",
+    "keywords": ["Kenya Ebola free", "December 23 2026 health news", "Africa public health"],
+    "en": {
+      "title": "Good Health News: Kenya Officially Declared Free of Ebola Bundibugyo Virus",
+      "summary": "Following a successful 42-day countdown with zero new cases since November 12, Kenya's Ministry of Health declared the country free of the Ebola Bundibugyo outbreak.",
+      "locationDetail": "Nairobi & National Health Surveillance Network, Kenya",
+      "whyItMatters": "Rapid containment and cross-border surveillance demonstrate how coordinated healthcare teams can stop dangerous viral outbreaks before wider spread.",
+      "keyFacts": [
+        "Mandatory 42-day incubation countdown began on November 12, 2026.",
+        "Kenya's Ministry of Health confirmed zero new infections throughout the period.",
+        "Surveillance remains heightened while neighboring regional response continues in DRC."
+      ],
+      "body": [
+        "In a welcome global health milestone on December 23, Kenya's Ministry of Health officially declared the nation free of the Ebola Bundibugyo virus.",
+        "According to public health tracking published by NaTHNaC, the declaration followed the successful completion of the World Health Organization's standard 42-day countdown — equivalent to two full incubation cycles — starting from November 12 with no newly recorded transmission.",
+        "Health authorities thanked frontline clinicians, contact tracers, and community leaders for rapid reporting, while noting that border screening and laboratory readiness remain active as regional teams continue responding to cases in the Democratic Republic of Congo."
+      ]
+    },
+    "hi": {
+      "title": "बड़ी राहत की ख़बर: केन्या आधिकारिक रूप से इबोला (Bundibugyo वायरस) मुक्त घोषित",
+      "summary": "12 नवंबर के बाद लगातार 42 दिनों तक एक भी नया मामला सामने न आने पर केन्या के स्वास्थ्य मंत्रालय ने देश को इबोला-मुक्त घोषित कर दिया है।",
+      "locationDetail": "नैरोबी और राष्ट्रीय स्वास्थ्य निगरानी नेटवर्क, केन्या",
+      "whyItMatters": "यह सफलता साबित करती है कि समय रहते जांच, जागरूकता और तेज़ मेडिकल रिस्पॉन्स से गंभीर संक्रामक रोगों को भी पूरी तरह रोका जा सकता है।",
+      "keyFacts": [
+        "WHO मानकों के अनुसार 42 दिनों की निगरानी अवधि 12 नवंबर 2026 से शुरू हुई थी।",
+        "पूरी अवधि के दौरान केन्या में संक्रमण का कोई नया केस दर्ज नहीं हुआ।",
+        "पड़ोसी DRC में जारी हालात को देखते हुए सीमाओं पर सतर्कता अभी जारी रहेगी।"
+      ],
+      "body": [
+        "वैश्विक स्वास्थ्य के मोर्चे पर 23 दिसंबर को एक बेहद सकारात्मक ख़बर आई। केन्या के स्वास्थ्य मंत्रालय ने आधिकारिक घोषणा कर देश को इबोला बुंडीबुग्यो वायरस से मुक्त बताया।",
+        "अंतरराष्ट्रीय ट्रैवल हेल्थ पोर्टल NaTHNaC के अनुसार, 12 नवंबर से शुरू हुई अनिवार्य 42 दिन की काउंटडाउन अवधि बिना किसी नए संक्रमण के सफलतापूर्वक पूरी हो गई।",
+        "स्वास्थ्य अधिकारियों ने फ़्रंटलाइन डॉक्टरों और स्थानीय समुदायों की सराहना की है। हालांकि, क्षेत्रीय सुरक्षा के लिए सीमा जांच और लैब निगरानी जारी रखी जाएगी।"
+      ]
+    }
+  },
+  {
+    "id": "avengers-doomsday-1-billion-global-box-office",
+    "slug": "avengers-doomsday-1-billion-global-box-office",
+    "date": "2026-12-22",
+    "timeIst": "20:05 IST",
+    "category": "entertainment",
+    "tags": ["viral", "trending", "india"],
+    "countryCode": "GLOBAL",
+    "countryLabel": { "en": "Global & India", "hi": "वैश्विक और भारत" },
+    "countryFlag": "🌍",
+    "badge": { "en": "Box Office Viral", "hi": "बॉक्स ऑफ़िस वायरल" },
+    "featured": false,
+    "location": { "en": "Global Cinemas & India", "hi": "दुनिया भर के सिनेमाघर और भारत" },
+    "image": "./images/cinema_blockbuster_global.jpg",
+    "imageCaption": {
+      "en": "Packed multiplex audiences worldwide propelled Avengers: Doomsday past the $1 billion milestone in six days.",
+      "hi": "दुनिया भर के सिनेमाघरों में भारी भीड़ ने Avengers: Doomsday को सिर्फ़ 6 दिन में 1 अरब डॉलर पार पहुंचा दिया।"
+    },
+    "sourceName": "The Walt Disney Company / Sacnilk",
+    "sourceUrl": "https://thewaltdisneycompany.com/news/avengers-doomsday-one-billion-global-box-office/",
+    "readTime": "3 min",
+    "keywords": ["Avengers Doomsday box office", "1 billion dollars", "India collection 418 crore", "Russo Brothers"],
+    "en": {
+      "title": "Avengers: Doomsday Crosses $1 Billion Globally in Just 6 Days; Sets All-Time Record in India",
+      "summary": "Despite mixed critic reviews, massive fan turnout pushed Marvel's event blockbuster past $1 billion worldwide and delivered the biggest English first week ever in India.",
+      "locationDetail": "Theatres Worldwide — USA, India, Philippines, Europe & Latin America",
+      "whyItMatters": "The historic opening underscores how major theatrical event movies continue to pull record global crowds during the holiday window.",
+      "keyFacts": [
+        "Surpassed $1 billion worldwide in just six days, ranking among 2026's biggest hits.",
+        "Recorded the biggest Monday single-day gross in U.S. box office history.",
+        "In India, earned ₹235.75 Cr net in English alone during Week 1 (₹418.95 Cr India total net after 7 days)."
+      ],
+      "body": [
+        "Marvel Studios' Avengers: Doomsday officially smashed past the $1 billion global box office mark in just six days on December 22, according to The Walt Disney Company.",
+        "Directed by Joe and Anthony Russo, the film became the sixth movie of 2026 to hit ten figures worldwide and marked the #1 biggest Monday ever at the United States box office.",
+        "In India, trade tracker Sacnilk confirmed that the film set three box office records on Day 7 — including the biggest first week ever for an English-language release at ₹235.75 crore net, lifting its combined India net total to ₹418.95 crore across dubbed and original formats."
+      ]
+    },
+    "hi": {
+      "title": "Avengers: Doomsday ने महज 6 दिनों में पार किया 1 अरब डॉलर: भारत में इंग्लिश फ़िल्म का अब तक का सबसे बड़ा रिकॉर्ड",
+      "summary": "समीक्षकों की मिली-जुली राय के बावजूद दर्शकों के जबरदस्त क्रेज़ ने मार्वल की इस फ़िल्म को दुनिया भर में ऐतिहासिक कमाई दिलाई है।",
+      "locationDetail": "भारत, अमेरिका, यूरोप, फ़िलीपींस समेत दुनिया भर के सिनेमाघर",
+      "whyItMatters": "यह कमाई दिखाती है कि बड़े पैमाने पर बनी इवेंट फ़िल्में आज भी छुट्टियों के सीज़न में दर्शकों को बड़ी संख्या में सिनेमाघरों तक खींचती हैं।",
+      "keyFacts": [
+        "सिर्फ़ 6 दिनों में वैश्विक बॉक्स ऑफ़िस पर $1 बिलियन (₹8,000+ करोड़) के पार।",
+        "अमेरिकी बॉक्स ऑफ़िस इतिहास का सबसे बड़ा 'मंडे' कलेक्शन दर्ज किया।",
+        "भारत में 7 दिनों में ₹418.95 करोड़ नेट कमाई; इंग्लिश वर्ज़न से ₹235.75 करोड़ का रिकॉर्ड।"
+      ],
+      "body": [
+        "वॉल्ट डिज़्नी कंपनी के मुताबिक, मार्वल स्टूडियोज़ की मेगा-रिलीज़ 'Avengers: Doomsday' ने 22 दिसंबर को महज 6 दिनों के भीतर दुनिया भर में 1 अरब डॉलर का आंकड़ा पार कर लिया।",
+        "रूसो ब्रदर्स के निर्देशन में बनी यह फ़िल्म 2026 की सबसे बड़ी ग्लोबल हिट्स में शुमार हो गई है और अमेरिका में अब तक के सबसे बड़े सोमवार कलेक्शन का रिकॉर्ड भी अपने नाम कर चुकी है।",
+        "ट्रेड ट्रैकर Sacnilk के अनुसार भारत में इसने 7 दिनों में कुल ₹418.95 करोड़ नेट कमाए, जिसमें अकेले इंग्लिश वर्ज़न का ₹235.75 करोड़ का पहला हफ़्ता अब तक का सर्वकालिक रिकॉर्ड है।"
+      ]
+    }
+  },
+  {
+    "id": "us-china-ai-chip-export-controls-dec-22",
+    "slug": "us-china-ai-chip-export-controls-dec-22",
+    "date": "2026-12-22",
+    "timeIst": "16:30 IST",
+    "category": "business",
+    "tags": ["tech", "world", "trending"],
+    "countryCode": "US",
+    "countryLabel": { "en": "USA & China", "hi": "अमेरिका और चीन" },
+    "countryFlag": "🇺🇸",
+    "badge": { "en": "Tech Policy", "hi": "टेक नीति" },
+    "featured": false,
+    "location": { "en": "Washington, D.C. & Beijing", "hi": "वॉशिंगटन डीसी और बीजिंग" },
+    "image": "./images/ai_chip_global.jpg",
+    "imageCaption": {
+      "en": "Advanced AI semiconductor wafers sit at the center of intensifying U.S.–China technology export rules.",
+      "hi": "अमेरिका और चीन के बीच सख़्त होते तकनीकी नियमों के केंद्र में एडवांस AI सेमीकंडक्टर चिप्स।"
+    },
+    "sourceName": "The Hindu",
+    "sourceUrl": "https://www.thehindu.com/news/top-news-of-the-day-december-22-2026/article71844902.ece",
+    "readTime": "4 min",
+    "keywords": ["US China AI chip export controls", "semiconductor bill 2026", "AI hardware"],
+    "en": {
+      "title": "U.S. Lawmakers Pass Tighter AI Chip Export Controls; Beijing Warns of 'Resolute Measures'",
+      "summary": "A major bipartisan semiconductor export bill aimed at advanced AI chips cleared U.S. lawmakers unanimously, triggering sharp diplomatic pushback from Beijing.",
+      "locationDetail": "Washington, D.C., United States & Beijing, China",
+      "whyItMatters": "Stricter export curbs reshape global AI data center supply chains, chip pricing, and technology manufacturing strategies across Asia and India.",
+      "keyFacts": [
+        "Bill targets loopholes restricting exports of high-end AI semiconductor chips to China.",
+        "Passed unanimously following heightened scrutiny around semiconductor supply compliance.",
+        "Beijing vowed 'resolute measures' if the proposed rules are signed into law."
+      ],
+      "body": [
+        "Global technology policy saw a sharp escalation on December 22 after U.S. lawmakers unanimously approved legislation tightening export restrictions on advanced semiconductor chips critical to artificial intelligence.",
+        "According to international reports, the bill seeks to close regulatory gaps around high-performance accelerators and cross-border reselling networks, intensifying scrutiny on leading AI hardware makers.",
+        "Beijing swiftly criticized the vote, promising 'resolute measures' to defend domestic chipmakers if the bill becomes law. Supply-chain analysts say the shift could accelerate diversification toward manufacturing hubs in India, Southeast Asia, and Europe."
+      ]
+    },
+    "hi": {
+      "title": "अमेरिका में AI चिप निर्यात पर सख़्त बिल सर्वसम्मति से पास, चीन ने दी 'कड़े कदम' की चेतावनी",
+      "summary": "एडवांस AI सेमीकंडक्टर चिप्स के चीन निर्यात पर और कड़े प्रतिबंध लगाने वाला बड़ा बिल अमेरिकी सांसदों ने पास कर दिया है, जिससे ग्लोबल टेक सप्लाई चेन में हलचल बढ़ गई है।",
+      "locationDetail": "वॉशिंगटन डीसी, अमेरिका और बीजिंग, चीन",
+      "whyItMatters": "चिप निर्यात पर नए नियम दुनिया भर में AI डेटा सेंटर की लागत, सेमीकंडक्टर कीमतों और भारत जैसे देशों में मैन्युफैक्चरिंग के मौकों को सीधे प्रभावित करेंगे।",
+      "keyFacts": [
+        "यह बिल उच्च क्षमता वाले AI चिप्स की सप्लाई और री-एक्सपोर्ट की खामियों को बंद करता है।",
+        "सेमीकंडक्टर सुरक्षा पर बढ़ती चिंता के बीच सांसदों ने इसे सर्वसम्मति से पारित किया।",
+        "चीन ने चेतावनी दी है कि कानून बनने पर वह अपनी कंपनियों के हित में कड़े कदम उठाएगा।"
+      ],
+      "body": [
+        "22 दिसंबर को वैश्विक टेक्नोलॉजी राजनीति में बड़ा मोड़ आया जब अमेरिकी सांसदों ने आर्टिफिशियल इंटेलिजेंस के लिए अहम एडवांस चिप्स के निर्यात पर और कड़े नियम लगाने वाले बिल को सर्वसम्मति से पास कर दिया।",
+        "अंतरराष्ट्रीय रिपोर्टों के मुताबिक, इस कानून का उद्देश्य मौजूदा नियमों में बची कमियों को खत्म करना है ताकि प्रतिबंधित चिप्स किसी तीसरे रास्ते से न पहुंच सकें।",
+        "चीन ने इस कदम पर तीखी प्रतिक्रिया देते हुए कहा कि यदि यह कानून लागू हुआ तो वह 'कड़े जवाबी कदम' उठाएगा। विशेषज्ञों का मानना है कि इससे भविष्य में चिप उत्पादन का विस्तार भारत और यूरोप जैसे बाज़ारों में तेज हो सकता है।"
+      ]
+    }
+  },
+  {
+    "id": "india-beats-sri-lanka-1st-t20i-rajkot",
+    "slug": "india-beats-sri-lanka-1st-t20i-rajkot",
+    "date": "2026-12-22",
+    "timeIst": "22:55 IST",
+    "category": "sports",
+    "tags": ["india", "viral", "cricket"],
+    "countryCode": "IN",
+    "countryLabel": { "en": "India", "hi": "भारत" },
+    "countryFlag": "🇮🇳",
+    "badge": { "en": "Sports · Dec 22", "hi": "खेल · 22 दिसंबर" },
+    "featured": false,
+    "location": { "en": "Rajkot, Gujarat, India", "hi": "राजकोट, गुजरात, भारत" },
+    "image": "./images/cricket_rajkot_night.jpg",
+    "imageCaption": {
+      "en": "Packed floodlit stadium atmosphere as India defeated Sri Lanka by 5 wickets in the opening T20I in Rajkot.",
+      "hi": "राजकोट के खचाखच भरे स्टेडियम में दूधिया रोशनी के बीच भारत ने श्रीलंका को पहले T20I में 5 विकेट से हराया।"
+    },
+    "sourceName": "The Indian Express",
+    "sourceUrl": "https://indianexpress.com/article/education/today-news-headlines-for-school-assembly-december-23-2026-11016340/",
+    "readTime": "3 min",
+    "keywords": ["India vs Sri Lanka 1st T20I", "Rajkot cricket Dec 22 2026", "Shreyas Iyer captain"],
+    "en": {
+      "title": "India Beats Sri Lanka by 5 Wickets in 1st T20I at Rajkot, Takes 1-0 Series Lead",
+      "summary": "Under skipper Shreyas Iyer, India produced a disciplined chase at Niranjan Shah Stadium in Rajkot to open the three-match T20I series with a confident win.",
+      "locationDetail": "Niranjan Shah Stadium, Rajkot, Gujarat, India",
+      "whyItMatters": "A strong opening win gives India early momentum in the year-end bilateral white-ball series.",
+      "keyFacts": [
+        "Match played under lights at Niranjan Shah Stadium, Rajkot on December 22, 2026.",
+        "India won by 5 wickets to lead the three-match T20I series 1-0.",
+        "Captain Shreyas Iyer anchored India's calm pursuit on a lively home surface."
+      ],
+      "body": [
+        "Team India opened its three-match T20I series against Sri Lanka in style on December 22, securing a 5-wicket victory at Niranjan Shah Stadium in Rajkot.",
+        "Guided by captain Shreyas Iyer, the hosts maintained tight control during the middle overs before chasing down the target comfortably in front of a lively, packed Gujarat crowd.",
+        "With a 1-0 lead in the bag, India now heads into the second T20I aiming to seal the bilateral series before year-end."
+      ]
+    },
+    "hi": {
+      "title": "राजकोट T20I: भारत ने श्रीलंका को 5 विकेट से हराकर सीरीज़ में बनाई 1-0 की बढ़त",
+      "summary": "कप्तान श्रेयस अय्यर की अगुवाई में टीम इंडिया ने निरंजन शाह स्टेडियम में शानदार प्रदर्शन करते हुए तीन मैचों की सीरीज़ का पहला मुक़ाबला जीत लिया।",
+      "locationDetail": "निरंजन शाह स्टेडियम, राजकोट, गुजरात, भारत",
+      "whyItMatters": "साल के आख़िर में हो रही इस द्विपक्षीय सीरीज़ में जीत के साथ शुरुआत करने से भारतीय टीम का मनोबल बढ़ा है।",
+      "keyFacts": [
+        "22 दिसंबर 2026 की रात राजकोट के निरंजन शाह स्टेडियम में खेला गया पहला T20I।",
+        "भारत ने 5 विकेट से जीत दर्ज कर तीन मैचों की सीरीज़ में 1-0 की बढ़त ली।",
+        "घरेलू दर्शकों के जबरदस्त समर्थन के बीच भारत ने लक्ष्य को सधे अंदाज़ में हासिल किया।"
+      ],
+      "body": [
+        "भारतीय पुरुष क्रिकेट टीम ने 22 दिसंबर को राजकोट में श्रीलंका के खिलाफ़ खेले गए पहले T20 अंतरराष्ट्रीय मैच में 5 विकेट से शानदार जीत दर्ज की।",
+        "कप्तान श्रेयस अय्यर के नेतृत्व में टीम ने पहले गेंद से कसावट दिखाई और फिर घरेलू मैदान पर संयमित बल्लेबाज़ी करते हुए लक्ष्य हासिल कर लिया।",
+        "इस जीत के साथ भारत तीन मैचों की सीरीज़ में 1-0 से आगे हो गया है और अब दूसरे मुक़ाबले में सीरीज़ अपने नाम करने उतरेगा।"
+      ]
+    }
+  },
+  {
+    "id": "who-investigates-mers-cases-china-dec-2026",
+    "slug": "who-investigates-mers-cases-china-dec-2026",
+    "date": "2026-12-22",
+    "timeIst": "12:15 IST",
+    "category": "health",
+    "tags": ["health", "world", "science"],
+    "countryCode": "CN",
+    "countryLabel": { "en": "China", "hi": "चीन" },
+    "countryFlag": "🇨🇳",
+    "badge": { "en": "WHO Watch", "hi": "WHO निगरानी" },
+    "featured": false,
+    "location": { "en": "Urumqi, Xinjiang, China", "hi": "उरुमकी, शिनजियांग, चीन" },
+    "image": "./images/health_who_lab.jpg",
+    "imageCaption": {
+      "en": "Global public health researchers are monitoring contact-tracing updates after three confirmed MERS-CoV cases in Urumqi.",
+      "hi": "उरुमकी में MERS-CoV के तीन मामलों की पुष्टि के बाद वैश्विक स्वास्थ्य वैज्ञानिक कॉन्टैक्ट ट्रेसिंग पर नज़र रखे हुए हैं।"
+    },
+    "sourceName": "WHO / LSHTM",
+    "sourceUrl": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638",
+    "readTime": "4 min",
+    "keywords": ["WHO MERS China 2026", "Urumqi health update", "MERS-CoV investigation"],
+    "en": {
+      "title": "Health Watch: WHO Investigates 3 Unexplained MERS-CoV Cases in Urumqi, China",
+      "summary": "Public health agencies are reviewing 367 traced contacts after China reported three confirmed MERS cases — including one death — with no reported travel or camel exposure.",
+      "locationDetail": "Urumqi, Xinjiang Uygur Autonomous Region, China",
+      "whyItMatters": "Understanding the origin of unexplained respiratory infections helps WHO and national hospitals stay prepared with accurate diagnostic guidance without panic.",
+      "keyFacts": [
+        "China notified WHO of 3 lab-confirmed MERS-CoV cases, including 1 fatality, in Urumqi.",
+        "367 total contacts were identified and monitored, including 124 close contacts.",
+        "None of the three patients reported recent international travel or direct contact with camels."
+      ],
+      "body": [
+        "Global virologists are closely following a World Health Organization (WHO) investigation after Chinese authorities notified the agency of three laboratory-confirmed cases of Middle East Respiratory Syndrome coronavirus (MERS-CoV) in Urumqi, Xinjiang.",
+        "According to briefings reviewed by the London School of Hygiene & Tropical Medicine (LSHTM) on December 22, one patient died and health officials identified 367 contacts — including 124 close contacts — for careful medical observation.",
+        "Researchers are focused on finding the exact source of infection because none of the patients reported recent travel outside Urumqi or exposure to camels, the virus's known animal reservoir. WHO continues to assess the risk carefully and encourages transparent scientific updates."
+      ]
+    },
+    "hi": {
+      "title": "स्वास्थ्य अलर्ट: चीन के उरुमकी में MERS-CoV के 3 रहस्यमयी मामलों की जांच में जुटा WHO",
+      "summary": "बिना किसी यात्रा या ऊंट के संपर्क इतिहास के तीन पुष्ट मामले (1 मौत) सामने आने के बाद 367 संपर्कों की निगरानी की जा रही है।",
+      "locationDetail": "उरुमकी, शिनजियांग प्रांत, चीन",
+      "whyItMatters": "किसी भी अनजान श्वसन संक्रमण के स्रोत का समय पर पता चलने से दुनिया भर के अस्पतालों को सही जांच और बचाव की तैयारी में मदद मिलती है।",
+      "keyFacts": [
+        "चीन ने उरुमकी में लैब-पुष्ट 3 MERS-CoV मामलों (जिनमें 1 की मृत्यु हुई) की सूचना WHO को दी।",
+        "स्वास्थ्य विभाग ने कुल 367 संपर्कों की पहचान की, जिनमें 124 करीबी संपर्क हैं।",
+        "तीनों मरीज़ों का हालिया विदेश यात्रा या ऊंटों के संपर्क का कोई इतिहास नहीं मिला।"
+      ],
+      "body": [
+        "विश्व स्वास्थ्य संगठन (WHO) चीन के शिनजियांग प्रांत के उरुमकी शहर में सामने आए MERS-CoV के तीन पुष्ट मामलों की वैज्ञानिक जांच कर रहा है।",
+        "22 दिसंबर को LSHTM विशेषज्ञों की समीक्षा के अनुसार, एक मरीज़ की मौत के बाद स्थानीय स्वास्थ्य अधिकारियों ने 367 संपर्कों — जिनमें 124 करीबी संपर्क और 81 स्वास्थ्य कर्मी शामिल हैं — की निगरानी शुरू कर दी है।",
+        "चूंकि इन मरीज़ों का हाल में उरुमकी से बाहर यात्रा या ऊंटों के संपर्क का इतिहास नहीं था, इसलिए वैज्ञानिक संक्रमण के असली स्रोत का पता लगाने पर ध्यान केंद्रित कर रहे हैं।"
+      ]
+    }
+  }
+]
