@@ -84,6 +84,7 @@ export function detectRegionAndLanguage() {
 export const UI_TEXT = {
   en: {
     navHome: 'Headlines',
+    navExams: 'Exams & Results',
     navRecap: 'Kal Kya Bita',
     navAdvertise: 'Advertise',
     navStudio: 'CEO Studio',
@@ -115,6 +116,7 @@ export const UI_TEXT = {
   },
   hi: {
     navHome: 'ताज़ा ख़बरें',
+    navExams: 'परीक्षा & रिज़ल्ट',
     navRecap: 'कल क्या बीता',
     navAdvertise: 'विज्ञापन दें',
     navStudio: 'CEO स्टूडियो',

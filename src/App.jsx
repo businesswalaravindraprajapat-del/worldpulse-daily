@@ -10,6 +10,7 @@ import ArticlePage from './pages/ArticlePage.jsx';
 import RecapPage from './pages/RecapPage.jsx';
 import AdvertisePage from './pages/AdvertisePage.jsx';
 import StudioPage from './pages/StudioPage.jsx';
+import ExamsPage from './pages/ExamsPage.jsx';
 
 function parseRoute() {
   const hash = window.location.hash.replace(/^#/, '') || '/';
@@ -154,6 +155,14 @@ export default function App() {
             onToggleDual={() => setDualMode((d) => !d)}
             onNavigate={navigate}
           />
+        ) : route === '/exams' ? (
+          <ExamsPage
+            lang={lang}
+            dualMode={dualMode}
+            country={country}
+            onCountryChange={setCountry}
+            onNavigate={navigate}
+          />
         ) : route === '/recap' ? (
           <RecapPage articles={articles} lang={lang} onNavigate={navigate} />
         ) : route === '/advertise' ? (
@@ -194,6 +203,7 @@ export default function App() {
               </h4>
               <div style={{ display: 'flex', flexDirection: 'column', gap: 6, fontSize: 13.5, color: 'var(--ink-muted)' }}>
                 <a href="#/" onClick={(e) => { e.preventDefault(); navigate('/'); }}>{ui.navHome}</a>
+                <a href="#/exams" onClick={(e) => { e.preventDefault(); navigate('/exams'); }}>{ui.navExams}</a>
                 <a href="#/recap" onClick={(e) => { e.preventDefault(); navigate('/recap'); }}>{ui.navRecap}</a>
                 <a href="#/advertise" onClick={(e) => { e.preventDefault(); navigate('/advertise'); }}>{ui.navAdvertise}</a>
                 <a href="#/studio" onClick={(e) => { e.preventDefault(); navigate('/studio'); }}>{ui.navStudio}</a>

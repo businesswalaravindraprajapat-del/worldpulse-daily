@@ -21,6 +21,7 @@ function escapeXml(str = '') {
 // 1. sitemap.xml
 const staticRoutes = [
   { loc: `${baseUrl}/`, lastmod: today, priority: '1.0' },
+  { loc: `${baseUrl}/#/exams`, lastmod: today, priority: '0.95' },
   { loc: `${baseUrl}/#/recap`, lastmod: today, priority: '0.9' },
   { loc: `${baseUrl}/#/advertise`, lastmod: today, priority: '0.6' }
 ];

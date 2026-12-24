@@ -1,7 +1,8 @@
 import React from 'react';
-import { MapPin, TrendingUp, Flame, Clock, Bot, CalendarDays } from 'lucide-react';
+import { MapPin, TrendingUp, Flame, Clock, Bot, CalendarDays, GraduationCap, ExternalLink } from 'lucide-react';
 import { COUNTRIES, CATEGORIES, getUi, formatReadableDate } from '../lib/i18n.js';
 import trendingData from '../data/trending.json';
+import examsData from '../data/exams.json';
 import { SITE_CONFIG } from '../config/site.js';
 import AdSlot from '../components/AdSlot.jsx';
 
@@ -163,6 +164,62 @@ export default function HomePage({
                   </div>
                 ))}
               </aside>
+            </section>
+          )}
+
+          {/* Trending Exam Alerts Spotlight (Result / Admit Card / City Slip) */}
+          {(country === 'ALL' || country === 'IN' || country === 'GLOBAL') && (
+            <section className="exam-spotlight" aria-label="Trending Exam Alerts">
+              <div className="exam-spotlight-head">
+                <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+                  <GraduationCap size={20} color="var(--accent)" />
+                  <strong style={{ fontFamily: 'var(--font-serif)', fontSize: 20 }}>
+                    {displayLang === 'hi' ? 'ट्रेंडिंग परीक्षा अपडेट — रिज़ल्ट, एडमिट कार्ड & सिटी स्लिप' : 'Trending Exam Alerts — Results, Admit Cards & City Slips'}
+                  </strong>
+                </div>
+                <button
+                  type="button"
+                  className="secondary-btn"
+                  style={{ padding: '6px 12px', fontSize: 12.5 }}
+                  onClick={() => onNavigate('/exams')}
+                >
+                  {displayLang === 'hi' ? 'सभी परीक्षाएं, PDF और मॉक टेस्ट →' : 'All Exams, PYQ PDFs & Mock Tests →'}
+                </button>
+              </div>
+              <div className="exam-spotlight-row">
+                {examsData
+                  .filter((e) => e.trending)
+                  .slice(0, 3)
+                  .map((exam) => (
+                    <div key={exam.id} className="exam-mini">
+                      <div className="meta-row" style={{ justifyContent: 'space-between' }}>
+                        <span className={`exam-status ${exam.status}`}>
+                          <Flame size={10} /> {exam.badge[displayLang]}
+                        </span>
+                        <span className="exam-level-tag">{exam.level}</span>
+                      </div>
+                      <strong style={{ fontFamily: 'var(--font-serif)', fontSize: 16 }}>{exam.shortName}</strong>
+                      <span style={{ fontSize: 12.5, color: 'var(--ink-muted)' }}>{exam.authority[displayLang]} · {exam.category}</span>
+                      <div style={{ display: 'flex', gap: 8, marginTop: 'auto', paddingTop: 4, flexWrap: 'wrap' }}>
+                        <a
+                          href={exam.status === 'result_out' ? exam.links.resultUrl : exam.status === 'city_slip' ? (exam.links.citySlipUrl || exam.links.officialUrl) : exam.links.admitCardUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="exam-link-btn primary"
+                        >
+                          {exam.status === 'result_out'
+                            ? (displayLang === 'hi' ? 'रिज़ल्ट देखें' : 'Check Result')
+                            : exam.status === 'city_slip'
+                              ? (displayLang === 'hi' ? 'सिटी स्लिप' : 'City Slip')
+                              : (displayLang === 'hi' ? 'एडमिट कार्ड' : 'Admit Card')} <ExternalLink size={11} />
+                        </a>
+                        <button type="button" className="exam-link-btn" onClick={() => onNavigate('/exams')}>
+                          {displayLang === 'hi' ? 'पूरी जानकारी' : 'Details'}
+                        </button>
+                      </div>
+                    </div>
+                  ))}
+              </div>
             </section>
           )}
 

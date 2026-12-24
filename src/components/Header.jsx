@@ -1,5 +1,5 @@
 import React from 'react';
-import { Globe, Search, Sun, Moon, CalendarDays, Megaphone, SlidersHorizontal, Newspaper, User } from 'lucide-react';
+import { Globe, Search, Sun, Moon, CalendarDays, Megaphone, SlidersHorizontal, Newspaper, User, GraduationCap } from 'lucide-react';
 import { SITE_CONFIG } from '../config/site.js';
 import { LANGUAGES, getUi } from '../lib/i18n.js';
 
@@ -137,6 +137,13 @@ export default function Header({
                 onClick={() => onNavigate('/')}
               >
                 <Newspaper size={15} /> {ui.navHome}
+              </button>
+              <button
+                type="button"
+                className={`nav-link ${route === '/exams' ? 'active' : ''}`}
+                onClick={() => onNavigate('/exams')}
+              >
+                <GraduationCap size={15} /> {ui.navExams}
               </button>
               <button
                 type="button"

@@ -1058,15 +1058,218 @@ body { top: 0 !important; }
   color: var(--ink-muted);
 }
 
+/* Exam Hub & Mock Test Runner */
+.exam-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 14px;
+}
+.exam-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.16s, box-shadow 0.16s;
+}
+.exam-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+.exam-card.trending { border-color: rgba(185, 28, 28, 0.45); border-top: 3px solid var(--accent); }
+.exam-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.exam-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 10.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 3px 9px;
+  border-radius: 99px;
+  background: var(--surface-alt);
+  color: var(--ink-muted);
+}
+.exam-status.result_out { background: var(--green-soft); color: var(--green); }
+.exam-status.admit_card { background: var(--blue-soft); color: var(--blue); }
+.exam-status.city_slip { background: #fef3c7; color: #92400e; }
+.exam-level-tag {
+  font-size: 10.5px;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 99px;
+  border: 1px solid var(--border);
+  color: var(--ink-muted);
+}
+.exam-title {
+  margin: 2px 0 0;
+  font-family: var(--font-serif);
+  font-size: 20px;
+  line-height: 1.25;
+}
+.exam-desc { margin: 0; font-size: 14px; color: var(--ink-muted); }
+.exam-meta-strip {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  background: var(--surface-alt);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+  font-size: 12.5px;
+}
+.exam-meta-label { display: block; font-size: 10.5px; font-weight: 700; color: var(--ink-soft); text-transform: uppercase; }
+.exam-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 8px;
+}
+.exam-link-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 11px;
+  border-radius: 99px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 700;
+  transition: all 0.15s;
+}
+.exam-link-btn:hover { border-color: var(--accent); color: var(--accent); }
+.exam-link-btn.primary {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+.exam-link-btn.primary:hover { background: var(--accent-hover); color: #fff; }
+
+/* Homepage Trending Exams Spotlight */
+.exam-spotlight {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius);
+  padding: 16px 20px;
+  margin: 0 0 24px;
+}
+.exam-spotlight-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+.exam-spotlight-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+.exam-mini {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* Mock Test Runner */
+.mock-runner-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 14px;
+  margin-bottom: 16px;
+}
+.mock-timer {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 99px;
+  background: var(--surface-alt);
+  font-weight: 800;
+  font-size: 13.5px;
+}
+.mock-timer.urgent { background: var(--accent-soft); color: var(--accent); }
+.mock-palette { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.palette-dot {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+  color: var(--ink);
+  font-weight: 700;
+  cursor: pointer;
+}
+.palette-dot.answered { background: var(--blue-soft); color: var(--blue); border-color: var(--blue); }
+.palette-dot.current { background: var(--accent); color: #fff; border-color: var(--accent); }
+.mock-options { display: grid; grid-template-columns: 1fr; gap: 10px; }
+.mock-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--border);
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.mock-option:hover { border-color: var(--accent); }
+.mock-option.selected { border-color: var(--accent); background: var(--accent-soft); font-weight: 700; }
+.opt-letter {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  display: grid;
+  place-items: center;
+  font-size: 12px;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+.mock-score-card {
+  text-align: center;
+  padding: 28px 20px;
+  background: var(--surface-alt);
+  border-radius: var(--radius);
+}
+.review-item {
+  border-bottom: 1px solid var(--border);
+  padding: 14px 0;
+}
+
 /* Responsive */
 @media (max-width: 1024px) {
   .hero-grid, .content-layout { grid-template-columns: 1fr; }
   .sidebar { position: static; }
-  .three-col-grid { grid-template-columns: 1fr; }
+  .three-col-grid, .exam-spotlight-row { grid-template-columns: 1fr; }
 }
 @media (max-width: 720px) {
   .header-top { flex-wrap: wrap; }
-  .news-grid, .dual-stack, .dual-article-grid, .two-col-grid, .footer-grid, .news-card.span-wide { grid-template-columns: 1fr; }
+  .news-grid, .dual-stack, .dual-article-grid, .two-col-grid, .footer-grid, .news-card.span-wide, .exam-grid, .exam-meta-strip { grid-template-columns: 1fr; }
   .timeline-card { grid-template-columns: 1fr; }
   .nav-bar { flex-wrap: wrap; }
   .search-box { max-width: none; width: 100%; }

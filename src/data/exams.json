@@ -1,0 +1,338 @@
+[
+  {
+    "id": "cat-2026",
+    "name": "CAT 2026 (IIM Indore)",
+    "shortName": "CAT 2026",
+    "level": "PG",
+    "category": "Management / MBA",
+    "countryCode": "IN",
+    "countryFlag": "🇮🇳",
+    "authority": { "en": "IIM Indore", "hi": "IIM इंदौर" },
+    "status": "result_out",
+    "trending": true,
+    "trendRank": 1,
+    "updatedDate": "2026-12-24",
+    "examDate": { "en": "Held on 29 Nov 2026", "hi": "29 नवंबर 2026 को आयोजित" },
+    "badge": { "en": "RESULT OUT", "hi": "रिज़ल्ट जारी" },
+    "latestUpdate": {
+      "en": "CAT 2026 official scorecard & percentile results are LIVE at iimcat.ac.in. 12 candidates scored 100 percentile.",
+      "hi": "CAT 2026 का ऑफ़िशियल स्कोरकार्ड और पर्सेंटाइल iimcat.ac.in पर लाइव है। 12 उम्मीदवारों ने 100 पर्सेंटाइल हासिल किए।"
+    },
+    "eligibility": { "en": "Bachelor's degree (50% min / 45% reserved)", "hi": "स्नातक डिग्री (न्यूनतम 50% / आरक्षित 45%)" },
+    "links": {
+      "officialUrl": "https://iimcat.ac.in/",
+      "resultUrl": "https://iimcat.ac.in/",
+      "admitCardUrl": "https://iimcat.ac.in/",
+      "citySlipUrl": "",
+      "paperPdfUrl": "https://iimcat.ac.in/"
+    }
+  },
+  {
+    "id": "ssc-steno-2026",
+    "name": "SSC Stenographer 2026 (Grade C & D)",
+    "shortName": "SSC Steno 2026",
+    "level": "GOVT",
+    "category": "Central Govt Job",
+    "countryCode": "IN",
+    "countryFlag": "🇮🇳",
+    "authority": { "en": "Staff Selection Commission (SSC)", "hi": "कर्मचारी चयन आयोग (SSC)" },
+    "status": "result_out",
+    "trending": true,
+    "trendRank": 2,
+    "updatedDate": "2026-12-23",
+    "examDate": { "en": "Skill Test Scheduled Soon", "hi": "स्किल टेस्ट की तिथि शीघ्र" },
+    "badge": { "en": "RESULT OUT", "hi": "रिज़ल्ट जारी" },
+    "latestUpdate": {
+      "en": "SSC Stenographer Grade C & D 2026 result & merit list released on ssc.gov.in on Dec 23.",
+      "hi": "SSC स्टेनोग्राफर ग्रेड C व D 2026 का रिज़ल्ट और मेरिट लिस्ट 23 दिसंबर को ssc.gov.in पर जारी।"
+    },
+    "eligibility": { "en": "12th Pass + Stenography Skill", "hi": "12वीं पास + स्टेनोग्राफी कौशल" },
+    "links": {
+      "officialUrl": "https://ssc.gov.in/",
+      "resultUrl": "https://ssc.gov.in/",
+      "admitCardUrl": "https://ssc.gov.in/",
+      "citySlipUrl": "",
+      "paperPdfUrl": "https://ssc.gov.in/"
+    }
+  },
+  {
+    "id": "jee-main-2027-s1",
+    "name": "JEE Main 2027 (Session 1)",
+    "shortName": "JEE Main 2027",
+    "level": "UG",
+    "category": "Engineering / B.Tech",
+    "countryCode": "IN",
+    "countryFlag": "🇮🇳",
+    "authority": { "en": "National Testing Agency (NTA)", "hi": "राष्ट्रीय परीक्षा एजेंसी (NTA)" },
+    "status": "city_slip",
+    "trending": true,
+    "trendRank": 3,
+    "updatedDate": "2026-12-24",
+    "examDate": { "en": "20–28 Jan 2027 (City Slip Dec 30 · Admit Card Jan 13)", "hi": "20–28 जनवरी 2027 (सिटी स्लिप 30 दिस. · एडमिट कार्ड 13 जन.)" },
+    "badge": { "en": "CITY SLIP SOON", "hi": "सिटी स्लिप शीघ्र" },
+    "latestUpdate": {
+      "en": "Session 1 correction window open; Advance City Intimation Slip scheduled for Dec 30, 2026 & Admit Card Jan 13, 2027.",
+      "hi": "सेशन 1 करेक्शन विंडो सक्रिय; एग्जाम सिटी इंटिमेशन स्लिप 30 दिसंबर को और एडमिट कार्ड 13 जनवरी 2027 को जारी होगा।"
+    },
+    "eligibility": { "en": "Class 12 / Appearing (PCM)", "hi": "12वीं पास / अध्ययनरत (PCM)" },
+    "links": {
+      "officialUrl": "https://jeemain.nta.nic.in/",
+      "resultUrl": "https://jeemain.nta.nic.in/",
+      "admitCardUrl": "https://jeemain.nta.nic.in/",
+      "citySlipUrl": "https://jeemain.nta.nic.in/",
+      "paperPdfUrl": "https://nta.gov.in/downloads/"
+    }
+  },
+  {
+    "id": "ugc-net-dec-2026",
+    "name": "UGC-NET December 2026 (JRF / Asst. Prof)",
+    "shortName": "UGC-NET Dec 2026",
+    "level": "PG",
+    "category": "Teaching & Research",
+    "countryCode": "IN",
+    "countryFlag": "🇮🇳",
+    "authority": { "en": "National Testing Agency (NTA)", "hi": "राष्ट्रीय परीक्षा एजेंसी (NTA)" },
+    "status": "admit_card",
+    "trending": true,
+    "trendRank": 4,
+    "updatedDate": "2026-12-23",
+    "examDate": { "en": "Dec 2026 – Jan 2027 Cycle", "hi": "दिसंबर 2026 – जनवरी 2027 सत्र" },
+    "badge": { "en": "ADMIT CARD LIVE", "hi": "एडमिट कार्ड लाइव" },
+    "latestUpdate": {
+      "en": "Admit Card and Advance City Intimation Slip are live on ugcnet.nta.nic.in. Log in with Application No. & Password.",
+      "hi": "ugcnet.nta.nic.in पर एडमिट कार्ड और एडवांस सिटी इंटिमेशन स्लिप लाइव हैं। एप्लिकेशन नंबर व पासवर्ड से डाउनलोड करें।"
+    },
+    "eligibility": { "en": "Master's Degree (55% min / 50% reserved)", "hi": "स्नातकोत्तर डिग्री (55% / आरक्षित 50%)" },
+    "links": {
+      "officialUrl": "https://ugcnet.nta.nic.in/",
+      "resultUrl": "https://ugcnet.nta.nic.in/",
+      "admitCardUrl": "https://ugcnet.nta.nic.in/ugc-net-december-2026-admit-card-released/",
+      "citySlipUrl": "https://ugcnet.nta.nic.in/advance-city-intimation-for-ugc-net-december-2026-is-live/",
+      "paperPdfUrl": "https://nta.gov.in/downloads/"
+    }
+  },
+  {
+    "id": "gate-2027",
+    "name": "GATE 2027 (IIT Madras)",
+    "shortName": "GATE 2027",
+    "level": "PG",
+    "category": "M.Tech / PSU Recruitment",
+    "countryCode": "IN",
+    "countryFlag": "🇮🇳",
+    "authority": { "en": "IIT Madras (GOAPS)", "hi": "IIT मद्रास (GOAPS)" },
+    "status": "admit_card",
+    "trending": true,
+    "trendRank": 5,
+    "updatedDate": "2026-12-24",
+    "examDate": { "en": "6–7 & 14 Feb 2027 (Admit Card: 4 Jan 2027)", "hi": "6–7 व 14 फरवरी 2027 (एडमिट कार्ड: 4 जनवरी 2027)" },
+    "badge": { "en": "ADMIT CARD JAN 4", "hi": "एडमिट कार्ड 4 जन." },
+    "latestUpdate": {
+      "en": "Exam schedule confirmed for February 2027. Admit cards download solely through the official GOAPS IIT Madras portal.",
+      "hi": "फरवरी 2027 का परीक्षा कार्यक्रम घोषित। एडमिट कार्ड केवल आधिकारिक IIT मद्रास GOAPS पोर्टल से डाउनलोड होंगे।"
+    },
+    "eligibility": { "en": "BE/B.Tech/B.Sc (Hons) / 3rd year+", "hi": "BE/B.Tech/B.Sc (Hons) / तृतीय वर्ष+" },
+    "links": {
+      "officialUrl": "https://gate2027.iitm.ac.in/",
+      "resultUrl": "https://goaps.iitm.ac.in/",
+      "admitCardUrl": "https://goaps.iitm.ac.in/",
+      "citySlipUrl": "https://gate2027.iitm.ac.in/exam_cities",
+      "paperPdfUrl": "https://gate2027.iitm.ac.in/"
+    }
+  },
+  {
+    "id": "csir-net-dec-2026",
+    "name": "CSIR-UGC NET December 2026",
+    "shortName": "CSIR-NET 2026",
+    "level": "PG",
+    "category": "Science JRF / Lectureship",
+    "countryCode": "IN",
+    "countryFlag": "🇮🇳",
+    "authority": { "en": "NTA / CSIR", "hi": "NTA / CSIR" },
+    "status": "admit_card",
+    "trending": false,
+    "trendRank": 6,
+    "updatedDate": "2026-12-19",
+    "examDate": { "en": "December 2026 Session", "hi": "दिसंबर 2026 सत्र" },
+    "badge": { "en": "ADMIT CARD LIVE", "hi": "एडमिट कार्ड लाइव" },
+    "latestUpdate": {
+      "en": "Joint CSIR-UGC NET December 2026 admit card & category correction notices live on csirnet.nta.nic.in.",
+      "hi": "संयुक्त CSIR-UGC NET दिसंबर 2026 के एडमिट कार्ड व सूचनाएं csirnet.nta.nic.in पर उपलब्ध।"
+    },
+    "eligibility": { "en": "M.Sc / Integrated BS-MS (Science)", "hi": "M.Sc / इंटीग्रेटेड BS-MS (विज्ञान)" },
+    "links": {
+      "officialUrl": "https://csirnet.nta.nic.in/",
+      "resultUrl": "https://csirnet.nta.nic.in/",
+      "admitCardUrl": "https://csirnet.nta.nic.in/",
+      "citySlipUrl": "https://csirnet.nta.nic.in/",
+      "paperPdfUrl": "https://nta.gov.in/downloads/"
+    }
+  },
+  {
+    "id": "upsc-cse-cds-2027",
+    "name": "UPSC Civil Services & CDS (I) 2027",
+    "shortName": "UPSC 2027",
+    "level": "GOVT",
+    "category": "Civil Services / Defence",
+    "countryCode": "IN",
+    "countryFlag": "🇮🇳",
+    "authority": { "en": "Union Public Service Commission", "hi": "संघ लोक सेवा आयोग (UPSC)" },
+    "status": "upcoming",
+    "trending": false,
+    "trendRank": 7,
+    "updatedDate": "2026-12-22",
+    "examDate": { "en": "2027 Exam Notifications & PYQ Archive", "hi": "2027 परीक्षा अधिसूचना व पुराने पेपर" },
+    "badge": { "en": "GOVT PORTAL", "hi": "सरकारी पोर्टल" },
+    "latestUpdate": {
+      "en": "Active notifications, CDS (I) 2027 updates, and official previous-year question paper PDFs updated on upsc.gov.in.",
+      "hi": "CDS (I) 2027 अपडेट, भर्ती सूचनाएं और पुराने प्रश्नपत्रों के आधिकारिक PDF upsc.gov.in पर उपलब्ध।"
+    },
+    "eligibility": { "en": "Any Graduate Degree (Age 21–32 for CSE)", "hi": "किसी भी विषय में स्नातक (CSE हेतु आयु 21–32)" },
+    "links": {
+      "officialUrl": "https://www.upsc.gov.in/",
+      "resultUrl": "https://www.upsc.gov.in/previous-exam-details/",
+      "admitCardUrl": "https://www.upsc.gov.in/exam-notification/",
+      "citySlipUrl": "",
+      "paperPdfUrl": "https://www.upsc.gov.in/exam-documents/question-papers/"
+    }
+  },
+  {
+    "id": "ssc-cgl-2026",
+    "name": "SSC CGL 2026 (Group B & C Posts)",
+    "shortName": "SSC CGL 2026",
+    "level": "GOVT",
+    "category": "Central Govt Job",
+    "countryCode": "IN",
+    "countryFlag": "🇮🇳",
+    "authority": { "en": "Staff Selection Commission (SSC)", "hi": "कर्मचारी चयन आयोग (SSC)" },
+    "status": "upcoming",
+    "trending": false,
+    "trendRank": 8,
+    "updatedDate": "2026-12-18",
+    "examDate": { "en": "Tier 2 Dates Expected Soon", "hi": "टियर-2 तिथियां शीघ्र घोषित होंगी" },
+    "badge": { "en": "TIER 2 UPDATE", "hi": "टियर-2 अपडेट" },
+    "latestUpdate": {
+      "en": "Official notices, regional admit card links & Tier 2 schedules updated regularly on ssc.gov.in.",
+      "hi": "टियर-2 शेड्यूल, रीजनल एडमिट कार्ड लिंक और ऑफ़िशियल नोटिस ssc.gov.in पर नियमित अपडेट।"
+    },
+    "eligibility": { "en": "Bachelor's Degree in any discipline", "hi": "किसी भी विषय में स्नातक डिग्री" },
+    "links": {
+      "officialUrl": "https://ssc.gov.in/",
+      "resultUrl": "https://ssc.gov.in/",
+      "admitCardUrl": "https://ssc.gov.in/",
+      "citySlipUrl": "",
+      "paperPdfUrl": "https://ssc.gov.in/"
+    }
+  },
+  {
+    "id": "cuet-ug-2027",
+    "name": "CUET (UG) 2027",
+    "shortName": "CUET UG 2027",
+    "level": "UG",
+    "category": "Central University Admissions",
+    "countryCode": "IN",
+    "countryFlag": "🇮🇳",
+    "authority": { "en": "National Testing Agency (NTA)", "hi": "राष्ट्रीय परीक्षा एजेंसी (NTA)" },
+    "status": "upcoming",
+    "trending": false,
+    "trendRank": 9,
+    "updatedDate": "2026-12-08",
+    "examDate": { "en": "Registration Schedule TBA (2027)", "hi": "रजिस्ट्रेशन तिथियां शीघ्र घोषित (2027)" },
+    "badge": { "en": "2027 PORTAL LIVE", "hi": "2027 पोर्टल लाइव" },
+    "latestUpdate": {
+      "en": "New official CUET (UG) 2027 info website launched at nta.gov.in/exams/cuet/ with subject & eligibility guidelines.",
+      "hi": "CUET (UG) 2027 की नई आधिकारिक वेबसाइट nta.gov.in/exams/cuet/ पर लाइव — विषय और पात्रता विवरण देखें।"
+    },
+    "eligibility": { "en": "Class 12 Passed / Appearing in 2027", "hi": "12वीं पास / 2027 में परीक्षा देने वाले छात्र" },
+    "links": {
+      "officialUrl": "https://nta.gov.in/exams/cuet/",
+      "resultUrl": "https://cuet.nta.nic.in/",
+      "admitCardUrl": "https://cuet.nta.nic.in/",
+      "citySlipUrl": "https://cuet.nta.nic.in/",
+      "paperPdfUrl": "https://nta.gov.in/downloads/"
+    }
+  },
+  {
+    "id": "neet-ug-2027",
+    "name": "NEET (UG) — Medical Entrance",
+    "shortName": "NEET UG",
+    "level": "UG",
+    "category": "MBBS / BDS / AYUSH",
+    "countryCode": "IN",
+    "countryFlag": "🇮🇳",
+    "authority": { "en": "National Testing Agency (NTA)", "hi": "राष्ट्रीय परीक्षा एजेंसी (NTA)" },
+    "status": "upcoming",
+    "trending": false,
+    "trendRank": 10,
+    "updatedDate": "2026-12-20",
+    "examDate": { "en": "Official Portal & PYQ Practice", "hi": "आधिकारिक पोर्टल और अभ्यास पेपर" },
+    "badge": { "en": "MEDICAL UG", "hi": "मेडिकल UG" },
+    "latestUpdate": {
+      "en": "Check official NTA notices, syllabus updates & download verified previous-year NEET question papers.",
+      "hi": "NTA के आधिकारिक नोटिस, सिलेबस अपडेट देखें और पुराने NEET प्रश्नपत्र PDF डाउनलोड करें।"
+    },
+    "eligibility": { "en": "Class 12 with PCB (Age 17+)", "hi": "PCB के साथ 12वीं (न्यूनतम आयु 17 वर्ष)" },
+    "links": {
+      "officialUrl": "https://neet.nta.nic.in/",
+      "resultUrl": "https://neet.nta.nic.in/",
+      "admitCardUrl": "https://neet.nta.nic.in/",
+      "citySlipUrl": "https://neet.nta.nic.in/",
+      "paperPdfUrl": "https://nta.gov.in/downloads/"
+    }
+  },
+  {
+    "id": "cuet-pg-2027",
+    "name": "CUET (PG) — Central Universities",
+    "shortName": "CUET PG",
+    "level": "PG",
+    "category": "Master's Admissions",
+    "countryCode": "IN",
+    "countryFlag": "🇮🇳",
+    "authority": { "en": "National Testing Agency (NTA)", "hi": "राष्ट्रीय परीक्षा एजेंसी (NTA)" },
+    "status": "upcoming",
+    "trending": false,
+    "trendRank": 11,
+    "updatedDate": "2026-12-21",
+    "examDate": { "en": "Syllabus & 2026 Archive Live", "hi": "सिलेबस व 2026 रिकॉर्ड लाइव" },
+    "badge": { "en": "PG ENTRANCE", "hi": "PG प्रवेश" },
+    "latestUpdate": {
+      "en": "Access official syllabus, confirmation pages and previous-year question paper archive via NTA.",
+      "hi": "आधिकारिक सिलेबस, कन्फ़र्मेशन पेज और पुराने प्रश्नपत्रों का संग्रह NTA पोर्टल पर देखें।"
+    },
+    "eligibility": { "en": "Bachelor's Degree / Final Year", "hi": "स्नातक डिग्री / अंतिम वर्ष" },
+    "links": {
+      "officialUrl": "https://exams.nta.nic.in/cuet-pg/",
+      "resultUrl": "https://exams.nta.nic.in/cuet-pg/",
+      "admitCardUrl": "https://exams.nta.nic.in/cuet-pg/",
+      "citySlipUrl": "https://exams.nta.nic.in/cuet-pg/",
+      "paperPdfUrl": "https://nta.gov.in/downloads/"
+    }
+  },
+  {
+    "id": "global-gre-ielts-sat",
+    "name": "SAT / GRE / IELTS (Global Study)",
+    "shortName": "Global Exams",
+    "level": "GLOBAL",
+    "category": "International Admissions",
+    "countryCode": "GLOBAL",
+    "countryFlag": "🌍",
+    "authority": { "en": "College Board / ETS / IELTS", "hi": "College Board / ETS / IELTS" },
+    "status": "upcoming",
+    "trending": false,
+    "trendRank": 12,
+    "updatedDate": "2026-12-22",
+    "examDate": { "en": "Year-Round Test Dates Worldwide", "hi": "दुनिया भर में पूरे वर्ष परीक्षा तिथियां" },
+    "badge": { "en": "INTERNATIONAL", "hi": "अंतरराष्ट्रीय" },
+    "latestUpdate": {
+      "en": "Register, check score release windows and access official practice guides for global universities.",
+      "hi": "विदेशी विश्वविद्यालयों के लिए रजिस्ट्रेशन, स्कोर अपडेट और आधिकारिक प्रैक्टिस गाइड यहाँ से खोलें।"
+    },
+    "eligibility": { "en": "UG (SAT) / PG (GRE) / English (IELTS)", "hi": "UG (SAT) / PG (GRE) / अंग्रेज़ी (IELTS)" },
+    "links": {
+      "officialUrl": "https://www.ets.org/gre.html",
+      "resultUrl": "https://www.ets.org/gre.html",
+      "admitCardUrl": "https://satsuite.collegeboard.org/sat",
+      "citySlipUrl": "",
+      "paperPdfUrl": "https://www.ielts.org/"
+    }
+  }
+]

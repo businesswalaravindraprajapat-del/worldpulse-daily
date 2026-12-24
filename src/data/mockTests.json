@@ -1,0 +1,334 @@
+[
+  {
+    "id": "current-affairs-dec-2026",
+    "title": { "en": "Current Affairs — December 2026", "hi": "करंट अफेयर्स — दिसंबर 2026" },
+    "tag": { "en": "Trending · UPSC / SSC / Bank", "hi": "ट्रेंडिंग · UPSC / SSC / बैंक" },
+    "durationMin": 5,
+    "questions": [
+      {
+        "q": {
+          "en": "Which launch system completed the first full recovery of both orbital rocket stages on December 22, 2026?",
+          "hi": "22 दिसंबर 2026 को किस रॉकेट सिस्टम ने पहली बार अपने दोनों हिस्सों की पूर्ण रिकवरी की?"
+        },
+        "options": {
+          "en": ["NASA SLS", "SpaceX Starship Flight 16", "ISRO LVM3", "Blue Origin New Glenn"],
+          "hi": ["NASA SLS", "SpaceX Starship Flight 16", "ISRO LVM3", "Blue Origin New Glenn"]
+        },
+        "answer": 1,
+        "explain": {
+          "en": "SpaceX caught Super Heavy booster B23 ~6.5 minutes post-launch and Ship 43 ~22.5 hours later at Starbase, Texas.",
+          "hi": "SpaceX ने स्टारबेस, टेक्सास में बूस्टर B23 को ~6.5 मिनट बाद और शिप 43 को ~22.5 घंटे बाद सुरक्षित कैच किया।"
+        }
+      },
+      {
+        "q": {
+          "en": "Which institute released the CAT 2026 results in December 2026?",
+          "hi": "दिसंबर 2026 में किस संस्थान ने CAT 2026 के परिणाम जारी किए?"
+        },
+        "options": {
+          "en": ["IIM Ahmedabad", "IIM Bangalore", "IIM Indore", "IIM Calcutta"],
+          "hi": ["IIM अहमदाबाद", "IIM बेंगलुरु", "IIM इंदौर", "IIM कलकत्ता"]
+        },
+        "answer": 2,
+        "explain": {
+          "en": "IIM Indore convened CAT 2026 and published scorecards on iimcat.ac.in.",
+          "hi": "IIM इंदौर ने CAT 2026 का आयोजन किया और iimcat.ac.in पर स्कोरकार्ड जारी किए।"
+        }
+      },
+      {
+        "q": {
+          "en": "Which African nation was officially declared free of the Ebola Bundibugyo virus on December 23, 2026?",
+          "hi": "23 दिसंबर 2026 को किस अफ्रीकी देश को आधिकारिक रूप से इबोला बुंडीबुग्यो वायरस मुक्त घोषित किया गया?"
+        },
+        "options": {
+          "en": ["Kenya", "Nigeria", "Egypt", "South Africa"],
+          "hi": ["केन्या", "नाइजीरिया", "मिस्र", "दक्षिण अफ्रीका"]
+        },
+        "answer": 0,
+        "explain": {
+          "en": "Kenya completed the WHO-mandated 42-day zero-transmission countdown starting November 12, 2026.",
+          "hi": "केन्या ने 12 नवंबर 2026 से शुरू हुई 42 दिनों की अनिवार्य निगरानी अवधि बिना नए केस के पूरी की।"
+        }
+      },
+      {
+        "q": {
+          "en": "Where did India defeat Sri Lanka by 5 wickets in the 1st T20I on December 22, 2026?",
+          "hi": "22 दिसंबर 2026 को भारत ने श्रीलंका को पहले T20I में 5 विकेट से किस शहर में हराया?"
+        },
+        "options": {
+          "en": ["Mumbai", "Rajkot", "Jaipur", "Lucknow"],
+          "hi": ["मुंबई", "राजकोट", "जयपुर", "लखनऊ"]
+        },
+        "answer": 1,
+        "explain": {
+          "en": "The opening T20I was played under lights at Niranjan Shah Stadium in Rajkot, Gujarat.",
+          "hi": "पहला T20I गुजरात के राजकोट स्थित निरंजन शाह स्टेडियम में खेला गया।"
+        }
+      },
+      {
+        "q": {
+          "en": "Which Chinese city reported three confirmed MERS-CoV cases investigated by WHO in December 2026?",
+          "hi": "दिसंबर 2026 में WHO द्वारा जांचे गए MERS-CoV के तीन पुष्ट मामले चीन के किस शहर से सामने आए?"
+        },
+        "options": {
+          "en": ["Shanghai", "Shenzhen", "Urumqi", "Chengdu"],
+          "hi": ["शंघाई", "शेन्ज़ेन", "उरुमकी", "चेंग्दू"]
+        },
+        "answer": 2,
+        "explain": {
+          "en": "WHO Disease Outbreak News DON638 reported three laboratory-confirmed cases in Urumqi, Xinjiang.",
+          "hi": "WHO की रिपोर्ट DON638 के अनुसार ये तीनों मामले शिनजियांग प्रांत के उरुमकी शहर में पाए गए।"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cat-jee-quant",
+    "title": { "en": "Quantitative Aptitude & Logic", "hi": "गणित और तार्किक क्षमता" },
+    "tag": { "en": "CAT · JEE · SSC CGL", "hi": "CAT · JEE · SSC CGL" },
+    "durationMin": 6,
+    "questions": [
+      {
+        "q": {
+          "en": "If a train travels 180 km in 3 hours, what is its average speed in m/s?",
+          "hi": "यदि एक ट्रेन 3 घंटे में 180 किमी चलती है, तो उसकी औसत गति (मीटर/सेकंड में) क्या होगी?"
+        },
+        "options": {
+          "en": ["12.5 m/s", "16.67 m/s", "20 m/s", "15 m/s"],
+          "hi": ["12.5 मी/से", "16.67 मी/से", "20 मी/से", "15 मी/से"]
+        },
+        "answer": 1,
+        "explain": {
+          "en": "Speed = 180/3 = 60 km/h. Multiply by 5/18 → 300/18 = 16.67 m/s.",
+          "hi": "गति = 180/3 = 60 किमी/घंटा। 5/18 से गुणा करने पर 16.67 मी/से मिलता है।"
+        }
+      },
+      {
+        "q": {
+          "en": "What is the value of 15% of 400 + 25% of 200?",
+          "hi": "400 का 15% + 200 का 25% का मान क्या होगा?"
+        },
+        "options": {
+          "en": ["100", "110", "120", "130"],
+          "hi": ["100", "110", "120", "130"]
+        },
+        "answer": 1,
+        "explain": {
+          "en": "15% of 400 = 60; 25% of 200 = 50; Total = 60 + 50 = 110.",
+          "hi": "400 का 15% = 60; 200 का 25% = 50; योग = 60 + 50 = 110।"
+        }
+      },
+      {
+        "q": {
+          "en": "Find the next number in the series: 3, 6, 12, 24, 48, ?",
+          "hi": "श्रृंखला में अगली संख्या बताइए: 3, 6, 12, 24, 48, ?"
+        },
+        "options": {
+          "en": ["72", "84", "96", "108"],
+          "hi": ["72", "84", "96", "108"]
+        },
+        "answer": 2,
+        "explain": {
+          "en": "Each term doubles the previous one: 48 × 2 = 96.",
+          "hi": "प्रत्येक पद पिछले का दोगुना है: 48 × 2 = 96।"
+        }
+      },
+      {
+        "q": {
+          "en": "A shopkeeper buys an item for ₹800 and sells it for ₹920. What is the profit percentage?",
+          "hi": "एक दुकानदार कोई वस्तु ₹800 में खरीदकर ₹920 में बेचता है। लाभ प्रतिशत क्या है?"
+        },
+        "options": {
+          "en": ["12%", "15%", "18%", "20%"],
+          "hi": ["12%", "15%", "18%", "20%"]
+        },
+        "answer": 1,
+        "explain": {
+          "en": "Profit = ₹120. Profit % = (120 / 800) × 100 = 15%.",
+          "hi": "लाभ = ₹120। लाभ प्रतिशत = (120 / 800) × 100 = 15%।"
+        }
+      },
+      {
+        "q": {
+          "en": "If 2x + 7 = 21, what is the value of 5x - 3?",
+          "hi": "यदि 2x + 7 = 21 है, तो 5x - 3 का मान क्या होगा?"
+        },
+        "options": {
+          "en": ["30", "32", "35", "37"],
+          "hi": ["30", "32", "35", "37"]
+        },
+        "answer": 1,
+        "explain": {
+          "en": "2x = 14 → x = 7 → 5(7) - 3 = 32.",
+          "hi": "2x = 14 → x = 7 → 5(7) - 3 = 32।"
+        }
+      }
+    ]
+  },
+  {
+    "id": "upsc-ssc-gk",
+    "title": { "en": "Indian Polity & General Knowledge", "hi": "भारतीय राजव्यवस्था और सामान्य ज्ञान" },
+    "tag": { "en": "UPSC · SSC · State PSC", "hi": "UPSC · SSC · राज्य PSC" },
+    "durationMin": 5,
+    "questions": [
+      {
+        "q": {
+          "en": "Which Article of the Indian Constitution establishes the Union Public Service Commission (UPSC)?",
+          "hi": "भारतीय संविधान का कौन-सा अनुच्छेद संघ लोक सेवा आयोग (UPSC) की स्थापना करता है?"
+        },
+        "options": {
+          "en": ["Article 280", "Article 315", "Article 324", "Article 352"],
+          "hi": ["अनुच्छेद 280", "अनुच्छेद 315", "अनुच्छेद 324", "अनुच्छेद 352"]
+        },
+        "answer": 1,
+        "explain": {
+          "en": "Article 315 provides for Public Service Commissions for the Union and for the States.",
+          "hi": "अनुच्छेद 315 संघ और राज्यों के लिए लोक सेवा आयोगों का प्रावधान करता है।"
+        }
+      },
+      {
+        "q": {
+          "en": "Which body conducts national entrance tests like JEE Main, NEET UG, CUET and UGC-NET?",
+          "hi": "JEE Main, NEET UG, CUET और UGC-NET जैसी राष्ट्रीय परीक्षाएं कौन-सी संस्था आयोजित करती है?"
+        },
+        "options": {
+          "en": ["CBSE", "UGC", "National Testing Agency (NTA)", "AICTE"],
+          "hi": ["CBSE", "UGC", "राष्ट्रीय परीक्षा एजेंसी (NTA)", "AICTE"]
+        },
+        "answer": 2,
+        "explain": {
+          "en": "The National Testing Agency (NTA) is an autonomous body under the Ministry of Education.",
+          "hi": "राष्ट्रीय परीक्षा एजेंसी (NTA) शिक्षा मंत्रालय के अधीन एक स्वायत्त संस्था है।"
+        }
+      },
+      {
+        "q": {
+          "en": "What is the minimum age to become a member of the Lok Sabha in India?",
+          "hi": "भारत में लोकसभा सदस्य बनने की न्यूनतम आयु कितनी है?"
+        },
+        "options": {
+          "en": ["21 years", "25 years", "30 years", "35 years"],
+          "hi": ["21 वर्ष", "25 वर्ष", "30 वर्ष", "35 वर्ष"]
+        },
+        "answer": 1,
+        "explain": {
+          "en": "Article 84 sets 25 years as the minimum age for Lok Sabha (30 years for Rajya Sabha).",
+          "hi": "अनुच्छेद 84 के अनुसार लोकसभा हेतु न्यूनतम आयु 25 वर्ष (और राज्यसभा हेतु 30 वर्ष) है।"
+        }
+      },
+      {
+        "q": {
+          "en": "Right to Education (Article 21A) provides free and compulsory education for children aged:",
+          "hi": "शिक्षा का अधिकार (अनुच्छेद 21A) किस आयु वर्ग के बच्चों को निःशुल्क शिक्षा प्रदान करता है?"
+        },
+        "options": {
+          "en": ["3–10 years", "5–12 years", "6–14 years", "6–18 years"],
+          "hi": ["3–10 वर्ष", "5–12 वर्ष", "6–14 वर्ष", "6–18 वर्ष"]
+        },
+        "answer": 2,
+        "explain": {
+          "en": "Inserted by the 86th Constitutional Amendment Act, 2002 for ages 6 to 14.",
+          "hi": "86वें संविधान संशोधन (2002) द्वारा 6 से 14 वर्ष के बच्चों के लिए इसे जोड़ा गया।"
+        }
+      },
+      {
+        "q": {
+          "en": "Which Indian river is known as the 'Sorrow of Bihar'?",
+          "hi": "किस भारतीय नदी को 'बिहार का शोक' कहा जाता है?"
+        },
+        "options": {
+          "en": ["Yamuna", "Kosi", "Narmada", "Godavari"],
+          "hi": ["यमुना", "कोसी", "नर्मदा", "गोदावरी"]
+        },
+        "answer": 1,
+        "explain": {
+          "en": "The Kosi river frequently shifts its course and causes seasonal flooding in northern Bihar.",
+          "hi": "कोसी नदी बार-बार अपना मार्ग बदलती है और उत्तरी बिहार में बाढ़ लाती है।"
+        }
+      }
+    ]
+  },
+  {
+    "id": "neet-rrb-science",
+    "title": { "en": "General Science & Health", "hi": "सामान्य विज्ञान और स्वास्थ्य" },
+    "tag": { "en": "NEET · RRB · CUET", "hi": "NEET · RRB · CUET" },
+    "durationMin": 5,
+    "questions": [
+      {
+        "q": {
+          "en": "Which organelle is known as the 'powerhouse of the cell'?",
+          "hi": "कोशिका का 'पावरहाउस' किसे कहा जाता है?"
+        },
+        "options": {
+          "en": ["Ribosome", "Mitochondria", "Golgi body", "Lysosome"],
+          "hi": ["राइबोसोम", "माइटोकॉन्ड्रिया", "गॉल्जी बॉडी", "लाइसोसोम"]
+        },
+        "answer": 1,
+        "explain": {
+          "en": "Mitochondria generate ATP through cellular respiration.",
+          "hi": "माइटोकॉन्ड्रिया कोशिकीय श्वसन के माध्यम से ATP ऊर्जा उत्पन्न करता है।"
+        }
+      },
+      {
+        "q": {
+          "en": "What is the SI unit of electrical resistance?",
+          "hi": "विद्युत प्रतिरोध की SI इकाई क्या है?"
+        },
+        "options": {
+          "en": ["Volt", "Ampere", "Ohm", "Watt"],
+          "hi": ["वोल्ट", "एम्पियर", "ओम", "वॉट"]
+        },
+        "answer": 2,
+        "explain": {
+          "en": "Electrical resistance is measured in Ohms (Ω).",
+          "hi": "विद्युत प्रतिरोध को ओम (Ω) में मापा जाता है।"
+        }
+      },
+      {
+        "q": {
+          "en": "Which vitamin is primarily synthesized in human skin upon exposure to sunlight?",
+          "hi": "धूप के संपर्क में आने पर मानव त्वचा में मुख्यतः कौन-सा विटामिन बनता है?"
+        },
+        "options": {
+          "en": ["Vitamin A", "Vitamin B12", "Vitamin C", "Vitamin D"],
+          "hi": ["विटामिन A", "विटामिन B12", "विटामिन C", "विटामिन D"]
+        },
+        "answer": 3,
+        "explain": {
+          "en": "UVB rays trigger Vitamin D synthesis essential for calcium absorption and bone health.",
+          "hi": "UVB किरणों से त्वचा में विटामिन D बनता है जो हड्डियों की मज़बूती के लिए आवश्यक है।"
+        }
+      },
+      {
+        "q": {
+          "en": "What is the chemical formula of Ozone?",
+          "hi": "ओज़ोन का रासायनिक सूत्र क्या है?"
+        },
+        "options": {
+          "en": ["O₂", "O₃", "CO₂", "H₂O₂"],
+          "hi": ["O₂", "O₃", "CO₂", "H₂O₂"]
+        },
+        "answer": 1,
+        "explain": {
+          "en": "Ozone consists of three oxygen atoms (O₃) and shields Earth from harmful UV radiation.",
+          "hi": "ओज़ोन तीन ऑक्सीजन परमाणुओं (O₃) से बनता है और हानिकारक UV किरणों से रक्षा करता है।"
+        }
+      },
+      {
+        "q": {
+          "en": "Which blood group is universally known as the 'Universal Donor' (for red blood cells)?",
+          "hi": "कौन-सा रक्त समूह 'सार्वत्रिक दाता' (Universal Donor) कहलाता है?"
+        },
+        "options": {
+          "en": ["AB+", "O-", "A+", "B-"],
+          "hi": ["AB+", "O-", "A+", "B-"]
+        },
+        "answer": 1,
+        "explain": {
+          "en": "O negative lacks A, B, and Rh antigens on red blood cells.",
+          "hi": "O नेगेटिव रक्त की लाल कोशिकाओं पर A, B और Rh एंटीजन नहीं होते।"
+        }
+      }
+    ]
+  }
+]
