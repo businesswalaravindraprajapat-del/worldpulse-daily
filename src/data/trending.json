@@ -1,10 +1,52 @@
 [
-  { "query": "SpaceX Starship Flight 16", "hi": "SpaceX स्टारशिप डबल कैच", "category": "tech" },
-  { "query": "CAT 2026 result", "hi": "CAT 2026 रिज़ल्ट", "category": "education" },
-  { "query": "Avengers Doomsday", "hi": "एवेंजर्स डूम्सडे कमाई", "category": "entertainment" },
-  { "query": "Delhi fog flights", "hi": "दिल्ली कोहरा फ़्लाइट लेट", "category": "world" },
-  { "query": "Kenya Ebola free", "hi": "केन्या इबोला मुक्त", "category": "health" },
-  { "query": "AI chip export controls", "hi": "AI चिप प्रतिबंध", "category": "business" },
-  { "query": "India vs Sri Lanka T20I", "hi": "भारत बनाम श्रीलंका T20I", "category": "sports" },
-  { "query": "Clint Eastwood", "hi": "क्लिंट ईस्टवुड", "category": "entertainment" }
+  {
+    "query": "Ukraine and European allies",
+    "hi": "Ukraine and European allies",
+    "category": "world"
+  },
+  {
+    "query": "Kerala HC directs State",
+    "hi": "Kerala HC directs State",
+    "category": "world"
+  },
+  {
+    "query": "Flu cases in hospital",
+    "hi": "Flu cases in hospital",
+    "category": "health"
+  },
+  {
+    "query": "Musk's SpaceX says it",
+    "hi": "Musk's SpaceX says it",
+    "category": "tech"
+  },
+  {
+    "query": "SpaceX Starship Flight 16",
+    "hi": "SpaceX स्टारशिप डबल कैच",
+    "category": "tech"
+  },
+  {
+    "query": "CAT 2026 result",
+    "hi": "CAT 2026 रिज़ल्ट",
+    "category": "education"
+  },
+  {
+    "query": "Avengers Doomsday",
+    "hi": "एवेंजर्स डूम्सडे कमाई",
+    "category": "entertainment"
+  },
+  {
+    "query": "Delhi fog flights",
+    "hi": "दिल्ली कोहरा फ़्लाइट लेट",
+    "category": "world"
+  },
+  {
+    "query": "Kenya Ebola free",
+    "hi": "केन्या इबोला मुक्त",
+    "category": "health"
+  },
+  {
+    "query": "AI chip export controls",
+    "hi": "AI चिप प्रतिबंध",
+    "category": "business"
+  }
 ]

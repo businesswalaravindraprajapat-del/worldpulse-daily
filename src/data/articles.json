@@ -1,17 +1,282 @@
 [
   {
+    "id": "ukraine-and-european-allies-call-for-48-hour-truce-to-extend-2026-12-24",
+    "slug": "ukraine-and-european-allies-call-for-48-hour-truce-to-extend-2026-12-24",
+    "date": "2026-12-24",
+    "timeIst": "14:46 UTC",
+    "category": "world",
+    "tags": [
+      "trending",
+      "world"
+    ],
+    "countryCode": "GLOBAL",
+    "countryLabel": {
+      "en": "Global",
+      "hi": "दुनिया"
+    },
+    "countryFlag": "🌐",
+    "badge": {
+      "en": "Auto Digest",
+      "hi": "दैनिक अपडेट"
+    },
+    "featured": false,
+    "location": {
+      "en": "Global",
+      "hi": "दुनिया"
+    },
+    "image": "./images/global_markets_desk.jpg",
+    "imageCaption": {
+      "en": "BBC News report visual.",
+      "hi": "BBC News रिपोर्ट का प्रतीकात्मक चित्र।"
+    },
+    "sourceName": "BBC News",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&amp;at_campaign=rss",
+    "readTime": "3 min",
+    "keywords": [
+      "world",
+      "Global",
+      "2026-12-24"
+    ],
+    "en": {
+      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+      "locationDetail": "Global",
+      "whyItMatters": "Major global development tracked by WorldPulse Daily.",
+      "keyFacts": [
+        "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer."
+      ],
+      "body": [
+        "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer."
+      ]
+    },
+    "hi": {
+      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+      "locationDetail": "दुनिया",
+      "whyItMatters": "WorldPulse Daily द्वारा ट्रैक की गई प्रमुख वैश्विक ख़बर।",
+      "keyFacts": [
+        "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer."
+      ],
+      "body": [
+        "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer."
+      ]
+    }
+  },
+  {
+    "id": "kerala-hc-directs-state-to-clear-medical-college-teachers-sa-2026-12-24",
+    "slug": "kerala-hc-directs-state-to-clear-medical-college-teachers-sa-2026-12-24",
+    "date": "2026-12-24",
+    "timeIst": "14:46 UTC",
+    "category": "world",
+    "tags": [
+      "trending",
+      "world"
+    ],
+    "countryCode": "IN",
+    "countryLabel": {
+      "en": "India",
+      "hi": "भारत"
+    },
+    "countryFlag": "🇮🇳",
+    "badge": {
+      "en": "Auto Digest",
+      "hi": "दैनिक अपडेट"
+    },
+    "featured": false,
+    "location": {
+      "en": "India",
+      "hi": "भारत"
+    },
+    "image": "./images/delhi_fog_airport.jpg",
+    "imageCaption": {
+      "en": "The Hindu report visual.",
+      "hi": "The Hindu रिपोर्ट का प्रतीकात्मक चित्र।"
+    },
+    "sourceName": "The Hindu",
+    "sourceUrl": "https://www.thehindu.com/news/national/kerala/kerala-hc-directs-state-to-clear-medical-college-teachers-salary-and-pension-arrears/article71853200.ece",
+    "readTime": "3 min",
+    "keywords": [
+      "world",
+      "India",
+      "2026-12-24"
+    ],
+    "en": {
+      "title": "Kerala HC directs State to clear medical college teachers’ salary and pension arrears",
+      "summary": "Serving and retired medical college teachers approached KAT stating that their salaries had been revised from January 2016, but they had not received the additional amount from January 2016 to September 2020. State govt. blames financial situation for payment delay, court says that is not an excuse",
+      "locationDetail": "India",
+      "whyItMatters": "Major global development tracked by WorldPulse Daily.",
+      "keyFacts": [
+        "Serving and retired medical college teachers approached KAT stating that their salaries had been revised from January 2016, but they had not received the additional amount from January 2016 to September 2020. State govt. blames financial situation for payment delay, court says that is not an excuse"
+      ],
+      "body": [
+        "Serving and retired medical college teachers approached KAT stating that their salaries had been revised from January 2016, but they had not received the additional amount from January 2016 to September 2020. State govt. blames financial situation for payment delay, court says that is not an excuse"
+      ]
+    },
+    "hi": {
+      "title": "Kerala HC directs State to clear medical college teachers’ salary and pension arrears",
+      "summary": "Serving and retired medical college teachers approached KAT stating that their salaries had been revised from January 2016, but they had not received the additional amount from January 2016 to September 2020. State govt. blames financial situation for payment delay, court says that is not an excuse",
+      "locationDetail": "भारत",
+      "whyItMatters": "WorldPulse Daily द्वारा ट्रैक की गई प्रमुख वैश्विक ख़बर।",
+      "keyFacts": [
+        "Serving and retired medical college teachers approached KAT stating that their salaries had been revised from January 2016, but they had not received the additional amount from January 2016 to September 2020. State govt. blames financial situation for payment delay, court says that is not an excuse"
+      ],
+      "body": [
+        "Serving and retired medical college teachers approached KAT stating that their salaries had been revised from January 2016, but they had not received the additional amount from January 2016 to September 2020. State govt. blames financial situation for payment delay, court says that is not an excuse"
+      ]
+    }
+  },
+  {
+    "id": "flu-cases-in-hospital-ease-ahead-of-christmas-but-numbers-re-2026-12-24",
+    "slug": "flu-cases-in-hospital-ease-ahead-of-christmas-but-numbers-re-2026-12-24",
+    "date": "2026-12-24",
+    "timeIst": "14:46 UTC",
+    "category": "health",
+    "tags": [
+      "trending",
+      "health"
+    ],
+    "countryCode": "GLOBAL",
+    "countryLabel": {
+      "en": "Global Health",
+      "hi": "वैश्विक स्वास्थ्य"
+    },
+    "countryFlag": "🌍",
+    "badge": {
+      "en": "Auto Digest",
+      "hi": "दैनिक अपडेट"
+    },
+    "featured": false,
+    "location": {
+      "en": "Global Health",
+      "hi": "वैश्विक स्वास्थ्य"
+    },
+    "image": "./images/health_who_lab.jpg",
+    "imageCaption": {
+      "en": "BBC Health report visual.",
+      "hi": "BBC Health रिपोर्ट का प्रतीकात्मक चित्र।"
+    },
+    "sourceName": "BBC Health",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&amp;at_campaign=rss",
+    "readTime": "3 min",
+    "keywords": [
+      "health",
+      "Global Health",
+      "2026-12-24"
+    ],
+    "en": {
+      "title": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
+      "summary": "Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.",
+      "locationDetail": "Global Health",
+      "whyItMatters": "Major global development tracked by WorldPulse Daily.",
+      "keyFacts": [
+        "Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England."
+      ],
+      "body": [
+        "Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England."
+      ]
+    },
+    "hi": {
+      "title": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
+      "summary": "Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.",
+      "locationDetail": "वैश्विक स्वास्थ्य",
+      "whyItMatters": "WorldPulse Daily द्वारा ट्रैक की गई प्रमुख वैश्विक ख़बर।",
+      "keyFacts": [
+        "Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England."
+      ],
+      "body": [
+        "Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England."
+      ]
+    }
+  },
+  {
+    "id": "musk-s-spacex-says-it-restricted-satellite-speeds-in-ukraine-2026-12-24",
+    "slug": "musk-s-spacex-says-it-restricted-satellite-speeds-in-ukraine-2026-12-24",
+    "date": "2026-12-24",
+    "timeIst": "14:46 UTC",
+    "category": "tech",
+    "tags": [
+      "trending",
+      "tech"
+    ],
+    "countryCode": "GLOBAL",
+    "countryLabel": {
+      "en": "Tech",
+      "hi": "टेक्नोलॉजी"
+    },
+    "countryFlag": "🌐",
+    "badge": {
+      "en": "Auto Digest",
+      "hi": "दैनिक अपडेट"
+    },
+    "featured": false,
+    "location": {
+      "en": "Tech",
+      "hi": "टेक्नोलॉजी"
+    },
+    "image": "./images/ai_chip_global.jpg",
+    "imageCaption": {
+      "en": "BBC Tech report visual.",
+      "hi": "BBC Tech रिपोर्ट का प्रतीकात्मक चित्र।"
+    },
+    "sourceName": "BBC Tech",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&amp;at_campaign=rss",
+    "readTime": "3 min",
+    "keywords": [
+      "tech",
+      "Tech",
+      "2026-12-24"
+    ],
+    "en": {
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "locationDetail": "Tech",
+      "whyItMatters": "Major global development tracked by WorldPulse Daily.",
+      "keyFacts": [
+        "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
+      ],
+      "body": [
+        "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
+      ]
+    },
+    "hi": {
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "locationDetail": "टेक्नोलॉजी",
+      "whyItMatters": "WorldPulse Daily द्वारा ट्रैक की गई प्रमुख वैश्विक ख़बर।",
+      "keyFacts": [
+        "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
+      ],
+      "body": [
+        "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
+      ]
+    }
+  },
+  {
     "id": "spacex-starship-flight-16-double-catch",
     "slug": "spacex-starship-flight-16-double-catch",
     "date": "2026-12-22",
     "timeIst": "22:32 UTC+05:30",
     "category": "tech",
-    "tags": ["viral", "science", "space"],
+    "tags": [
+      "viral",
+      "science",
+      "space"
+    ],
     "countryCode": "US",
-    "countryLabel": { "en": "United States", "hi": "अमेरिका" },
+    "countryLabel": {
+      "en": "United States",
+      "hi": "अमेरिका"
+    },
     "countryFlag": "🇺🇸",
-    "badge": { "en": "Trending #1", "hi": "ट्रेंडिंग #1" },
+    "badge": {
+      "en": "Trending #1",
+      "hi": "ट्रेंडिंग #1"
+    },
     "featured": true,
-    "location": { "en": "Starbase, Texas, USA", "hi": "स्टारबेस, टेक्सास, अमेरिका" },
+    "location": {
+      "en": "Starbase, Texas, USA",
+      "hi": "स्टारबेस, टेक्सास, अमेरिका"
+    },
     "image": "./images/starship_catch.jpg",
     "imageCaption": {
       "en": "Illustration representing Starship Flight 16's historic launch tower recovery at Starbase, Texas.",
@@ -20,7 +285,13 @@
     "sourceName": "The Guardian / SpaceX",
     "sourceUrl": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture",
     "readTime": "4 min",
-    "keywords": ["SpaceX Starship Flight 16", "first full rocket recovery", "Starlink V3", "Elon Musk", "NASA Artemis III"],
+    "keywords": [
+      "SpaceX Starship Flight 16",
+      "first full rocket recovery",
+      "Starlink V3",
+      "Elon Musk",
+      "NASA Artemis III"
+    ],
     "en": {
       "title": "SpaceX Makes History: Starship Flight 16 Completes First Full Orbital Rocket Recovery",
       "summary": "After lifting off from Starbase, Texas, SpaceX caught both the Super Heavy V3 booster and the returning Ship 43 spacecraft in giant launch-tower arms — a milestone first in spaceflight history.",
@@ -64,13 +335,26 @@
     "date": "2026-12-24",
     "timeIst": "08:15 IST",
     "category": "education",
-    "tags": ["trending", "india", "markets"],
+    "tags": [
+      "trending",
+      "india",
+      "markets"
+    ],
     "countryCode": "IN",
-    "countryLabel": { "en": "India", "hi": "भारत" },
+    "countryLabel": {
+      "en": "India",
+      "hi": "भारत"
+    },
     "countryFlag": "🇮🇳",
-    "badge": { "en": "Today · Dec 24", "hi": "आज · 24 दिसंबर" },
+    "badge": {
+      "en": "Today · Dec 24",
+      "hi": "आज · 24 दिसंबर"
+    },
     "featured": false,
-    "location": { "en": "Indore & Mumbai, India", "hi": "इंदौर और मुंबई, भारत" },
+    "location": {
+      "en": "Indore & Mumbai, India",
+      "hi": "इंदौर और मुंबई, भारत"
+    },
     "image": "./images/india_campus_students.jpg",
     "imageCaption": {
       "en": "Indian management aspirants across campuses respond as CAT 2026 results go live ahead of IIM admissions.",
@@ -79,7 +363,12 @@
     "sourceName": "The Indian Express",
     "sourceUrl": "https://indianexpress.com/article/education/today-news-headlines-for-school-assembly-december-24-2026-lok-sabha-parliament-winter-session-donald-trump-shreyas-iyer-iaf-htt-40-ankur-pakistan-afghanistan-attack-stock-market-sensex-nifty-cat-2026-11017859/",
     "readTime": "3 min",
-    "keywords": ["CAT 2026 result", "IIM Indore", "MBA admissions India", "Sensex Nifty Dec 24"],
+    "keywords": [
+      "CAT 2026 result",
+      "IIM Indore",
+      "MBA admissions India",
+      "Sensex Nifty Dec 24"
+    ],
     "en": {
       "title": "IIM Indore Releases CAT 2026 Results: Admissions Race Begins Across India's Top B-Schools",
       "summary": "Candidates can now download their official CAT 2026 scorecards as India's premier management institutes prepare shortlist cutoffs for the 2027 academic session.",
@@ -119,13 +408,26 @@
     "date": "2026-12-24",
     "timeIst": "07:40 IST",
     "category": "business",
-    "tags": ["markets", "trending", "tech"],
+    "tags": [
+      "markets",
+      "trending",
+      "tech"
+    ],
     "countryCode": "GLOBAL",
-    "countryLabel": { "en": "Global / Asia", "hi": "वैश्विक / एशिया" },
+    "countryLabel": {
+      "en": "Global / Asia",
+      "hi": "वैश्विक / एशिया"
+    },
     "countryFlag": "🌐",
-    "badge": { "en": "Markets · Dec 24", "hi": "बाज़ार · 24 दिसंबर" },
+    "badge": {
+      "en": "Markets · Dec 24",
+      "hi": "बाज़ार · 24 दिसंबर"
+    },
     "featured": false,
-    "location": { "en": "Tokyo, Hong Kong, New York & Mumbai", "hi": "टोक्यो, हांगकांग, न्यूयॉर्क और मुंबई" },
+    "location": {
+      "en": "Tokyo, Hong Kong, New York & Mumbai",
+      "hi": "टोक्यो, हांगकांग, न्यूयॉर्क और मुंबई"
+    },
     "image": "./images/global_markets_desk.jpg",
     "imageCaption": {
       "en": "Asian financial markets open higher on Dec 24 morning as easing crude oil steadies investor sentiment.",
@@ -134,7 +436,12 @@
     "sourceName": "HDFC Sky / Global Markets",
     "sourceUrl": "https://hdfcsky.com/news/global-markets-today-december-24-2026-asia-rises-wall-street-gains-on-nvidia-oil-prices-ease-india-sees-cautious-open",
     "readTime": "3 min",
-    "keywords": ["global stock market Dec 24 2026", "Sensex Nifty today", "Nvidia stock", "oil prices ease"],
+    "keywords": [
+      "global stock market Dec 24 2026",
+      "Sensex Nifty today",
+      "Nvidia stock",
+      "oil prices ease"
+    ],
     "en": {
       "title": "Global Markets Rise Ahead of Christmas Eve as Asia Gains, Oil Eases and India Eyes Cautious Open",
       "summary": "Asian equities tracked Wall Street's rebound led by semiconductor stocks while softening crude prices gave relief to energy-importing economies including India.",
@@ -174,13 +481,26 @@
     "date": "2026-12-23",
     "timeIst": "10:20 IST",
     "category": "world",
-    "tags": ["india", "viral", "weather"],
+    "tags": [
+      "india",
+      "viral",
+      "weather"
+    ],
     "countryCode": "IN",
-    "countryLabel": { "en": "India", "hi": "भारत" },
+    "countryLabel": {
+      "en": "India",
+      "hi": "भारत"
+    },
     "countryFlag": "🇮🇳",
-    "badge": { "en": "Kal · Dec 23", "hi": "कल · 23 दिसंबर" },
+    "badge": {
+      "en": "Kal · Dec 23",
+      "hi": "कल · 23 दिसंबर"
+    },
     "featured": false,
-    "location": { "en": "New Delhi, India", "hi": "नई दिल्ली, भारत" },
+    "location": {
+      "en": "New Delhi, India",
+      "hi": "नई दिल्ली, भारत"
+    },
     "image": "./images/delhi_fog_airport.jpg",
     "imageCaption": {
       "en": "Thick winter fog across northern India reduced runway visibility sharply at Delhi's IGI Airport.",
@@ -189,7 +509,11 @@
     "sourceName": "The Hindu",
     "sourceUrl": "https://www.thehindu.com/news/top-news-of-the-day-december-23-2026/article71848789.ece",
     "readTime": "3 min",
-    "keywords": ["Delhi fog flights delayed", "IGI Airport Dec 23 2026", "winter weather India"],
+    "keywords": [
+      "Delhi fog flights delayed",
+      "IGI Airport Dec 23 2026",
+      "winter weather India"
+    ],
     "en": {
       "title": "Dense Fog Disrupts Delhi IGI Airport: Over 150 Flights Delayed, 20+ Cancelled",
       "summary": "Severe winter mist dragged runway visual range down to 75 metres at Indira Gandhi International Airport, stranding passengers inside parked aircraft for hours.",
@@ -229,13 +553,26 @@
     "date": "2026-12-23",
     "timeIst": "18:45 IST",
     "category": "entertainment",
-    "tags": ["viral", "world", "culture"],
+    "tags": [
+      "viral",
+      "world",
+      "culture"
+    ],
     "countryCode": "US",
-    "countryLabel": { "en": "United States", "hi": "अमेरिका" },
+    "countryLabel": {
+      "en": "United States",
+      "hi": "अमेरिका"
+    },
     "countryFlag": "🇺🇸",
-    "badge": { "en": "Global Tribute", "hi": "वैश्विक श्रद्धांजलि" },
+    "badge": {
+      "en": "Global Tribute",
+      "hi": "वैश्विक श्रद्धांजलि"
+    },
     "featured": false,
-    "location": { "en": "California, United States", "hi": "कैलिफ़ोर्निया, अमेरिका" },
+    "location": {
+      "en": "California, United States",
+      "hi": "कैलिफ़ोर्निया, अमेरिका"
+    },
     "image": "./images/hollywood_cinema_tribute.jpg",
     "imageCaption": {
       "en": "World cinema mourns the passing of legendary actor and four-time Oscar-winning filmmaker Clint Eastwood at 96.",
@@ -244,7 +581,12 @@
     "sourceName": "The Hindu",
     "sourceUrl": "https://www.thehindu.com/news/top-news-of-the-day-december-23-2026/article71848789.ece",
     "readTime": "4 min",
-    "keywords": ["Clint Eastwood death", "Clint Eastwood 96", "Oscar winner", "cinema tribute 2026"],
+    "keywords": [
+      "Clint Eastwood death",
+      "Clint Eastwood 96",
+      "Oscar winner",
+      "cinema tribute 2026"
+    ],
     "en": {
       "title": "Cinema Icon Clint Eastwood Dies at 96: Remembering Seven Decades of Unforgettable Film",
       "summary": "From classic spaghetti Westerns to Oscar-winning directorial masterpieces, Clint Eastwood shaped global storytelling for more than seventy years.",
@@ -284,13 +626,26 @@
     "date": "2026-12-23",
     "timeIst": "15:10 IST",
     "category": "health",
-    "tags": ["health", "world", "positive"],
+    "tags": [
+      "health",
+      "world",
+      "positive"
+    ],
     "countryCode": "KE",
-    "countryLabel": { "en": "Kenya", "hi": "केन्या" },
+    "countryLabel": {
+      "en": "Kenya",
+      "hi": "केन्या"
+    },
     "countryFlag": "🇰🇪",
-    "badge": { "en": "Health Milestone", "hi": "स्वास्थ्य उपलब्धि" },
+    "badge": {
+      "en": "Health Milestone",
+      "hi": "स्वास्थ्य उपलब्धि"
+    },
     "featured": false,
-    "location": { "en": "Nairobi, Kenya", "hi": "नैरोबी, केन्या" },
+    "location": {
+      "en": "Nairobi, Kenya",
+      "hi": "नैरोबी, केन्या"
+    },
     "image": "./images/kenya_health_recovery.jpg",
     "imageCaption": {
       "en": "Health teams in Kenya celebrated completing the mandatory 42-day zero-transmission countdown.",
@@ -299,7 +654,11 @@
     "sourceName": "NaTHNaC / TravelHealthPro",
     "sourceUrl": "https://travelhealthpro.org.uk/outbreaks",
     "readTime": "3 min",
-    "keywords": ["Kenya Ebola free", "December 23 2026 health news", "Africa public health"],
+    "keywords": [
+      "Kenya Ebola free",
+      "December 23 2026 health news",
+      "Africa public health"
+    ],
     "en": {
       "title": "Good Health News: Kenya Officially Declared Free of Ebola Bundibugyo Virus",
       "summary": "Following a successful 42-day countdown with zero new cases since November 12, Kenya's Ministry of Health declared the country free of the Ebola Bundibugyo outbreak.",
@@ -339,13 +698,26 @@
     "date": "2026-12-22",
     "timeIst": "20:05 IST",
     "category": "entertainment",
-    "tags": ["viral", "trending", "india"],
+    "tags": [
+      "viral",
+      "trending",
+      "india"
+    ],
     "countryCode": "GLOBAL",
-    "countryLabel": { "en": "Global & India", "hi": "वैश्विक और भारत" },
+    "countryLabel": {
+      "en": "Global & India",
+      "hi": "वैश्विक और भारत"
+    },
     "countryFlag": "🌍",
-    "badge": { "en": "Box Office Viral", "hi": "बॉक्स ऑफ़िस वायरल" },
+    "badge": {
+      "en": "Box Office Viral",
+      "hi": "बॉक्स ऑफ़िस वायरल"
+    },
     "featured": false,
-    "location": { "en": "Global Cinemas & India", "hi": "दुनिया भर के सिनेमाघर और भारत" },
+    "location": {
+      "en": "Global Cinemas & India",
+      "hi": "दुनिया भर के सिनेमाघर और भारत"
+    },
     "image": "./images/cinema_blockbuster_global.jpg",
     "imageCaption": {
       "en": "Packed multiplex audiences worldwide propelled Avengers: Doomsday past the $1 billion milestone in six days.",
@@ -354,7 +726,12 @@
     "sourceName": "The Walt Disney Company / Sacnilk",
     "sourceUrl": "https://thewaltdisneycompany.com/news/avengers-doomsday-one-billion-global-box-office/",
     "readTime": "3 min",
-    "keywords": ["Avengers Doomsday box office", "1 billion dollars", "India collection 418 crore", "Russo Brothers"],
+    "keywords": [
+      "Avengers Doomsday box office",
+      "1 billion dollars",
+      "India collection 418 crore",
+      "Russo Brothers"
+    ],
     "en": {
       "title": "Avengers: Doomsday Crosses $1 Billion Globally in Just 6 Days; Sets All-Time Record in India",
       "summary": "Despite mixed critic reviews, massive fan turnout pushed Marvel's event blockbuster past $1 billion worldwide and delivered the biggest English first week ever in India.",
@@ -394,13 +771,26 @@
     "date": "2026-12-22",
     "timeIst": "16:30 IST",
     "category": "business",
-    "tags": ["tech", "world", "trending"],
+    "tags": [
+      "tech",
+      "world",
+      "trending"
+    ],
     "countryCode": "US",
-    "countryLabel": { "en": "USA & China", "hi": "अमेरिका और चीन" },
+    "countryLabel": {
+      "en": "USA & China",
+      "hi": "अमेरिका और चीन"
+    },
     "countryFlag": "🇺🇸",
-    "badge": { "en": "Tech Policy", "hi": "टेक नीति" },
+    "badge": {
+      "en": "Tech Policy",
+      "hi": "टेक नीति"
+    },
     "featured": false,
-    "location": { "en": "Washington, D.C. & Beijing", "hi": "वॉशिंगटन डीसी और बीजिंग" },
+    "location": {
+      "en": "Washington, D.C. & Beijing",
+      "hi": "वॉशिंगटन डीसी और बीजिंग"
+    },
     "image": "./images/ai_chip_global.jpg",
     "imageCaption": {
       "en": "Advanced AI semiconductor wafers sit at the center of intensifying U.S.–China technology export rules.",
@@ -409,7 +799,11 @@
     "sourceName": "The Hindu",
     "sourceUrl": "https://www.thehindu.com/news/top-news-of-the-day-december-22-2026/article71844902.ece",
     "readTime": "4 min",
-    "keywords": ["US China AI chip export controls", "semiconductor bill 2026", "AI hardware"],
+    "keywords": [
+      "US China AI chip export controls",
+      "semiconductor bill 2026",
+      "AI hardware"
+    ],
     "en": {
       "title": "U.S. Lawmakers Pass Tighter AI Chip Export Controls; Beijing Warns of 'Resolute Measures'",
       "summary": "A major bipartisan semiconductor export bill aimed at advanced AI chips cleared U.S. lawmakers unanimously, triggering sharp diplomatic pushback from Beijing.",
@@ -449,13 +843,26 @@
     "date": "2026-12-22",
     "timeIst": "22:55 IST",
     "category": "sports",
-    "tags": ["india", "viral", "cricket"],
+    "tags": [
+      "india",
+      "viral",
+      "cricket"
+    ],
     "countryCode": "IN",
-    "countryLabel": { "en": "India", "hi": "भारत" },
+    "countryLabel": {
+      "en": "India",
+      "hi": "भारत"
+    },
     "countryFlag": "🇮🇳",
-    "badge": { "en": "Sports · Dec 22", "hi": "खेल · 22 दिसंबर" },
+    "badge": {
+      "en": "Sports · Dec 22",
+      "hi": "खेल · 22 दिसंबर"
+    },
     "featured": false,
-    "location": { "en": "Rajkot, Gujarat, India", "hi": "राजकोट, गुजरात, भारत" },
+    "location": {
+      "en": "Rajkot, Gujarat, India",
+      "hi": "राजकोट, गुजरात, भारत"
+    },
     "image": "./images/cricket_rajkot_night.jpg",
     "imageCaption": {
       "en": "Packed floodlit stadium atmosphere as India defeated Sri Lanka by 5 wickets in the opening T20I in Rajkot.",
@@ -464,7 +871,11 @@
     "sourceName": "The Indian Express",
     "sourceUrl": "https://indianexpress.com/article/education/today-news-headlines-for-school-assembly-december-23-2026-11016340/",
     "readTime": "3 min",
-    "keywords": ["India vs Sri Lanka 1st T20I", "Rajkot cricket Dec 22 2026", "Shreyas Iyer captain"],
+    "keywords": [
+      "India vs Sri Lanka 1st T20I",
+      "Rajkot cricket Dec 22 2026",
+      "Shreyas Iyer captain"
+    ],
     "en": {
       "title": "India Beats Sri Lanka by 5 Wickets in 1st T20I at Rajkot, Takes 1-0 Series Lead",
       "summary": "Under skipper Shreyas Iyer, India produced a disciplined chase at Niranjan Shah Stadium in Rajkot to open the three-match T20I series with a confident win.",
@@ -504,13 +915,26 @@
     "date": "2026-12-22",
     "timeIst": "12:15 IST",
     "category": "health",
-    "tags": ["health", "world", "science"],
+    "tags": [
+      "health",
+      "world",
+      "science"
+    ],
     "countryCode": "CN",
-    "countryLabel": { "en": "China", "hi": "चीन" },
+    "countryLabel": {
+      "en": "China",
+      "hi": "चीन"
+    },
     "countryFlag": "🇨🇳",
-    "badge": { "en": "WHO Watch", "hi": "WHO निगरानी" },
+    "badge": {
+      "en": "WHO Watch",
+      "hi": "WHO निगरानी"
+    },
     "featured": false,
-    "location": { "en": "Urumqi, Xinjiang, China", "hi": "उरुमकी, शिनजियांग, चीन" },
+    "location": {
+      "en": "Urumqi, Xinjiang, China",
+      "hi": "उरुमकी, शिनजियांग, चीन"
+    },
     "image": "./images/health_who_lab.jpg",
     "imageCaption": {
       "en": "Global public health researchers are monitoring contact-tracing updates after three confirmed MERS-CoV cases in Urumqi.",
@@ -519,7 +943,11 @@
     "sourceName": "WHO / LSHTM",
     "sourceUrl": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638",
     "readTime": "4 min",
-    "keywords": ["WHO MERS China 2026", "Urumqi health update", "MERS-CoV investigation"],
+    "keywords": [
+      "WHO MERS China 2026",
+      "Urumqi health update",
+      "MERS-CoV investigation"
+    ],
     "en": {
       "title": "Health Watch: WHO Investigates 3 Unexplained MERS-CoV Cases in Urumqi, China",
       "summary": "Public health agencies are reviewing 367 traced contacts after China reported three confirmed MERS cases — including one death — with no reported travel or camel exposure.",
