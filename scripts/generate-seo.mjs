@@ -6,7 +6,7 @@ const articlesPath = path.join(root, 'src', 'data', 'articles.json');
 const publicDir = path.join(root, 'public');
 
 const articles = JSON.parse(fs.readFileSync(articlesPath, 'utf8'));
-const baseUrl = process.env.SITE_URL || 'https://your-username.github.io/worldpulse-daily';
+const baseUrl = process.env.SITE_URL || 'https://businesswalaravindraprajapat-del.github.io/worldpulse-daily';
 const today = new Date().toISOString().slice(0, 10);
 
 function escapeXml(str = '') {

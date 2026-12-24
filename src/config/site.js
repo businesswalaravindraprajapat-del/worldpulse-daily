@@ -9,7 +9,7 @@ export const SITE_CONFIG = {
     en: 'Global Viral & Trending News in Your Language',
     hi: 'दुनिया की हर बड़ी और वायरल ख़बर — रोज़ आपकी भाषा में'
   },
-  siteUrl: 'https://your-username.github.io/worldpulse-daily',
+  siteUrl: 'https://businesswalaravindraprajapat-del.github.io/worldpulse-daily',
   contactEmail: 'ads@worldpulsedaily.example',
   whatsappNumber: '', // e.g. '919876543210' (without +) for direct ad inquiries
   social: {
@@ -75,7 +75,7 @@ export const SITE_CONFIG = {
 
   // Optional GitHub repo info for direct one-click commits from Creator Studio
   github: {
-    owner: '',
+    owner: 'businesswalaravindraprajapat-del',
     repo: 'worldpulse-daily',
     branch: 'main'
   },
