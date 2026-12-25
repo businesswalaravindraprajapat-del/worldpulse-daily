@@ -264,21 +264,31 @@ function MockTestRunner({ test, lang, dualMode, onExit }) {
             </button>
             <div style={{ display: 'flex', gap: 10 }}>
               {currentIdx < test.questions.length - 1 ? (
-                <button
-                  type="button"
-                  className="primary-btn"
-                  onClick={() => setCurrentIdx((i) => Math.min(test.questions.length - 1, i + 1))}
-                >
-                  {displayLang === 'hi' ? 'अगला' : 'Next'} →
-                </button>
+                <>
+                  <button
+                    type="button"
+                    className="primary-btn"
+                    onClick={() => setCurrentIdx((i) => Math.min(test.questions.length - 1, i + 1))}
+                  >
+                    {displayLang === 'hi' ? 'अगला' : 'Next'} →
+                  </button>
+                  <button
+                    type="button"
+                    className="secondary-btn"
+                    onClick={() => {
+                      const remaining = test.questions.length - Object.keys(answers).length;
+                      if (remaining > 0 && !window.confirm(displayLang === 'hi' ? `अभी ${remaining} प्रश्न बाकी हैं। क्या आप टेस्ट समाप्त करना चाहते हैं?` : `${remaining} question(s) are unanswered. Finish test now?`)) return;
+                      setSubmitted(true);
+                    }}
+                  >
+                    {displayLang === 'hi' ? 'स्कोर देखें' : 'Finish Early'}
+                  </button>
+                </>
               ) : (
                 <button type="button" className="primary-btn" onClick={() => setSubmitted(true)}>
                   {displayLang === 'hi' ? 'टेस्ट सबमिट करें' : 'Submit Test'}
                 </button>
               )}
-              <button type="button" className="secondary-btn" onClick={() => setSubmitted(true)}>
-                {displayLang === 'hi' ? 'स्कोर देखें' : 'Finish Early'}
-              </button>
             </div>
           </div>
         </>
@@ -450,32 +460,32 @@ export default function ExamsPage({ lang, dualMode, country, onCountryChange, on
                 </div>
 
                 <div className="exam-actions">
-                  {exam.links.resultUrl && (
+                  {exam.links.resultUrl && exam.status === 'result_out' && (
                     <a
                       href={exam.links.resultUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className={`exam-link-btn ${exam.status === 'result_out' ? 'primary' : ''}`}
+                      className="exam-link-btn primary"
                     >
-                      <Award size={13} /> {displayLang === 'hi' ? 'रिज़ल्ट' : 'Result'}
+                      <Award size={13} /> {displayLang === 'hi' ? 'रिज़ल्ट देखें' : 'Check Result'}
                     </a>
                   )}
-                  {exam.links.admitCardUrl && (
+                  {exam.links.admitCardUrl && exam.status === 'admit_card' && (
                     <a
                       href={exam.links.admitCardUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className={`exam-link-btn ${exam.status === 'admit_card' ? 'primary' : ''}`}
+                      className="exam-link-btn primary"
                     >
                       <Ticket size={13} /> {displayLang === 'hi' ? 'एडमिट कार्ड' : 'Admit Card'}
                     </a>
                   )}
-                  {exam.links.citySlipUrl && (
+                  {exam.links.citySlipUrl && exam.status === 'city_slip' && (
                     <a
                       href={exam.links.citySlipUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className={`exam-link-btn ${exam.status === 'city_slip' ? 'primary' : ''}`}
+                      className="exam-link-btn primary"
                     >
                       <MapPin size={13} /> {displayLang === 'hi' ? 'सिटी स्लिप' : 'City Slip'}
                     </a>
@@ -486,7 +496,7 @@ export default function ExamsPage({ lang, dualMode, country, onCountryChange, on
                     </a>
                   )}
                   <a href={exam.links.officialUrl} target="_blank" rel="noopener noreferrer" className="exam-link-btn">
-                    {displayLang === 'hi' ? 'ऑफ़िशियल साइट' : 'Official Site'} <ExternalLink size={12} />
+                    {displayLang === 'hi' ? 'ऑफ़िशियल पोर्टल' : 'Official Portal'} <ExternalLink size={12} />
                   </a>
                 </div>
               </article>
@@ -544,7 +554,7 @@ export default function ExamsPage({ lang, dualMode, country, onCountryChange, on
                 <div className="meta-row">
                   <span><Clock size={13} style={{ verticalAlign: 'middle' }} /> {t.durationMin} min</span>
                   <span>•</span>
-                  <span>{t.questions.length} {displayLang === 'hi' ? 'प्रश्न (EN + हिन्दी व्याख्या)' : 'MCQs (with EN + HI explanations)'}</span>
+                  <span>{displayLang === 'hi' ? `क्विक ${t.questions.length}-MCQ अभ्यास (EN + हिन्दी व्याख्या)` : `Quick ${t.questions.length}-MCQ Practice (EN + HI explanations)`}</span>
                 </div>
                 <div style={{ marginTop: 'auto', paddingTop: 8 }}>
                   <button

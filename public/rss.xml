@@ -1,18 +1,128 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
   <channel>
     <title>WorldPulse Daily — Global Viral &amp; Trending News (EN + HI)</title>
     <link>https://businesswalaravindraprajapat-del.github.io/worldpulse-daily</link>
-    <description>Daily global headlines, viral stories, health watch &amp; date-wise news digests in English and Hindi.</description>
+    <atom:link href="https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/rss.xml" rel="self" type="application/rss+xml" />
+    <description>Daily global headlines, viral stories, Exam Results/Admit Cards &amp; date-wise news digests in English and Hindi.</description>
     <language>en-in</language>
-    <lastBuildDate>Thu, 24 Dec 2026 14:38:38 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 08:51:36 GMT</lastBuildDate>
     <item>
-      <title>SpaceX Makes History: Starship Flight 16 Completes First Full Orbital Rocket Recovery | SpaceX ने रचा इतिहास: Starship Flight 16 के दोनों हिस्से पहली बार लॉन्च टॉवर ने सुरक्षित पकड़े</title>
-      <link>https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/#/article/spacex-starship-flight-16-double-catch</link>
-      <guid isPermaLink="false">spacex-starship-flight-16-double-catch</guid>
-      <pubDate>Tue, 22 Dec 2026 06:00:00 GMT</pubDate>
+      <title>December 25 Special: India Marks Christmas 2026 &amp; Good Governance Day on Vajpayee’s 102nd Birth Anniversary | 25 दिसंबर विशेष: क्रिसमस 2026 के साथ देशभर में अटल जी की 102वीं जयंती पर ‘सुशासन दिवस’</title>
+      <link>https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/#/article/christmas-good-governance-day-india-2026</link>
+      <guid isPermaLink="false">christmas-good-governance-day-india-2026</guid>
+      <pubDate>Fri, 25 Dec 2026 06:00:00 GMT</pubDate>
+      <category>world</category>
+      <media:content url="https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/images/christmas_india_2026.jpg" medium="image" />
+      <description>Citizens across India celebrated Christmas alongside Good Governance Day (Sushasan Divas) honoring former Prime Minister Atal Bihari Vajpayee, with nationwide tributes and public-service pledges. — आज पूरे भारत में क्रिसमस के उत्साह के साथ पूर्व प्रधानमंत्री अटल बिहारी वाजपेयी की 102वीं जयंती को ‘सुशासन दिवस’ के रूप में मनाया जा रहा है।</description>
+    </item>
+    <item>
+      <title>India Seals T20I Series 2-0: Beats Sri Lanka by 30 Runs in Cuttack Under Shreyas Iyer | भारत ने कटक में श्रीलंका को 30 रन से हराकर T20I सीरीज़ 2-0 से अपने नाम की</title>
+      <link>https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/#/article/india-seals-t20i-series-vs-sri-lanka-cuttack-2026</link>
+      <guid isPermaLink="false">india-seals-t20i-series-vs-sri-lanka-cuttack-2026</guid>
+      <pubDate>Fri, 25 Dec 2026 06:00:00 GMT</pubDate>
+      <category>sports</category>
+      <media:content url="https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/images/cricket_rajkot_night.jpg" medium="image" />
+      <description>Explosive top-order batting led by Ishan Kishan, Abhishek Sharma, and Vaibhav Sooryavanshi powered India to a decisive 30-run win at Barabati Stadium on Dec 24 night. — ईशान किशन, अभिषेक शर्मा और वैभव सूर्यवंशी की तेज़ बल्लेबाज़ी के दम पर भारत ने बाराबती स्टेडियम में शानदार जीत दर्ज कर सीरीज़ में अजेय बढ़त बनाई।</description>
+    </item>
+    <item>
+      <title>Peru Landslide Death Toll Rises to 64 Amid Record El Niño Rains; 10,000+ Residents Cut Off | पेरू में भीषण भूस्खलन से मरने वालों की संख्या 64 पहुंची, रिकॉर्ड एल-नीनो बारिश से 10,000+ लोग कटे</title>
+      <link>https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/#/article/peru-landslide-el-nino-death-toll-64-dec-25</link>
+      <guid isPermaLink="false">peru-landslide-el-nino-death-toll-64-dec-25</guid>
+      <pubDate>Fri, 25 Dec 2026 06:00:00 GMT</pubDate>
+      <category>world</category>
+      <media:content url="https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/images/peru_andes_rescue.jpg" medium="image" />
+      <description>A massive mudslide in southern Peru’s Puno region blocked a key stretch of the Interoceanic Highway, prompting President Keiko Fujimori to cancel foreign travel to lead rescue efforts. — दक्षिणी पेरू के पूनो क्षेत्र में इंटरओशनिक हाईवे का बड़ा हिस्सा धंस गया है। राष्ट्रपति केइको फुजीमोरी ने विदेश दौरा रद्द कर राहत कार्यों की कमान संभाली।</description>
+    </item>
+    <item>
+      <title>Strait of Hormuz Alert on Day 300: Tanker Incidents Reported Off Oman as Global Oil Traders Watch Closely | होर्मुज जलडमरूमध्य पर फिर बढ़ा अलर्ट: ओमान के पास टैंकर घटना के बाद कच्चे तेल बाज़ार की पैनी नज़र</title>
+      <link>https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/#/article/strait-of-hormuz-maritime-alerts-day-300-dec-25</link>
+      <guid isPermaLink="false">strait-of-hormuz-maritime-alerts-day-300-dec-25</guid>
+      <pubDate>Fri, 25 Dec 2026 06:00:00 GMT</pubDate>
+      <category>world</category>
+      <media:content url="https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/images/hormuz_maritime_watch.jpg" medium="image" />
+      <description>Heightened maritime alerts near Oman’s Khasab coast and sharp statements between Washington and Tehran keep global energy shipping under intense scrutiny on December 25. — ओमान के खसब तट के पास समुद्री सुरक्षा घटना और अमेरिका-ईरान के कड़े बयानों के बीच 25 दिसंबर को वैश्विक ऊर्जा मार्ग पर सतर्कता बढ़ा दी गई है।</description>
+    </item>
+    <item>
+      <title>What’s Coming Next: CES 2027 Preview (Jan 6–9) — Everyday AI Agents, Humanoids &amp; Smart Glasses | आगे क्या बड़ा होने वाला है: CES 2027 (6–9 जनवरी) में AI एजेंट्स, ह्यूमनॉइड रोबोट और स्मार्ट ग्लासेज़ पर नज़र</title>
+      <link>https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/#/article/ces-2027-preview-ai-agents-robots-jan-6</link>
+      <guid isPermaLink="false">ces-2027-preview-ai-agents-robots-jan-6</guid>
+      <pubDate>Fri, 25 Dec 2026 06:00:00 GMT</pubDate>
       <category>tech</category>
-      <description>After lifting off from Starbase, Texas, SpaceX caught both the Super Heavy V3 booster and the returning Ship 43 spacecraft in giant launch-tower arms — a milestone first in spaceflight history. — टेक्सास के स्टारबेस से उड़ान भरने के बाद SpaceX ने सुपर हेवी बूस्टर और कक्षा से लौटते शिप 43 — दोनों को पहली बार विशाल रोबोटिक आर्म्स से सुरक्षित कैच किया।</description>
+      <media:content url="https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/images/ces_2027_tech_preview.jpg" medium="image" />
+      <description>The world’s biggest consumer tech show kicks off in Las Vegas in less than two weeks, shifting AI from chat demos into robots, AR wearables, laptops, and home automation. — सिर्फ़ दो हफ़्ते बाद लास वेगास में दुनिया का सबसे बड़ा टेक शो शुरू होने जा रहा है, जहाँ AI चैट से आगे बढ़कर रोबोट, स्मार्ट चश्मों और घरों में दिखेगा।</description>
+    </item>
+    <item>
+      <title>&apos;We&apos;re on constant combat alert&apos;: Uneasy Christmas near Ukraine front line as ceasefire begins | ‘हम लगातार अलर्ट पर हैं’: युद्धविराम की शुरुआत के बीच यूक्रेन मोर्चे पर तनावभरा क्रिसमस</title>
+      <link>https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/#/article/we-re-on-constant-combat-alert-uneasy-christmas-near-ukraine-2026-12-25</link>
+      <guid isPermaLink="false">we-re-on-constant-combat-alert-uneasy-christmas-near-ukraine-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 06:00:00 GMT</pubDate>
+      <category>world</category>
+      <media:content url="https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/images/global_markets_desk.jpg" medium="image" />
+      <description>Troops near Sumy tell the BBC they won&apos;t hesitate to act if Russian forces appear to be preparing to attack. — सुमी सीमा के पास तैनात यूक्रेनी सैनिकों ने कहा कि यदि रूसी सेना हमला करती है तो वे तुरंत जवाब देने के लिए पूरी तरह तैयार हैं।</description>
+    </item>
+    <item>
+      <title>Odisha govt. hails Union Cabinet’s approval of two key railway projects | ओडिशा सरकार ने दो प्रमुख रेलवे परियोजनाओं को कैबिनेट की मंज़ूरी का स्वागत किया (₹11,220 करोड़)</title>
+      <link>https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/#/article/odisha-govt-hails-union-cabinet-s-approval-of-two-key-railwa-2026-12-25</link>
+      <guid isPermaLink="false">odisha-govt-hails-union-cabinet-s-approval-of-two-key-railwa-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 06:00:00 GMT</pubDate>
+      <category>world</category>
+      <media:content url="https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/images/delhi_fog_airport.jpg" medium="image" />
+      <description>Industrial projects are an estimated investment of ₹11,220 crore linking Talcher coalfield, which is country’s largest power-grade coal reserve — ₹11,220 करोड़ के अनुमानित निवेश वाली ये औद्योगिक रेल परियोजनाएं देश के सबसे बड़े कोयला भंडार तालचेर कोलफील्ड को जोड़ेंगी।</description>
+    </item>
+    <item>
+      <title>What it&apos;s like to work the Christmas shift - by those on the NHS front line | क्रिसमस पर भी ड्यूटी: NHS स्वास्थ्य कर्मियों ने बताया मरीज़ों की सेवा का अनुभव</title>
+      <link>https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/#/article/what-it-s-like-to-work-the-christmas-shift-by-those-on-the-n-2026-12-25</link>
+      <guid isPermaLink="false">what-it-s-like-to-work-the-christmas-shift-by-those-on-the-n-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 06:00:00 GMT</pubDate>
+      <category>health</category>
+      <media:content url="https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/images/health_who_lab.jpg" medium="image" />
+      <description>We spoke to health professionals up and down the country about why they really value their Christmas working for their patients. — ब्रिटेन के डॉक्टरों और नर्सों ने साझा किया कि छुट्टी के दिन भी अस्पताल में मरीज़ों की देखभाल करना उनके लिए क्यों खास मायने रखता है।</description>
+    </item>
+    <item>
+      <title>Sale of Meta smart glasses banned in Netherlands | नीदरलैंड्स में Meta स्मार्ट ग्लासेज़ की बिक्री पर प्रतिबंध, कंपनी ने कहा— करेंगे अपील</title>
+      <link>https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/#/article/sale-of-meta-smart-glasses-banned-in-netherlands-2026-12-25</link>
+      <guid isPermaLink="false">sale-of-meta-smart-glasses-banned-in-netherlands-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 06:00:00 GMT</pubDate>
+      <category>tech</category>
+      <media:content url="https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/images/ces_2027_tech_preview.jpg" medium="image" />
+      <description>Meta said it would appeal, saying the decision was based on &quot;an incorrect assessment&quot; of its products and privacy protections. — प्राइवेसी नियमों को लेकर लगे प्रतिबंध पर Meta ने कहा कि यह फ़ैसला उसके उत्पादों और गोपनीयता सुरक्षा के ‘गलत आकलन’ पर आधारित है।</description>
+    </item>
+    <item>
+      <title>Ukraine and European allies call for 48-hour truce to extend into January | यूक्रेन और यूरोपीय सहयोगियों की मांग: 48 घंटे का युद्धविराम जनवरी तक बढ़ाया जाए</title>
+      <link>https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/#/article/ukraine-and-european-allies-call-for-48-hour-truce-to-extend-2026-12-24</link>
+      <guid isPermaLink="false">ukraine-and-european-allies-call-for-48-hour-truce-to-extend-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 GMT</pubDate>
+      <category>world</category>
+      <media:content url="https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/images/global_markets_desk.jpg" medium="image" />
+      <description>Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer. — कीव, ब्रिटेन और फ़्रांस सहित कई देशों ने मौजूदा युद्धविराम को कम से कम दो हफ़्ते आगे बढ़ाने का प्रस्ताव रखा है।</description>
+    </item>
+    <item>
+      <title>Kerala HC directs State to clear medical college teachers’ salary and pension arrears | केरल हाई कोर्ट का आदेश: मेडिकल कॉलेज शिक्षकों का बकाया वेतन और पेंशन तुरंत चुकाए राज्य सरकार</title>
+      <link>https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/#/article/kerala-hc-directs-state-to-clear-medical-college-teachers-sa-2026-12-24</link>
+      <guid isPermaLink="false">kerala-hc-directs-state-to-clear-medical-college-teachers-sa-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 GMT</pubDate>
+      <category>world</category>
+      <media:content url="https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/images/delhi_fog_airport.jpg" medium="image" />
+      <description>Serving and retired medical college teachers approached KAT stating that their salaries had been revised from January 2016, but they had not received the additional amount from January 2016 to September 2020. State govt. blames financial situation for payment delay, court says that is not an excuse — कोर्ट ने कहा कि आर्थिक तंगी का हवाला देकर जनवरी 2016 से सितंबर 2020 तक के बकाया भुगतान में देरी नहीं की जा सकती।</description>
+    </item>
+    <item>
+      <title>Flu cases in hospital ease ahead of Christmas but numbers remain high | क्रिसमस से पहले ब्रिटेन के अस्पतालों में फ़्लू मरीज़ घटे, लेकिन संख्या अभी भी ऊंची</title>
+      <link>https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/#/article/flu-cases-in-hospital-ease-ahead-of-christmas-but-numbers-re-2026-12-24</link>
+      <guid isPermaLink="false">flu-cases-in-hospital-ease-ahead-of-christmas-but-numbers-re-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 GMT</pubDate>
+      <category>health</category>
+      <media:content url="https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/images/health_who_lab.jpg" medium="image" />
+      <description>Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England. — पिछले हफ़्ते इंग्लैंड में 5,300 से अधिक मरीज़ फ़्लू और 2,000 कोविड के साथ अस्पताल में भर्ती रहे।</description>
+    </item>
+    <item>
+      <title>Musk&apos;s SpaceX says it restricted satellite speeds in Ukraine over drone warfare | SpaceX ने कहा— अनधिकृत ड्रोन उपयोग के कारण यूक्रेन में सैटेलाइट स्पीड सीमित की</title>
+      <link>https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/#/article/musk-s-spacex-says-it-restricted-satellite-speeds-in-ukraine-2026-12-24</link>
+      <guid isPermaLink="false">musk-s-spacex-says-it-restricted-satellite-speeds-in-ukraine-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 GMT</pubDate>
+      <category>tech</category>
+      <media:content url="https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/images/ai_chip_global.jpg" medium="image" />
+      <description>In a statement, the company justified its decision by claiming Ukraine had engaged in &quot;extensive&quot; unauthorised drone activity. — कंपनी ने अपने बयान में दावा किया कि कथित ‘व्यापक’ अनधिकृत ड्रोन गतिविधियों के चलते यह तकनीकी कदम उठाया गया।</description>
     </item>
     <item>
       <title>IIM Indore Releases CAT 2026 Results: Admissions Race Begins Across India&apos;s Top B-Schools | IIM इंदौर ने जारी किए CAT 2026 के नतीजे: देश के शीर्ष B-स्कूलों में दाखिले की दौड़ शुरू</title>
@@ -20,6 +130,7 @@
       <guid isPermaLink="false">cat-2026-results-india-markets-dec-24</guid>
       <pubDate>Thu, 24 Dec 2026 06:00:00 GMT</pubDate>
       <category>education</category>
+      <media:content url="https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/images/india_campus_students.jpg" medium="image" />
       <description>Candidates can now download their official CAT 2026 scorecards as India&apos;s premier management institutes prepare shortlist cutoffs for the 2027 academic session. — उम्मीदवार अब अपना स्कोरकार्ड डाउनलोड कर सकते हैं। नतीजे आते ही सभी IIM और शीर्ष मैनेजमेंट कॉलेजों के शॉर्टलिस्ट कटऑफ़ का इंतज़ार तेज हो गया है।</description>
     </item>
     <item>
@@ -28,6 +139,7 @@
       <guid isPermaLink="false">global-markets-nvidia-dec-24-2026</guid>
       <pubDate>Thu, 24 Dec 2026 06:00:00 GMT</pubDate>
       <category>business</category>
+      <media:content url="https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/images/global_markets_desk.jpg" medium="image" />
       <description>Asian equities tracked Wall Street&apos;s rebound led by semiconductor stocks while softening crude prices gave relief to energy-importing economies including India. — वॉल स्ट्रीट पर सेमीकंडक्टर शेयरों की रिकवरी के बाद एशियाई बाज़ार मजबूत खुले। कच्चे तेल में नरमी से भारत जैसे आयातक देशों को राहत मिली है।</description>
     </item>
     <item>
@@ -36,6 +148,7 @@
       <guid isPermaLink="false">delhi-dense-fog-airport-delays-dec-23</guid>
       <pubDate>Wed, 23 Dec 2026 06:00:00 GMT</pubDate>
       <category>world</category>
+      <media:content url="https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/images/delhi_fog_airport.jpg" medium="image" />
       <description>Severe winter mist dragged runway visual range down to 75 metres at Indira Gandhi International Airport, stranding passengers inside parked aircraft for hours. — इंदिरा गांधी अंतरराष्ट्रीय एयरपोर्ट पर विजिबिलिटी गिरकर 75 मीटर तक पहुंच गई, जिससे क्रिसमस यात्रा के दौरान हज़ारों यात्री घंटों विमानों के अंदर और टर्मिनल पर फंसे रहे।</description>
     </item>
     <item>
@@ -44,6 +157,7 @@
       <guid isPermaLink="false">clint-eastwood-passes-away-at-96</guid>
       <pubDate>Wed, 23 Dec 2026 06:00:00 GMT</pubDate>
       <category>entertainment</category>
+      <media:content url="https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/images/hollywood_cinema_tribute.jpg" medium="image" />
       <description>From classic spaghetti Westerns to Oscar-winning directorial masterpieces, Clint Eastwood shaped global storytelling for more than seventy years. — क्लासिक वेस्टर्न फ़िल्मों से लेकर ऑस्कर विजेता निर्देशन तक, सात दशकों से ज़्यादा समय तक विश्व सिनेमा पर राज करने वाले क्लिंट ईस्टवुड को दुनिया भर से श्रद्धांजलि मिल रही है।</description>
     </item>
     <item>
@@ -52,7 +166,17 @@
       <guid isPermaLink="false">kenya-declared-ebola-free-dec-23</guid>
       <pubDate>Wed, 23 Dec 2026 06:00:00 GMT</pubDate>
       <category>health</category>
+      <media:content url="https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/images/kenya_health_recovery.jpg" medium="image" />
       <description>Following a successful 42-day countdown with zero new cases since November 12, Kenya&apos;s Ministry of Health declared the country free of the Ebola Bundibugyo outbreak. — 12 नवंबर के बाद लगातार 42 दिनों तक एक भी नया मामला सामने न आने पर केन्या के स्वास्थ्य मंत्रालय ने देश को इबोला-मुक्त घोषित कर दिया है।</description>
+    </item>
+    <item>
+      <title>SpaceX Makes History: Starship Flight 16 Completes First Full Orbital Rocket Recovery | SpaceX ने रचा इतिहास: Starship Flight 16 के दोनों हिस्से पहली बार लॉन्च टॉवर ने सुरक्षित पकड़े</title>
+      <link>https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/#/article/spacex-starship-flight-16-double-catch</link>
+      <guid isPermaLink="false">spacex-starship-flight-16-double-catch</guid>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 GMT</pubDate>
+      <category>tech</category>
+      <media:content url="https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/images/starship_catch.jpg" medium="image" />
+      <description>After lifting off from Starbase, Texas, SpaceX caught both the Super Heavy V3 booster and the returning Ship 43 spacecraft in giant launch-tower arms — a milestone first in spaceflight history. — टेक्सास के स्टारबेस से उड़ान भरने के बाद SpaceX ने सुपर हेवी बूस्टर और कक्षा से लौटते शिप 43 — दोनों को पहली बार विशाल रोबोटिक आर्म्स से सुरक्षित कैच किया।</description>
     </item>
     <item>
       <title>Avengers: Doomsday Crosses $1 Billion Globally in Just 6 Days; Sets All-Time Record in India | Avengers: Doomsday ने महज 6 दिनों में पार किया 1 अरब डॉलर: भारत में इंग्लिश फ़िल्म का अब तक का सबसे बड़ा रिकॉर्ड</title>
@@ -60,6 +184,7 @@
       <guid isPermaLink="false">avengers-doomsday-1-billion-global-box-office</guid>
       <pubDate>Tue, 22 Dec 2026 06:00:00 GMT</pubDate>
       <category>entertainment</category>
+      <media:content url="https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/images/cinema_blockbuster_global.jpg" medium="image" />
       <description>Despite mixed critic reviews, massive fan turnout pushed Marvel&apos;s event blockbuster past $1 billion worldwide and delivered the biggest English first week ever in India. — समीक्षकों की मिली-जुली राय के बावजूद दर्शकों के जबरदस्त क्रेज़ ने मार्वल की इस फ़िल्म को दुनिया भर में ऐतिहासिक कमाई दिलाई है।</description>
     </item>
     <item>
@@ -68,6 +193,7 @@
       <guid isPermaLink="false">us-china-ai-chip-export-controls-dec-22</guid>
       <pubDate>Tue, 22 Dec 2026 06:00:00 GMT</pubDate>
       <category>business</category>
+      <media:content url="https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/images/ai_chip_global.jpg" medium="image" />
       <description>A major bipartisan semiconductor export bill aimed at advanced AI chips cleared U.S. lawmakers unanimously, triggering sharp diplomatic pushback from Beijing. — एडवांस AI सेमीकंडक्टर चिप्स के चीन निर्यात पर और कड़े प्रतिबंध लगाने वाला बड़ा बिल अमेरिकी सांसदों ने पास कर दिया है, जिससे ग्लोबल टेक सप्लाई चेन में हलचल बढ़ गई है।</description>
     </item>
     <item>
@@ -76,6 +202,7 @@
       <guid isPermaLink="false">india-beats-sri-lanka-1st-t20i-rajkot</guid>
       <pubDate>Tue, 22 Dec 2026 06:00:00 GMT</pubDate>
       <category>sports</category>
+      <media:content url="https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/images/cricket_rajkot_night.jpg" medium="image" />
       <description>Under skipper Shreyas Iyer, India produced a disciplined chase at Niranjan Shah Stadium in Rajkot to open the three-match T20I series with a confident win. — कप्तान श्रेयस अय्यर की अगुवाई में टीम इंडिया ने निरंजन शाह स्टेडियम में शानदार प्रदर्शन करते हुए तीन मैचों की सीरीज़ का पहला मुक़ाबला जीत लिया।</description>
     </item>
     <item>
@@ -84,6 +211,7 @@
       <guid isPermaLink="false">who-investigates-mers-cases-china-dec-2026</guid>
       <pubDate>Tue, 22 Dec 2026 06:00:00 GMT</pubDate>
       <category>health</category>
+      <media:content url="https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/images/health_who_lab.jpg" medium="image" />
       <description>Public health agencies are reviewing 367 traced contacts after China reported three confirmed MERS cases — including one death — with no reported travel or camel exposure. — बिना किसी यात्रा या ऊंट के संपर्क इतिहास के तीन पुष्ट मामले (1 मौत) सामने आने के बाद 367 संपर्कों की निगरानी की जा रही है।</description>
     </item>
   </channel>

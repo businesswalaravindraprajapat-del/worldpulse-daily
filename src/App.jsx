@@ -48,9 +48,33 @@ export default function App() {
   const [searchQuery, setSearchQuery] = useState('');
   const [theme, setTheme] = useState(() => localStorage.getItem('wp_theme') || 'light');
   const [authOpen, setAuthOpen] = useState(false);
+  const [bookmarks, setBookmarks] = useState(() => {
+    try {
+      return JSON.parse(localStorage.getItem('wp_bookmarks') || '[]');
+    } catch {
+      return [];
+    }
+  });
+
+  const handleToggleBookmark = (id) => {
+    setBookmarks((prev) => {
+      const next = prev.includes(id) ? prev.filter((x) => x !== id) : [id, ...prev];
+      try {
+        localStorage.setItem('wp_bookmarks', JSON.stringify(next));
+      } catch {
+        // ignore storage errors
+      }
+      return next;
+    });
+  };
 
   const articles = useMemo(() => {
-    return [...customArticles, ...initialArticles].sort((a, b) => b.date.localeCompare(a.date));
+    return [...customArticles, ...initialArticles].sort((a, b) => {
+      if (Boolean(a.featured) !== Boolean(b.featured)) return a.featured ? -1 : 1;
+      const d = (b.date || '').localeCompare(a.date || '');
+      if (d !== 0) return d;
+      return (b.publishedAt || '').localeCompare(a.publishedAt || '');
+    });
   }, [customArticles]);
 
   useEffect(() => {
@@ -154,6 +178,8 @@ export default function App() {
             dualMode={dualMode}
             onToggleDual={() => setDualMode((d) => !d)}
             onNavigate={navigate}
+            bookmarks={bookmarks}
+            onToggleBookmark={handleToggleBookmark}
           />
         ) : route === '/exams' ? (
           <ExamsPage
@@ -181,6 +207,8 @@ export default function App() {
             searchQuery={searchQuery}
             onSearchChange={setSearchQuery}
             onNavigate={navigate}
+            bookmarks={bookmarks}
+            onToggleBookmark={handleToggleBookmark}
           />
         )}
       </div>

@@ -84,6 +84,6 @@ export const SITE_CONFIG = {
   automation: {
     dailyScheduleIst: '08:00 AM IST & 06:00 PM IST',
     workflowFile: '.github/workflows/daily-news.yml',
-    rssSourcesCount: 10
+    rssSourcesCount: 4
   }
 };

@@ -1,52 +1,42 @@
 [
   {
-    "query": "'We're on constant combat",
-    "hi": "'We're on constant combat",
+    "query": "Christmas 2026 India",
+    "hi": "क्रिसमस और सुशासन दिवस",
     "category": "world"
   },
   {
-    "query": "Odisha govt. hails Union",
-    "hi": "Odisha govt. hails Union",
+    "query": "India vs Sri Lanka Cuttack",
+    "hi": "भारत बनाम श्रीलंका कटक जीत",
+    "category": "sports"
+  },
+  {
+    "query": "Peru landslide 64",
+    "hi": "पेरू भूस्खलन अपडेट",
     "category": "world"
   },
   {
-    "query": "What it's like to",
-    "hi": "What it's like to",
-    "category": "health"
+    "query": "Strait of Hormuz",
+    "hi": "होर्मुज जलडमरूमध्य अलर्ट",
+    "category": "world"
   },
   {
-    "query": "Sale of Meta smart",
-    "hi": "Sale of Meta smart",
+    "query": "Meta smart glasses ban",
+    "hi": "Meta स्मार्ट ग्लास बैन",
     "category": "tech"
   },
   {
-    "query": "Ukraine and European allies",
-    "hi": "Ukraine and European allies",
-    "category": "world"
-  },
-  {
-    "query": "Kerala HC directs State",
-    "hi": "Kerala HC directs State",
-    "category": "world"
-  },
-  {
-    "query": "Flu cases in hospital",
-    "hi": "Flu cases in hospital",
-    "category": "health"
-  },
-  {
-    "query": "Musk's SpaceX says it",
-    "hi": "Musk's SpaceX says it",
-    "category": "tech"
-  },
-  {
-    "query": "SpaceX Starship Flight 16",
-    "hi": "SpaceX स्टारशिप डबल कैच",
+    "query": "CES 2027 preview",
+    "hi": "CES 2027 AI रोबोट",
     "category": "tech"
   },
   {
     "query": "CAT 2026 result",
     "hi": "CAT 2026 रिज़ल्ट",
     "category": "education"
+  },
+  {
+    "query": "SpaceX Starship Flight 16",
+    "hi": "SpaceX स्टारशिप डबल कैच",
+    "category": "tech"
   }
 ]

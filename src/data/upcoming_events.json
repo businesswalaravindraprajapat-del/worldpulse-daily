@@ -1,0 +1,44 @@
+[
+  {
+    "date": "2026-12-25",
+    "tag": { "en": "TODAY · EXAM", "hi": "आज · परीक्षा" },
+    "title": { "en": "JEE Main 2027 Correction Window Closes (Himachal)", "hi": "JEE Main 2027 करेक्शन विंडो बंद (हिमाचल उम्मीदवार)" },
+    "detail": { "en": "Make final form edits on jeemain.nta.nic.in before midnight.", "hi": "jeemain.nta.nic.in पर अंतिम सुधार का आज आख़िरी दिन।" },
+    "link": "https://jeemain.nta.nic.in/"
+  },
+  {
+    "date": "2026-12-28",
+    "tag": { "en": "EXAM DEADLINE", "hi": "परीक्षा समयसीमा" },
+    "title": { "en": "JEE Main 2027 Withdrawal Window (80% Refund)", "hi": "JEE Main 2027 फ़ॉर्म वापसी विंडो (80% रिफ़ंड)" },
+    "detail": { "en": "Closes Dec 28 at 11:50 PM IST via official NTA portal.", "hi": "28 दिसंबर रात 11:50 बजे तक NTA पोर्टल पर।" },
+    "link": "https://jeemain.nta.nic.in/"
+  },
+  {
+    "date": "2026-12-30",
+    "tag": { "en": "CITY SLIP", "hi": "सिटी स्लिप" },
+    "title": { "en": "JEE Main 2027 Session 1 City Intimation Slip", "hi": "JEE Main 2027 सेशन 1 सिटी स्लिप संभावित" },
+    "detail": { "en": "Advance allotted exam city information expected on Dec 30.", "hi": "परीक्षा शहर की अग्रिम जानकारी 30 दिसंबर को संभावित।" },
+    "link": "https://jeemain.nta.nic.in/"
+  },
+  {
+    "date": "2027-01-04",
+    "tag": { "en": "ADMIT CARD", "hi": "एडमिट कार्ड" },
+    "title": { "en": "GATE 2027 Admit Card Release (IIT Madras)", "hi": "GATE 2027 एडमिट कार्ड जारी होने की तिथि" },
+    "detail": { "en": "Download exclusively from GOAPS portal ahead of Feb 6–14 exams.", "hi": "6–14 फरवरी की परीक्षा से पहले GOAPS पोर्टल से डाउनलोड।" },
+    "link": "https://gate2027.iitm.ac.in/"
+  },
+  {
+    "date": "2027-01-06",
+    "tag": { "en": "GLOBAL TECH", "hi": "ग्लोबल टेक" },
+    "title": { "en": "CES 2027 Opens in Las Vegas (Jan 6–9)", "hi": "लास वेगास में CES 2027 शुरू (6–9 जनवरी)" },
+    "detail": { "en": "AI agents, humanoid robots, smart AR glasses & EV showcases.", "hi": "AI एजेंट्स, ह्यूमनॉइड रोबोट्स और स्मार्ट ग्लासेज़ का सबसे बड़ा मंच।" },
+    "link": "https://www.ces.tech/"
+  },
+  {
+    "date": "2027-01-13",
+    "tag": { "en": "ADMIT CARD", "hi": "एडमिट कार्ड" },
+    "title": { "en": "JEE Main 2027 Session 1 Admit Card", "hi": "JEE Main 2027 सेशन 1 एडमिट कार्ड" },
+    "detail": { "en": "Scheduled ahead of Session 1 exams on Jan 20–28, 2027.", "hi": "20–28 जनवरी 2027 की परीक्षाओं से पहले संभावित।" },
+    "link": "https://jeemain.nta.nic.in/"
+  }
+]

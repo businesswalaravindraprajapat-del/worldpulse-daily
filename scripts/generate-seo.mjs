@@ -5,8 +5,10 @@ const root = process.cwd();
 const articlesPath = path.join(root, 'src', 'data', 'articles.json');
 const publicDir = path.join(root, 'public');
 
-const articles = JSON.parse(fs.readFileSync(articlesPath, 'utf8'));
-const baseUrl = process.env.SITE_URL || 'https://businesswalaravindraprajapat-del.github.io/worldpulse-daily';
+const articles = JSON.parse(fs.readFileSync(articlesPath, 'utf8')).sort((a, b) =>
+  (b.date || '').localeCompare(a.date || '')
+);
+const baseUrl = (process.env.SITE_URL || 'https://businesswalaravindraprajapat-del.github.io/worldpulse-daily').replace(/\/$/, '');
 const today = new Date().toISOString().slice(0, 10);
 
 function escapeXml(str = '') {
@@ -45,27 +47,55 @@ ${[...staticRoutes, ...articleUrls]
 `;
 fs.writeFileSync(path.join(publicDir, 'sitemap.xml'), sitemap, 'utf8');
 
-// 2. rss.xml
-const rssItems = articles
-  .slice(0, 20)
+// 2. news-sitemap.xml (last 48–72 hours for Google News discovery)
+const cutoff = new Date(Date.now() - 72 * 3600 * 1000).toISOString().slice(0, 10);
+const freshArticles = articles.filter((a) => (a.date || '') >= cutoff).slice(0, 50);
+const newsSitemap = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+${freshArticles
   .map(
-    (a) => `    <item>
+    (a) => `  <url>
+    <loc>${escapeXml(`${baseUrl}/#/article/${a.slug}`)}</loc>
+    <news:news>
+      <news:publication>
+        <news:name>WorldPulse Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>${escapeXml(a.date)}</news:publication_date>
+      <news:title>${escapeXml(a.en.title)}</news:title>
+    </news:news>
+  </url>`
+  )
+  .join('\n')}
+</urlset>
+`;
+fs.writeFileSync(path.join(publicDir, 'news-sitemap.xml'), newsSitemap, 'utf8');
+
+// 3. rss.xml (sorted newest-first with atom self-link & media thumbnails)
+const rssItems = articles
+  .slice(0, 25)
+  .map((a) => {
+    const absImg = a.image?.startsWith('http') ? a.image : `${baseUrl}/${(a.image || '').replace(/^\.\//, '')}`;
+    return `    <item>
       <title>${escapeXml(`${a.en.title} | ${a.hi.title}`)}</title>
       <link>${escapeXml(`${baseUrl}/#/article/${a.slug}`)}</link>
       <guid isPermaLink="false">${escapeXml(a.id)}</guid>
       <pubDate>${new Date(`${a.date}T06:00:00Z`).toUTCString()}</pubDate>
       <category>${escapeXml(a.category)}</category>
+      <media:content url="${escapeXml(absImg)}" medium="image" />
       <description>${escapeXml(`${a.en.summary} — ${a.hi.summary}`)}</description>
-    </item>`
-  )
+    </item>`;
+  })
   .join('\n');
 
 const rss = `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
   <channel>
     <title>WorldPulse Daily — Global Viral &amp; Trending News (EN + HI)</title>
     <link>${escapeXml(baseUrl)}</link>
-    <description>Daily global headlines, viral stories, health watch &amp; date-wise news digests in English and Hindi.</description>
+    <atom:link href="${escapeXml(`${baseUrl}/rss.xml`)}" rel="self" type="application/rss+xml" />
+    <description>Daily global headlines, viral stories, Exam Results/Admit Cards &amp; date-wise news digests in English and Hindi.</description>
     <language>en-in</language>
     <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
 ${rssItems}
@@ -74,11 +104,12 @@ ${rssItems}
 `;
 fs.writeFileSync(path.join(publicDir, 'rss.xml'), rss, 'utf8');
 
-// 3. robots.txt
+// 4. robots.txt
 const robots = `User-agent: *
 Allow: /
 Sitemap: ${baseUrl}/sitemap.xml
+Sitemap: ${baseUrl}/news-sitemap.xml
 `;
 fs.writeFileSync(path.join(publicDir, 'robots.txt'), robots, 'utf8');
 
-console.log(`Generated sitemap.xml (${staticRoutes.length + articleUrls.length} URLs), rss.xml, and robots.txt`);
+console.log(`Generated sitemap.xml (${staticRoutes.length + articleUrls.length} URLs), news-sitemap.xml (${freshArticles.length} recent), rss.xml, and robots.txt`);

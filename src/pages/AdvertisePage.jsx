@@ -88,10 +88,13 @@ export default function AdvertisePage({ lang }) {
       {/* Pricing Plans */}
       <div className="three-col-grid">
         {packages.map((pkg) => (
-          <div
+          <button
+            type="button"
             key={pkg.id}
+            aria-pressed={selectedPkgId === pkg.id}
             className={`plan-card ${selectedPkgId === pkg.id ? 'selected' : ''}`}
             onClick={() => setSelectedPkgId(pkg.id)}
+            style={{ textAlign: 'left', width: '100%' }}
           >
             <div className="cat-tag">{pkg.durationDays} {displayLang === 'hi' ? 'दिन' : 'Days'}</div>
             <h3 style={{ margin: '6px 0 0', fontFamily: 'var(--font-serif)', fontSize: 20 }}>
@@ -103,8 +106,18 @@ export default function AdvertisePage({ lang }) {
             <p style={{ margin: 0, fontSize: 13.5, color: 'var(--ink-muted)' }}>
               {displayLang === 'hi' ? pkg.descHi : pkg.descEn}
             </p>
-          </div>
+          </button>
         ))}
+      </div>
+
+      {/* Live Sponsored Card Preview */}
+      <div className="ad-slot" style={{ marginTop: 0, marginBottom: 22 }}>
+        <div>
+          <span className="ad-badge">{displayLang === 'hi' ? 'लाइव विज्ञापन प्रीव्यू' : 'Live Ad Preview'}</span>
+          <div className="ad-title">{(displayLang === 'hi' ? form.headlineHi : form.headlineEn) || form.headlineEn || (displayLang === 'hi' ? 'यहाँ आपकी हेडलाइन दिखेगी' : 'Your Sponsored Headline Appears Here')}</div>
+          <p className="ad-sub">{form.brandName ? `${form.brandName} — Sponsored Partner` : (displayLang === 'hi' ? 'दाईं ओर फ़ॉर्म भरकर अपना लाइव प्रीव्यू देखें।' : 'Type in the form below to preview how readers will see your ad.')}</p>
+        </div>
+        <span className="ad-cta">{displayLang === 'hi' ? 'विज़िट करें →' : 'Visit →'}</span>
       </div>
 
       <div className="two-col-grid">

@@ -1,19 +1,38 @@
-import React, { useEffect, useState } from 'react';
-import { MapPin, Calendar, ExternalLink, Copy, Check, Share2, Clock, Sparkles } from 'lucide-react';
+import React, { useEffect, useState, useMemo } from 'react';
+import { MapPin, Calendar, ExternalLink, Copy, Check, Share2, Clock, Sparkles, Bookmark } from 'lucide-react';
 import { getUi, formatReadableDate } from '../lib/i18n.js';
+import { SITE_CONFIG } from '../config/site.js';
 import AdSlot from '../components/AdSlot.jsx';
 
-export default function ArticlePage({ article, allArticles, lang, dualMode, onToggleDual, onNavigate }) {
+export default function ArticlePage({
+  article,
+  allArticles,
+  lang,
+  dualMode,
+  onToggleDual,
+  onNavigate,
+  bookmarks = [],
+  onToggleBookmark
+}) {
   const displayLang = lang === 'hi' ? 'hi' : 'en';
   const ui = getUi(displayLang);
   const [copied, setCopied] = useState(false);
 
-  // Dynamic SEO title, meta description & JSON-LD NewsArticle schema
+  // Dynamic localized SEO title, meta description & complete NewsArticle JSON-LD schema
   useEffect(() => {
     if (!article) return;
+    const prevTitle = document.title;
+    const metaDesc = document.querySelector('meta[name="description"]');
+    const prevDesc = metaDesc?.getAttribute('content') || '';
+
     document.title = `${article[displayLang].title} — WorldPulse Daily`;
-    let metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) metaDesc.setAttribute('content', article[displayLang].summary);
+
+    const baseUrl = SITE_CONFIG.siteUrl.replace(/\/$/, '');
+    const absImage = article.image?.startsWith('http')
+      ? article.image
+      : `${baseUrl}/${(article.image || '').replace(/^\.\//, '')}`;
+    const pageUrl = `${baseUrl}/#/article/${article.slug}`;
 
     const schemaId = 'article-jsonld';
     let script = document.getElementById(schemaId);
@@ -26,21 +45,46 @@ export default function ArticlePage({ article, allArticles, lang, dualMode, onTo
     script.textContent = JSON.stringify({
       '@context': 'https://schema.org',
       '@type': 'NewsArticle',
-      headline: article.en.title,
-      datePublished: article.date,
-      description: article.en.summary,
-      inLanguage: displayLang === 'hi' ? 'hi-IN' : 'en',
+      headline: article[displayLang].title,
+      description: article[displayLang].summary,
+      image: [absImage],
+      datePublished: article.publishedAt || `${article.date}T06:00:00+05:30`,
+      dateModified: article.publishedAt || `${article.date}T06:00:00+05:30`,
+      articleSection: article.category,
+      keywords: (article.keywords || []).join(', '),
+      inLanguage: displayLang === 'hi' ? 'hi-IN' : 'en-IN',
+      mainEntityOfPage: pageUrl,
+      isBasedOn: article.sourceUrl,
+      author: { '@type': 'Organization', name: 'WorldPulse Daily Desk' },
       publisher: {
         '@type': 'Organization',
-        name: 'WorldPulse Daily'
+        name: 'WorldPulse Daily',
+        logo: { '@type': 'ImageObject', url: absImage }
       }
     });
 
     return () => {
-      document.title = 'WorldPulse Daily — Global Viral & Trending News (हिन्दी + English)';
+      document.title = prevTitle;
+      if (metaDesc && prevDesc) metaDesc.setAttribute('content', prevDesc);
       if (script) script.remove();
     };
   }, [article, displayLang]);
+
+  // Smart related stories ranked by same category -> same country -> recency
+  const related = useMemo(() => {
+    if (!article) return [];
+    return allArticles
+      .filter((a) => a.id !== article.id)
+      .map((a) => {
+        let score = 0;
+        if (a.category === article.category) score += 3;
+        if (a.countryCode === article.countryCode) score += 2;
+        return { a, score };
+      })
+      .sort((x, y) => y.score - x.score || y.a.date.localeCompare(x.a.date))
+      .slice(0, 3)
+      .map((x) => x.a);
+  }, [article, allArticles]);
 
   if (!article) {
     return (
@@ -55,9 +99,9 @@ export default function ArticlePage({ article, allArticles, lang, dualMode, onTo
     );
   }
 
+  const isSaved = bookmarks.includes(article.id);
   const shareUrl = window.location.href;
   const shareText = `${article[displayLang].title} — WorldPulse Daily`;
-  const related = allArticles.filter((a) => a.id !== article.id).slice(0, 3);
 
   const handleCopy = async () => {
     try {
@@ -75,12 +119,23 @@ export default function ArticlePage({ article, allArticles, lang, dualMode, onTo
         <button type="button" className="back-btn" style={{ margin: 0 }} onClick={() => onNavigate('/')}>
           {ui.backHome}
         </button>
-        <button type="button" className="secondary-btn" onClick={onToggleDual}>
-          <Sparkles size={14} color="var(--accent)" />
-          {dualMode
-            ? (displayLang === 'hi' ? 'सिंगल भाषा मोड' : 'Single Language View')
-            : (displayLang === 'hi' ? 'EN + हिन्दी साथ पढ़ें' : 'Read EN + हिन्दी Side-by-Side')}
-        </button>
+        <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+          <button
+            type="button"
+            className="secondary-btn"
+            onClick={() => onToggleBookmark && onToggleBookmark(article.id)}
+            aria-pressed={isSaved}
+          >
+            <Bookmark size={14} fill={isSaved ? 'currentColor' : 'none'} color={isSaved ? 'var(--accent)' : 'currentColor'} />
+            {isSaved ? (displayLang === 'hi' ? 'सेव है' : 'Saved') : (displayLang === 'hi' ? 'सेव करें' : 'Save Story')}
+          </button>
+          <button type="button" className="secondary-btn" onClick={onToggleDual}>
+            <Sparkles size={14} color="var(--accent)" />
+            {dualMode
+              ? (displayLang === 'hi' ? 'सिंगल भाषा मोड' : 'Single Language View')
+              : (displayLang === 'hi' ? 'EN + हिन्दी साथ पढ़ें' : 'Read EN + हिन्दी Side-by-Side')}
+          </button>
+        </div>
       </div>
 
       <header className="article-header" style={{ marginTop: 18 }}>
@@ -102,7 +157,7 @@ export default function ArticlePage({ article, allArticles, lang, dualMode, onTo
       </header>
 
       <figure className="article-hero-fig">
-        <img src={article.image} alt={article[displayLang].title} />
+        <img src={article.image} alt={article[displayLang].title} fetchPriority="high" />
         <figcaption>
           <strong>{article.location[displayLang]}:</strong> {article.imageCaption[displayLang]}
         </figcaption>
@@ -130,7 +185,6 @@ export default function ArticlePage({ article, allArticles, lang, dualMode, onTo
         </div>
       </div>
 
-      {/* Body: Single or Dual Side-by-Side */}
       {dualMode ? (
         <div className="dual-article-grid">
           <div className="dual-article-col">
@@ -158,7 +212,6 @@ export default function ArticlePage({ article, allArticles, lang, dualMode, onTo
         </>
       )}
 
-      {/* Source Link & SEO Keywords */}
       <div className="panel" style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: 12, padding: 16, marginTop: 20 }}>
         <div>
           <span style={{ fontSize: 12, color: 'var(--ink-soft)', fontWeight: 700 }}>{ui.sourceLabel}: </span>
@@ -175,7 +228,6 @@ export default function ArticlePage({ article, allArticles, lang, dualMode, onTo
         </a>
       </div>
 
-      {/* Share Bar */}
       <div className="share-bar">
         <span style={{ fontSize: 13, fontWeight: 700, display: 'inline-flex', alignItems: 'center', gap: 6 }}>
           <Share2 size={15} /> {ui.shareTitle}:
@@ -212,7 +264,6 @@ export default function ArticlePage({ article, allArticles, lang, dualMode, onTo
 
       <AdSlot slotKey="articleFooter" lang={displayLang} onNavigate={onNavigate} />
 
-      {/* Related Stories */}
       <section style={{ marginTop: 32 }}>
         <div className="section-head">
           <h2>{ui.relatedStories}</h2>
