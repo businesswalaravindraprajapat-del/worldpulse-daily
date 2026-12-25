@@ -1,5 +1,257 @@
 [
   {
+    "id": "we-re-on-constant-combat-alert-uneasy-christmas-near-ukraine-2026-12-25",
+    "slug": "we-re-on-constant-combat-alert-uneasy-christmas-near-ukraine-2026-12-25",
+    "date": "2026-12-25",
+    "timeIst": "03:15 UTC",
+    "category": "world",
+    "tags": [
+      "trending",
+      "world"
+    ],
+    "countryCode": "GLOBAL",
+    "countryLabel": {
+      "en": "Global",
+      "hi": "दुनिया"
+    },
+    "countryFlag": "🌐",
+    "badge": {
+      "en": "Auto Digest",
+      "hi": "दैनिक अपडेट"
+    },
+    "featured": false,
+    "location": {
+      "en": "Global",
+      "hi": "दुनिया"
+    },
+    "image": "./images/global_markets_desk.jpg",
+    "imageCaption": {
+      "en": "BBC News report visual.",
+      "hi": "BBC News रिपोर्ट का प्रतीकात्मक चित्र।"
+    },
+    "sourceName": "BBC News",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&amp;at_campaign=rss",
+    "readTime": "3 min",
+    "keywords": [
+      "world",
+      "Global",
+      "2026-12-25"
+    ],
+    "en": {
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+      "locationDetail": "Global",
+      "whyItMatters": "Major global development tracked by WorldPulse Daily.",
+      "keyFacts": [
+        "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack."
+      ],
+      "body": [
+        "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack."
+      ]
+    },
+    "hi": {
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+      "locationDetail": "दुनिया",
+      "whyItMatters": "WorldPulse Daily द्वारा ट्रैक की गई प्रमुख वैश्विक ख़बर।",
+      "keyFacts": [
+        "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack."
+      ],
+      "body": [
+        "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack."
+      ]
+    }
+  },
+  {
+    "id": "odisha-govt-hails-union-cabinet-s-approval-of-two-key-railwa-2026-12-25",
+    "slug": "odisha-govt-hails-union-cabinet-s-approval-of-two-key-railwa-2026-12-25",
+    "date": "2026-12-25",
+    "timeIst": "03:15 UTC",
+    "category": "world",
+    "tags": [
+      "trending",
+      "world"
+    ],
+    "countryCode": "IN",
+    "countryLabel": {
+      "en": "India",
+      "hi": "भारत"
+    },
+    "countryFlag": "🇮🇳",
+    "badge": {
+      "en": "Auto Digest",
+      "hi": "दैनिक अपडेट"
+    },
+    "featured": false,
+    "location": {
+      "en": "India",
+      "hi": "भारत"
+    },
+    "image": "./images/delhi_fog_airport.jpg",
+    "imageCaption": {
+      "en": "The Hindu report visual.",
+      "hi": "The Hindu रिपोर्ट का प्रतीकात्मक चित्र।"
+    },
+    "sourceName": "The Hindu",
+    "sourceUrl": "https://www.thehindu.com/news/national/odisha/odisha-govt-hails-union-cabinets-approval-of-two-key-railway-projects/article71852679.ece",
+    "readTime": "3 min",
+    "keywords": [
+      "world",
+      "India",
+      "2026-12-25"
+    ],
+    "en": {
+      "title": "Odisha govt. hails Union Cabinet’s approval of two key railway projects",
+      "summary": "Industrial projects are an estimated investment of ₹11,220 crore linking Talcher coalfield, which is country’s largest power-grade coal reserve",
+      "locationDetail": "India",
+      "whyItMatters": "Major global development tracked by WorldPulse Daily.",
+      "keyFacts": [
+        "Industrial projects are an estimated investment of ₹11,220 crore linking Talcher coalfield, which is country’s largest power-grade coal reserve"
+      ],
+      "body": [
+        "Industrial projects are an estimated investment of ₹11,220 crore linking Talcher coalfield, which is country’s largest power-grade coal reserve"
+      ]
+    },
+    "hi": {
+      "title": "Odisha govt. hails Union Cabinet’s approval of two key railway projects",
+      "summary": "Industrial projects are an estimated investment of ₹11,220 crore linking Talcher coalfield, which is country’s largest power-grade coal reserve",
+      "locationDetail": "भारत",
+      "whyItMatters": "WorldPulse Daily द्वारा ट्रैक की गई प्रमुख वैश्विक ख़बर।",
+      "keyFacts": [
+        "Industrial projects are an estimated investment of ₹11,220 crore linking Talcher coalfield, which is country’s largest power-grade coal reserve"
+      ],
+      "body": [
+        "Industrial projects are an estimated investment of ₹11,220 crore linking Talcher coalfield, which is country’s largest power-grade coal reserve"
+      ]
+    }
+  },
+  {
+    "id": "what-it-s-like-to-work-the-christmas-shift-by-those-on-the-n-2026-12-25",
+    "slug": "what-it-s-like-to-work-the-christmas-shift-by-those-on-the-n-2026-12-25",
+    "date": "2026-12-25",
+    "timeIst": "03:15 UTC",
+    "category": "health",
+    "tags": [
+      "trending",
+      "health"
+    ],
+    "countryCode": "GLOBAL",
+    "countryLabel": {
+      "en": "Global Health",
+      "hi": "वैश्विक स्वास्थ्य"
+    },
+    "countryFlag": "🌍",
+    "badge": {
+      "en": "Auto Digest",
+      "hi": "दैनिक अपडेट"
+    },
+    "featured": false,
+    "location": {
+      "en": "Global Health",
+      "hi": "वैश्विक स्वास्थ्य"
+    },
+    "image": "./images/health_who_lab.jpg",
+    "imageCaption": {
+      "en": "BBC Health report visual.",
+      "hi": "BBC Health रिपोर्ट का प्रतीकात्मक चित्र।"
+    },
+    "sourceName": "BBC Health",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o?at_medium=RSS&amp;at_campaign=rss",
+    "readTime": "3 min",
+    "keywords": [
+      "health",
+      "Global Health",
+      "2026-12-25"
+    ],
+    "en": {
+      "title": "What it's like to work the Christmas shift - by those on the NHS front line",
+      "summary": "We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.",
+      "locationDetail": "Global Health",
+      "whyItMatters": "Major global development tracked by WorldPulse Daily.",
+      "keyFacts": [
+        "We spoke to health professionals up and down the country about why they really value their Christmas working for their patients."
+      ],
+      "body": [
+        "We spoke to health professionals up and down the country about why they really value their Christmas working for their patients."
+      ]
+    },
+    "hi": {
+      "title": "What it's like to work the Christmas shift - by those on the NHS front line",
+      "summary": "We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.",
+      "locationDetail": "वैश्विक स्वास्थ्य",
+      "whyItMatters": "WorldPulse Daily द्वारा ट्रैक की गई प्रमुख वैश्विक ख़बर।",
+      "keyFacts": [
+        "We spoke to health professionals up and down the country about why they really value their Christmas working for their patients."
+      ],
+      "body": [
+        "We spoke to health professionals up and down the country about why they really value their Christmas working for their patients."
+      ]
+    }
+  },
+  {
+    "id": "sale-of-meta-smart-glasses-banned-in-netherlands-2026-12-25",
+    "slug": "sale-of-meta-smart-glasses-banned-in-netherlands-2026-12-25",
+    "date": "2026-12-25",
+    "timeIst": "03:15 UTC",
+    "category": "tech",
+    "tags": [
+      "trending",
+      "tech"
+    ],
+    "countryCode": "GLOBAL",
+    "countryLabel": {
+      "en": "Tech",
+      "hi": "टेक्नोलॉजी"
+    },
+    "countryFlag": "🌐",
+    "badge": {
+      "en": "Auto Digest",
+      "hi": "दैनिक अपडेट"
+    },
+    "featured": false,
+    "location": {
+      "en": "Tech",
+      "hi": "टेक्नोलॉजी"
+    },
+    "image": "./images/ai_chip_global.jpg",
+    "imageCaption": {
+      "en": "BBC Tech report visual.",
+      "hi": "BBC Tech रिपोर्ट का प्रतीकात्मक चित्र।"
+    },
+    "sourceName": "BBC Tech",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&amp;at_campaign=rss",
+    "readTime": "3 min",
+    "keywords": [
+      "tech",
+      "Tech",
+      "2026-12-25"
+    ],
+    "en": {
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "locationDetail": "Tech",
+      "whyItMatters": "Major global development tracked by WorldPulse Daily.",
+      "keyFacts": [
+        "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections."
+      ],
+      "body": [
+        "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections."
+      ]
+    },
+    "hi": {
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "locationDetail": "टेक्नोलॉजी",
+      "whyItMatters": "WorldPulse Daily द्वारा ट्रैक की गई प्रमुख वैश्विक ख़बर।",
+      "keyFacts": [
+        "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections."
+      ],
+      "body": [
+        "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections."
+      ]
+    }
+  },
+  {
     "id": "ukraine-and-european-allies-call-for-48-hour-truce-to-extend-2026-12-24",
     "slug": "ukraine-and-european-allies-call-for-48-hour-truce-to-extend-2026-12-24",
     "date": "2026-12-24",

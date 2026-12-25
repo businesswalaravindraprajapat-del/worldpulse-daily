@@ -1,5 +1,25 @@
 [
   {
+    "query": "'We're on constant combat",
+    "hi": "'We're on constant combat",
+    "category": "world"
+  },
+  {
+    "query": "Odisha govt. hails Union",
+    "hi": "Odisha govt. hails Union",
+    "category": "world"
+  },
+  {
+    "query": "What it's like to",
+    "hi": "What it's like to",
+    "category": "health"
+  },
+  {
+    "query": "Sale of Meta smart",
+    "hi": "Sale of Meta smart",
+    "category": "tech"
+  },
+  {
     "query": "Ukraine and European allies",
     "hi": "Ukraine and European allies",
     "category": "world"
@@ -28,25 +48,5 @@
     "query": "CAT 2026 result",
     "hi": "CAT 2026 रिज़ल्ट",
     "category": "education"
-  },
-  {
-    "query": "Avengers Doomsday",
-    "hi": "एवेंजर्स डूम्सडे कमाई",
-    "category": "entertainment"
-  },
-  {
-    "query": "Delhi fog flights",
-    "hi": "दिल्ली कोहरा फ़्लाइट लेट",
-    "category": "world"
-  },
-  {
-    "query": "Kenya Ebola free",
-    "hi": "केन्या इबोला मुक्त",
-    "category": "health"
-  },
-  {
-    "query": "AI chip export controls",
-    "hi": "AI चिप प्रतिबंध",
-    "category": "business"
   }
 ]
