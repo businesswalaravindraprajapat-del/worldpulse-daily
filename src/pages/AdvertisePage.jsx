@@ -85,6 +85,28 @@ export default function AdvertisePage({ lang }) {
         </p>
       </section>
 
+      {/* Media Kit Highlights */}
+      <div className="exam-spotlight" style={{ borderLeftColor: 'var(--blue)', marginBottom: 20 }}>
+        <div className="exam-spotlight-row" style={{ gridTemplateColumns: 'repeat(4, minmax(0, 1fr))' }}>
+          <div className="exam-mini">
+            <span className="exam-meta-label">{displayLang === 'hi' ? 'कंटेंट भाषाएं' : 'Languages'}</span>
+            <strong style={{ fontSize: 18 }}>EN + हिन्दी + 13</strong>
+          </div>
+          <div className="exam-mini">
+            <span className="exam-meta-label">{displayLang === 'hi' ? 'अपडेट फ़्रीक्वेंसी' : 'Daily Updates'}</span>
+            <strong style={{ fontSize: 18 }}>2× / Day</strong>
+          </div>
+          <div className="exam-mini">
+            <span className="exam-meta-label">{displayLang === 'hi' ? 'हाई-इंटेंट दर्शक' : 'Key Audience'}</span>
+            <strong style={{ fontSize: 18 }}>News + Exams</strong>
+          </div>
+          <div className="exam-mini">
+            <span className="exam-meta-label">{displayLang === 'hi' ? 'पेमेंट कमीशन' : 'Platform Fee'}</span>
+            <strong style={{ fontSize: 18, color: 'var(--green)' }}>0% Direct UPI</strong>
+          </div>
+        </div>
+      </div>
+
       {/* Pricing Plans */}
       <div className="three-col-grid">
         {packages.map((pkg) => (

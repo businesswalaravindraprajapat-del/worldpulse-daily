@@ -100,7 +100,7 @@ export default function ArticlePage({
   }
 
   const isSaved = bookmarks.includes(article.id);
-  const shareUrl = window.location.href;
+  const shareUrl = `${SITE_CONFIG.siteUrl.replace(/\/$/, '')}/article/${article.slug}/`;
   const shareText = `${article[displayLang].title} — WorldPulse Daily`;
 
   const handleCopy = async () => {

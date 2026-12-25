@@ -39,8 +39,8 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: npm run publish:daily
 
-      - name: Regenerate SEO feeds
-        run: npm run generate:seo
+      - name: Build site & generate static OG/SEO pages
+        run: npm run build
 
       - name: Commit newly published news & SEO feeds (if changed)
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
@@ -52,9 +52,6 @@ jobs:
             git commit -m "chore: auto-publish daily global news digest"
             git push
           fi
-
-      - name: Build site
-        run: npx vite build
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
