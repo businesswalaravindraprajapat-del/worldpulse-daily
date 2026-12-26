@@ -1,5 +1,200 @@
 [
   {
+    "id": "boko-haram-kills-56-chad-soldiers-near-niger-border-army-say-2026-12-26",
+    "slug": "boko-haram-kills-56-chad-soldiers-near-niger-border-army-say-2026-12-26",
+    "date": "2026-12-26",
+    "publishedAt": "2026-12-26T13:17:28.691Z",
+    "timeIst": "18:47 IST",
+    "category": "world",
+    "tags": [
+      "trending",
+      "world"
+    ],
+    "countryCode": "GLOBAL",
+    "countryLabel": {
+      "en": "Global",
+      "hi": "दुनिया"
+    },
+    "countryFlag": "🌐",
+    "badge": {
+      "en": "Auto Digest",
+      "hi": "दैनिक अपडेट"
+    },
+    "featured": false,
+    "translationPending": true,
+    "location": {
+      "en": "Global",
+      "hi": "दुनिया"
+    },
+    "image": "./images/hormuz_maritime_watch.jpg",
+    "imageCaption": {
+      "en": "Representative illustration for BBC News dispatch.",
+      "hi": "BBC News की रिपोर्ट के लिए प्रतीकात्मक चित्र।"
+    },
+    "sourceName": "BBC News",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
+    "readTime": "Brief · 1 min",
+    "keywords": [
+      "world",
+      "Global",
+      "2026-12-26"
+    ],
+    "en": {
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+      "locationDetail": "Global",
+      "whyItMatters": "Verified international development tracked by WorldPulse Daily.",
+      "keyFacts": [
+        "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations."
+      ],
+      "body": [
+        "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations."
+      ]
+    },
+    "hi": {
+      "title": "[English] Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "summary": "हिन्दी अनुवाद जोड़ने के लिए GEMINI_API_KEY सेट करें — मूल सारांश: The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+      "locationDetail": "दुनिया",
+      "whyItMatters": "यह ख़बर अभी मूल अंग्रेज़ी स्रोत से ऑटो-अपडेट हुई है।",
+      "keyFacts": [
+        "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations."
+      ],
+      "body": [
+        "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations."
+      ]
+    }
+  },
+  {
+    "id": "top-news-of-the-day-hasina-says-death-warrant-doesn-t-deter--2026-12-26",
+    "slug": "top-news-of-the-day-hasina-says-death-warrant-doesn-t-deter--2026-12-26",
+    "date": "2026-12-26",
+    "publishedAt": "2026-12-26T13:17:28.819Z",
+    "timeIst": "18:47 IST",
+    "category": "world",
+    "tags": [
+      "trending",
+      "world"
+    ],
+    "countryCode": "IN",
+    "countryLabel": {
+      "en": "India",
+      "hi": "भारत"
+    },
+    "countryFlag": "🇮🇳",
+    "badge": {
+      "en": "Auto Digest",
+      "hi": "दैनिक अपडेट"
+    },
+    "featured": false,
+    "translationPending": true,
+    "location": {
+      "en": "India",
+      "hi": "भारत"
+    },
+    "image": "./images/delhi_fog_airport.jpg",
+    "imageCaption": {
+      "en": "Representative illustration for The Hindu dispatch.",
+      "hi": "The Hindu की रिपोर्ट के लिए प्रतीकात्मक चित्र।"
+    },
+    "sourceName": "The Hindu",
+    "sourceUrl": "https://www.thehindu.com/news/national/top-news-of-the-day-on-december-26-2026/article71859164.ece",
+    "readTime": "Brief · 1 min",
+    "keywords": [
+      "world",
+      "India",
+      "2026-12-26"
+    ],
+    "en": {
+      "title": "Top news of the day: Hasina says death warrant doesn’t deter her return to Bangladesh; nine killed in avalanches, rockfall in Kashmir, Ladakh; and more",
+      "summary": "The major news headlines of the day and more",
+      "locationDetail": "India",
+      "whyItMatters": "Verified international development tracked by WorldPulse Daily.",
+      "keyFacts": [
+        "The major news headlines of the day and more"
+      ],
+      "body": [
+        "The major news headlines of the day and more"
+      ]
+    },
+    "hi": {
+      "title": "[English] Top news of the day: Hasina says death warrant doesn’t deter her return to Bangladesh; nine killed in avalanches, rockfall in Kashmir, Ladakh; and more",
+      "summary": "हिन्दी अनुवाद जोड़ने के लिए GEMINI_API_KEY सेट करें — मूल सारांश: The major news headlines of the day and more",
+      "locationDetail": "भारत",
+      "whyItMatters": "यह ख़बर अभी मूल अंग्रेज़ी स्रोत से ऑटो-अपडेट हुई है।",
+      "keyFacts": [
+        "The major news headlines of the day and more"
+      ],
+      "body": [
+        "The major news headlines of the day and more"
+      ]
+    }
+  },
+  {
+    "id": "at-least-14-elderly-people-killed-in-retirement-home-fire-in-2026-12-26",
+    "slug": "at-least-14-elderly-people-killed-in-retirement-home-fire-in-2026-12-26",
+    "date": "2026-12-26",
+    "publishedAt": "2026-12-26T13:17:28.845Z",
+    "timeIst": "18:47 IST",
+    "category": "health",
+    "tags": [
+      "trending",
+      "health"
+    ],
+    "countryCode": "GLOBAL",
+    "countryLabel": {
+      "en": "Global Health",
+      "hi": "वैश्विक स्वास्थ्य"
+    },
+    "countryFlag": "🌍",
+    "badge": {
+      "en": "Auto Digest",
+      "hi": "दैनिक अपडेट"
+    },
+    "featured": false,
+    "translationPending": true,
+    "location": {
+      "en": "Global Health",
+      "hi": "वैश्विक स्वास्थ्य"
+    },
+    "image": "./images/health_who_lab.jpg",
+    "imageCaption": {
+      "en": "Representative illustration for BBC Health dispatch.",
+      "hi": "BBC Health की रिपोर्ट के लिए प्रतीकात्मक चित्र।"
+    },
+    "sourceName": "BBC Health",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo",
+    "readTime": "Brief · 1 min",
+    "keywords": [
+      "health",
+      "Global Health",
+      "2026-12-26"
+    ],
+    "en": {
+      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+      "locationDetail": "Global Health",
+      "whyItMatters": "Verified international development tracked by WorldPulse Daily.",
+      "keyFacts": [
+        "A number of others were rescued from the facility in the southern Santa Catarina state, officials say."
+      ],
+      "body": [
+        "A number of others were rescued from the facility in the southern Santa Catarina state, officials say."
+      ]
+    },
+    "hi": {
+      "title": "[English] At least 14 elderly people killed in retirement home fire in Brazil",
+      "summary": "हिन्दी अनुवाद जोड़ने के लिए GEMINI_API_KEY सेट करें — मूल सारांश: A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+      "locationDetail": "वैश्विक स्वास्थ्य",
+      "whyItMatters": "यह ख़बर अभी मूल अंग्रेज़ी स्रोत से ऑटो-अपडेट हुई है।",
+      "keyFacts": [
+        "A number of others were rescued from the facility in the southern Santa Catarina state, officials say."
+      ],
+      "body": [
+        "A number of others were rescued from the facility in the southern Santa Catarina state, officials say."
+      ]
+    }
+  },
+  {
     "id": "russia-launches-missile-attack-on-kyiv-after-christmas-cease-2026-12-26",
     "slug": "russia-launches-missile-attack-on-kyiv-after-christmas-cease-2026-12-26",
     "date": "2026-12-26",
