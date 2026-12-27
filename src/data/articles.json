@@ -1,5 +1,135 @@
 [
   {
+    "id": "scores-injured-as-pro-netanyahu-protesters-clash-with-israel-2026-12-27",
+    "slug": "scores-injured-as-pro-netanyahu-protesters-clash-with-israel-2026-12-27",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T11:38:35.500Z",
+    "timeIst": "17:08 IST",
+    "category": "world",
+    "tags": [
+      "trending",
+      "world"
+    ],
+    "countryCode": "GLOBAL",
+    "countryLabel": {
+      "en": "Global",
+      "hi": "दुनिया"
+    },
+    "countryFlag": "🌐",
+    "badge": {
+      "en": "Live Auto",
+      "hi": "ऑटो अपडेट"
+    },
+    "featured": true,
+    "translationPending": false,
+    "location": {
+      "en": "Global",
+      "hi": "दुनिया"
+    },
+    "image": "./images/hormuz_maritime_watch.jpg",
+    "imageCaption": {
+      "en": "Representative editorial visual for BBC News report.",
+      "hi": "BBC News की रिपोर्ट के लिए प्रतीकात्मक चित्र।"
+    },
+    "sourceName": "BBC News",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
+    "readTime": "Brief · 1 min",
+    "keywords": [
+      "world",
+      "Global",
+      "2026-12-27"
+    ],
+    "en": {
+      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "locationDetail": "Global",
+      "whyItMatters": "Verified international development tracked live by WorldPulse Daily.",
+      "keyFacts": [
+        "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
+      ],
+      "body": [
+        "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
+      ]
+    },
+    "hi": {
+      "title": "नेतन्याहू समर्थक प्रदर्शनकारियों की इजरायली पुलिस के साथ झड़प में कई लोग घायल हो गए",
+      "summary": "जब सैकड़ों प्रदर्शनकारी तेल अवीव के मुख्य राजमार्ग पर बैरिकेड तोड़ रहे थे तो दंगा पुलिस ने स्तब्ध करने वाले हथगोले का इस्तेमाल किया।",
+      "locationDetail": "दुनिया",
+      "whyItMatters": "WorldPulse Daily द्वारा लाइव ट्रैक की गई प्रमुख ख़बर।",
+      "keyFacts": [
+        "जब सैकड़ों प्रदर्शनकारी तेल अवीव के मुख्य राजमार्ग पर बैरिकेड तोड़ रहे थे तो दंगा पुलिस ने स्तब्ध करने वाले हथगोले का इस्तेमाल किया।"
+      ],
+      "body": [
+        "जब सैकड़ों प्रदर्शनकारी तेल अवीव के मुख्य राजमार्ग पर बैरिकेड तोड़ रहे थे तो दंगा पुलिस ने स्तब्ध करने वाले हथगोले का इस्तेमाल किया।"
+      ]
+    }
+  },
+  {
+    "id": "governor-launches-four-diabetes-drugs-nationwide-screening-d-2026-12-27",
+    "slug": "governor-launches-four-diabetes-drugs-nationwide-screening-d-2026-12-27",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T11:38:35.883Z",
+    "timeIst": "17:08 IST",
+    "category": "world",
+    "tags": [
+      "trending",
+      "world"
+    ],
+    "countryCode": "IN",
+    "countryLabel": {
+      "en": "India",
+      "hi": "भारत"
+    },
+    "countryFlag": "🇮🇳",
+    "badge": {
+      "en": "Live Auto",
+      "hi": "ऑटो अपडेट"
+    },
+    "featured": false,
+    "translationPending": false,
+    "location": {
+      "en": "India",
+      "hi": "भारत"
+    },
+    "image": "./images/delhi_fog_airport.jpg",
+    "imageCaption": {
+      "en": "Representative editorial visual for The Hindu report.",
+      "hi": "The Hindu की रिपोर्ट के लिए प्रतीकात्मक चित्र।"
+    },
+    "sourceName": "The Hindu",
+    "sourceUrl": "https://www.thehindu.com/news/national/tamil-nadu/governor-launches-four-diabetes-drugs-nationwide-screening-drive/article71861688.ece",
+    "readTime": "Brief · 1 min",
+    "keywords": [
+      "world",
+      "India",
+      "2026-12-27"
+    ],
+    "en": {
+      "title": "Governor launches four diabetes drugs, nationwide screening drive",
+      "summary": "Governor launches four diabetes drugs, nationwide screening drive",
+      "locationDetail": "India",
+      "whyItMatters": "Verified international development tracked live by WorldPulse Daily.",
+      "keyFacts": [
+        "Governor launches four diabetes drugs, nationwide screening drive"
+      ],
+      "body": [
+        "Governor launches four diabetes drugs, nationwide screening drive"
+      ]
+    },
+    "hi": {
+      "title": "राज्यपाल ने मधुमेह की चार दवाओं, राष्ट्रव्यापी स्क्रीनिंग अभियान का शुभारंभ किया",
+      "summary": "राज्यपाल ने मधुमेह की चार दवाओं, राष्ट्रव्यापी स्क्रीनिंग अभियान का शुभारंभ किया",
+      "locationDetail": "भारत",
+      "whyItMatters": "WorldPulse Daily द्वारा लाइव ट्रैक की गई प्रमुख ख़बर।",
+      "keyFacts": [
+        "राज्यपाल ने मधुमेह की चार दवाओं, राष्ट्रव्यापी स्क्रीनिंग अभियान का शुभारंभ किया"
+      ],
+      "body": [
+        "राज्यपाल ने मधुमेह की चार दवाओं, राष्ट्रव्यापी स्क्रीनिंग अभियान का शुभारंभ किया"
+      ]
+    }
+  },
+  {
     "id": "hezbollah-s-top-military-commander-targeted-in-air-strike-is-2026-12-27",
     "slug": "hezbollah-s-top-military-commander-targeted-in-air-strike-is-2026-12-27",
     "date": "2026-12-27",
@@ -20,7 +150,7 @@
       "en": "Auto Digest",
       "hi": "दैनिक अपडेट"
     },
-    "featured": true,
+    "featured": false,
     "translationPending": false,
     "location": {
       "en": "Global",
