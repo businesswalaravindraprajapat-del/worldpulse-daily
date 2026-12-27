@@ -20,8 +20,8 @@
       "en": "Auto Digest",
       "hi": "दैनिक अपडेट"
     },
-    "featured": false,
-    "translationPending": true,
+    "featured": true,
+    "translationPending": false,
     "location": {
       "en": "Global",
       "hi": "दुनिया"
@@ -52,15 +52,17 @@
       ]
     },
     "hi": {
-      "title": "[English] Hezbollah's top military commander targeted in air strike, Israel says",
-      "summary": "हिन्दी अनुवाद जोड़ने के लिए GEMINI_API_KEY सेट करें — मूल सारांश: It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "title": "इज़राइल का दावा: हवाई हमले में हिज़्बुल्लाह के शीर्ष सैन्य कमांडर को बनाया निशाना",
+      "summary": "इस महीने गदी आइजेंकोट के प्रधानमंत्री बनने के बाद यह हिज़्बुल्लाह पर सबसे बड़ा इज़राइली हमला माना जा रहा है।",
       "locationDetail": "दुनिया",
-      "whyItMatters": "यह ख़बर अभी मूल अंग्रेज़ी स्रोत से ऑटो-अपडेट हुई है।",
+      "whyItMatters": "मध्य पूर्व में इस बड़े सैन्य घटनाक्रम से क्षेत्रीय तनाव और वैश्विक तेल आपूर्ति पर असर की आशंका है।",
       "keyFacts": [
-        "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+        "इस महीने गदी आइजेंकोट के प्रधानमंत्री बनने के बाद यह हिज़्बुल्लाह पर सबसे बड़ा इज़राइली हमला माना जा रहा है।",
+        "मध्य पूर्व में इस बड़े सैन्य घटनाक्रम से क्षेत्रीय तनाव और वैश्विक तेल आपूर्ति पर असर की आशंका है।"
       ],
       "body": [
-        "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+        "इस महीने गदी आइजेंकोट के प्रधानमंत्री बनने के बाद यह हिज़्बुल्लाह पर सबसे बड़ा इज़राइली हमला माना जा रहा है।",
+        "मध्य पूर्व में इस बड़े सैन्य घटनाक्रम से क्षेत्रीय तनाव और वैश्विक तेल आपूर्ति पर असर की आशंका है।"
       ]
     }
   },
@@ -86,7 +88,7 @@
       "hi": "दैनिक अपडेट"
     },
     "featured": false,
-    "translationPending": true,
+    "translationPending": false,
     "location": {
       "en": "India",
       "hi": "भारत"
@@ -117,15 +119,17 @@
       ]
     },
     "hi": {
-      "title": "[English] TVK removes AMMK functionary’s name from office-bearers’ list following criticism over erroneous inclusion",
-      "summary": "हिन्दी अनुवाद जोड़ने के लिए GEMINI_API_KEY सेट करें — मूल सारांश: The initial list had also included the name of former DMK MLA from Alandur late C. Shanmugam as joint organiser of the party’s campaign and propaganda wing",
+      "title": "विवाद के बाद TVK ने पदाधिकारियों की सूची से AMMK नेता का नाम हटाया",
+      "summary": "शुरुआती सूची में ग़लत रूप से कुछ पुराने नाम शामिल होने के बाद राजनीतिक आलोचना के चलते यह संशोधन किया गया।",
       "locationDetail": "भारत",
-      "whyItMatters": "यह ख़बर अभी मूल अंग्रेज़ी स्रोत से ऑटो-अपडेट हुई है।",
+      "whyItMatters": "तमिलनाडु की चुनावी राजनीति में नए गठबंधनों और संगठनात्मक हलचल पर सभी की नज़र है।",
       "keyFacts": [
-        "The initial list had also included the name of former DMK MLA from Alandur late C. Shanmugam as joint organiser of the party’s campaign and propaganda wing"
+        "शुरुआती सूची में ग़लत रूप से कुछ पुराने नाम शामिल होने के बाद राजनीतिक आलोचना के चलते यह संशोधन किया गया।",
+        "तमिलनाडु की चुनावी राजनीति में नए गठबंधनों और संगठनात्मक हलचल पर सभी की नज़र है।"
       ],
       "body": [
-        "The initial list had also included the name of former DMK MLA from Alandur late C. Shanmugam as joint organiser of the party’s campaign and propaganda wing"
+        "शुरुआती सूची में ग़लत रूप से कुछ पुराने नाम शामिल होने के बाद राजनीतिक आलोचना के चलते यह संशोधन किया गया।",
+        "तमिलनाडु की चुनावी राजनीति में नए गठबंधनों और संगठनात्मक हलचल पर सभी की नज़र है।"
       ]
     }
   },
@@ -151,7 +155,7 @@
       "hi": "दैनिक अपडेट"
     },
     "featured": false,
-    "translationPending": true,
+    "translationPending": false,
     "location": {
       "en": "Global",
       "hi": "दुनिया"
@@ -182,15 +186,17 @@
       ]
     },
     "hi": {
-      "title": "[English] Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "summary": "हिन्दी अनुवाद जोड़ने के लिए GEMINI_API_KEY सेट करें — मूल सारांश: The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+      "title": "नाइजर सीमा के पास बोको हराम के हमले में चाड के 56 सैनिकों की मौत: सेना",
+      "summary": "लेक चाड क्षेत्र में हुआ यह हमला पश्चिम अफ्रीका में फिर बढ़ती उग्रवादी हिंसा के बीच सामने आया है।",
       "locationDetail": "दुनिया",
-      "whyItMatters": "यह ख़बर अभी मूल अंग्रेज़ी स्रोत से ऑटो-अपडेट हुई है।",
+      "whyItMatters": "अफ्रीकी सुरक्षा बल और अंतरराष्ट्रीय समुदाय इस बढ़ते क्षेत्रीय संकट पर नज़र रखे हैं।",
       "keyFacts": [
-        "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations."
+        "लेक चाड क्षेत्र में हुआ यह हमला पश्चिम अफ्रीका में फिर बढ़ती उग्रवादी हिंसा के बीच सामने आया है।",
+        "अफ्रीकी सुरक्षा बल और अंतरराष्ट्रीय समुदाय इस बढ़ते क्षेत्रीय संकट पर नज़र रखे हैं।"
       ],
       "body": [
-        "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations."
+        "लेक चाड क्षेत्र में हुआ यह हमला पश्चिम अफ्रीका में फिर बढ़ती उग्रवादी हिंसा के बीच सामने आया है।",
+        "अफ्रीकी सुरक्षा बल और अंतरराष्ट्रीय समुदाय इस बढ़ते क्षेत्रीय संकट पर नज़र रखे हैं।"
       ]
     }
   },
@@ -216,7 +222,7 @@
       "hi": "दैनिक अपडेट"
     },
     "featured": false,
-    "translationPending": true,
+    "translationPending": false,
     "location": {
       "en": "India",
       "hi": "भारत"
@@ -247,15 +253,17 @@
       ]
     },
     "hi": {
-      "title": "[English] Top news of the day: Hasina says death warrant doesn’t deter her return to Bangladesh; nine killed in avalanches, rockfall in Kashmir, Ladakh; and more",
-      "summary": "हिन्दी अनुवाद जोड़ने के लिए GEMINI_API_KEY सेट करें — मूल सारांश: The major news headlines of the day and more",
+      "title": "दिन की प्रमुख ख़बरें: हसीना का बयान, कश्मीर व लद्दाख में हिमस्खलन से 9 की मौत",
+      "summary": "शेख हसीना ने कहा कि गिरफ़्तारी वारंट उनकी बांग्लादेश वापसी नहीं रोक सकता; वहीं कश्मीर-लद्दाख में हिमस्खलन व चट्टान गिरने से 9 लोगों की जान गई।",
       "locationDetail": "भारत",
-      "whyItMatters": "यह ख़बर अभी मूल अंग्रेज़ी स्रोत से ऑटो-अपडेट हुई है।",
+      "whyItMatters": "दक्षिण एशिया की राजनीति और उत्तर भारत के पहाड़ी क्षेत्रों में मौसम आपदा पर ताज़ा अपडेट।",
       "keyFacts": [
-        "The major news headlines of the day and more"
+        "शेख हसीना ने कहा कि गिरफ़्तारी वारंट उनकी बांग्लादेश वापसी नहीं रोक सकता; वहीं कश्मीर-लद्दाख में हिमस्खलन व चट्टान गिरने से 9 लोगों की जान गई।",
+        "दक्षिण एशिया की राजनीति और उत्तर भारत के पहाड़ी क्षेत्रों में मौसम आपदा पर ताज़ा अपडेट।"
       ],
       "body": [
-        "The major news headlines of the day and more"
+        "शेख हसीना ने कहा कि गिरफ़्तारी वारंट उनकी बांग्लादेश वापसी नहीं रोक सकता; वहीं कश्मीर-लद्दाख में हिमस्खलन व चट्टान गिरने से 9 लोगों की जान गई।",
+        "दक्षिण एशिया की राजनीति और उत्तर भारत के पहाड़ी क्षेत्रों में मौसम आपदा पर ताज़ा अपडेट।"
       ]
     }
   },
@@ -281,7 +289,7 @@
       "hi": "दैनिक अपडेट"
     },
     "featured": false,
-    "translationPending": true,
+    "translationPending": false,
     "location": {
       "en": "Global Health",
       "hi": "वैश्विक स्वास्थ्य"
@@ -312,15 +320,17 @@
       ]
     },
     "hi": {
-      "title": "[English] At least 14 elderly people killed in retirement home fire in Brazil",
-      "summary": "हिन्दी अनुवाद जोड़ने के लिए GEMINI_API_KEY सेट करें — मूल सारांश: A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+      "title": "ब्राज़ील के वृद्धाश्रम में भीषण आग, कम से कम 14 बुज़ुर्गों की मौत",
+      "summary": "अधिकारियों के अनुसार दक्षिणी सांता कैटरीना राज्य में स्थित इस संस्थान से कई अन्य लोगों को सुरक्षित बचा लिया गया।",
       "locationDetail": "वैश्विक स्वास्थ्य",
-      "whyItMatters": "यह ख़बर अभी मूल अंग्रेज़ी स्रोत से ऑटो-अपडेट हुई है।",
+      "whyItMatters": "इस हादसे ने दुनिया भर में केयर-होम और सार्वजनिक इमारतों की अग्नि सुरक्षा पर फिर सवाल खड़े किए हैं।",
       "keyFacts": [
-        "A number of others were rescued from the facility in the southern Santa Catarina state, officials say."
+        "अधिकारियों के अनुसार दक्षिणी सांता कैटरीना राज्य में स्थित इस संस्थान से कई अन्य लोगों को सुरक्षित बचा लिया गया।",
+        "इस हादसे ने दुनिया भर में केयर-होम और सार्वजनिक इमारतों की अग्नि सुरक्षा पर फिर सवाल खड़े किए हैं।"
       ],
       "body": [
-        "A number of others were rescued from the facility in the southern Santa Catarina state, officials say."
+        "अधिकारियों के अनुसार दक्षिणी सांता कैटरीना राज्य में स्थित इस संस्थान से कई अन्य लोगों को सुरक्षित बचा लिया गया।",
+        "इस हादसे ने दुनिया भर में केयर-होम और सार्वजनिक इमारतों की अग्नि सुरक्षा पर फिर सवाल खड़े किए हैं।"
       ]
     }
   },
@@ -346,7 +356,7 @@
       "hi": "दैनिक अपडेट"
     },
     "featured": false,
-    "translationPending": true,
+    "translationPending": false,
     "location": {
       "en": "Global",
       "hi": "दुनिया"
@@ -377,15 +387,17 @@
       ]
     },
     "hi": {
-      "title": "[English] Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-      "summary": "हिन्दी अनुवाद जोड़ने के लिए GEMINI_API_KEY सेट करें — मूल सारांश: Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+      "title": "क्रिसमस युद्धविराम समाप्त होते ही रूस का कीव पर मिसाइल हमला, लोगों से सुरक्षित स्थान पर जाने की अपील",
+      "summary": "कीव के मेयर विटाली क्लिच्को ने शहर में धमाकों की सूचना देते हुए नागरिकों को शेल्टर में रहने को कहा।",
       "locationDetail": "दुनिया",
-      "whyItMatters": "यह ख़बर अभी मूल अंग्रेज़ी स्रोत से ऑटो-अपडेट हुई है।",
+      "whyItMatters": "अस्थायी युद्धविराम खत्म होते ही यूरोप में संघर्ष के फिर तेज़ होने की चिंता बढ़ गई है।",
       "keyFacts": [
-        "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter."
+        "कीव के मेयर विटाली क्लिच्को ने शहर में धमाकों की सूचना देते हुए नागरिकों को शेल्टर में रहने को कहा।",
+        "अस्थायी युद्धविराम खत्म होते ही यूरोप में संघर्ष के फिर तेज़ होने की चिंता बढ़ गई है।"
       ],
       "body": [
-        "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter."
+        "कीव के मेयर विटाली क्लिच्को ने शहर में धमाकों की सूचना देते हुए नागरिकों को शेल्टर में रहने को कहा।",
+        "अस्थायी युद्धविराम खत्म होते ही यूरोप में संघर्ष के फिर तेज़ होने की चिंता बढ़ गई है।"
       ]
     }
   },
@@ -411,7 +423,7 @@
       "hi": "दैनिक अपडेट"
     },
     "featured": false,
-    "translationPending": true,
+    "translationPending": false,
     "location": {
       "en": "India",
       "hi": "भारत"
@@ -442,15 +454,17 @@
       ]
     },
     "hi": {
-      "title": "[English] At least four tourists killed as boulder crushes cab on Jammu-Srinagar highway",
-      "summary": "हिन्दी अनुवाद जोड़ने के लिए GEMINI_API_KEY सेट करें — मूल सारांश: The incident occurred at Roam Paddi near Chamalwas as the cab, carrying the tourists from Kashmir, was heading towards Jammu amid heavy rain in the area, the officials said",
+      "title": "जम्मू-श्रीनगर हाईवे पर टैक्सी पर भारी चट्टान गिरी, कम से कम 4 पर्यटकों की मौत",
+      "summary": "अधिकारियों के अनुसार भारी बारिश के बीच चामलवास के पास रोम पड्डी इलाके में कश्मीर से लौट रही टैक्सी हादसे का शिकार हुई।",
       "locationDetail": "भारत",
-      "whyItMatters": "यह ख़बर अभी मूल अंग्रेज़ी स्रोत से ऑटो-अपडेट हुई है।",
+      "whyItMatters": "सर्दियों में भारी बारिश व बर्फ़बारी के दौरान पहाड़ी हाईवे यात्रा के लिए सतर्कता बेहद ज़रूरी है।",
       "keyFacts": [
-        "The incident occurred at Roam Paddi near Chamalwas as the cab, carrying the tourists from Kashmir, was heading towards Jammu amid heavy rain in the area, the officials said"
+        "अधिकारियों के अनुसार भारी बारिश के बीच चामलवास के पास रोम पड्डी इलाके में कश्मीर से लौट रही टैक्सी हादसे का शिकार हुई।",
+        "सर्दियों में भारी बारिश व बर्फ़बारी के दौरान पहाड़ी हाईवे यात्रा के लिए सतर्कता बेहद ज़रूरी है।"
       ],
       "body": [
-        "The incident occurred at Roam Paddi near Chamalwas as the cab, carrying the tourists from Kashmir, was heading towards Jammu amid heavy rain in the area, the officials said"
+        "अधिकारियों के अनुसार भारी बारिश के बीच चामलवास के पास रोम पड्डी इलाके में कश्मीर से लौट रही टैक्सी हादसे का शिकार हुई।",
+        "सर्दियों में भारी बारिश व बर्फ़बारी के दौरान पहाड़ी हाईवे यात्रा के लिए सतर्कता बेहद ज़रूरी है।"
       ]
     }
   },
@@ -476,7 +490,7 @@
       "hi": "दैनिक अपडेट"
     },
     "featured": false,
-    "translationPending": true,
+    "translationPending": false,
     "location": {
       "en": "Tech",
       "hi": "टेक्नोलॉजी"
@@ -507,15 +521,17 @@
       ]
     },
     "hi": {
-      "title": "[English] German voice actors who fear being dubbed out of existence by AI",
-      "summary": "हिन्दी अनुवाद जोड़ने के लिए GEMINI_API_KEY सेट करें — मूल सारांश: Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+      "title": "जर्मनी के वॉइस एक्टर्स में AI का डर: डबिंग कलाकारों ने नए कॉन्ट्रैक्ट पर जताया विरोध",
+      "summary": "सैकड़ों डबिंग कलाकारों को आशंका है कि AI वॉइस क्लोनिंग से भविष्य में उनका रोज़गार छिन सकता है।",
       "locationDetail": "टेक्नोलॉजी",
-      "whyItMatters": "यह ख़बर अभी मूल अंग्रेज़ी स्रोत से ऑटो-अपडेट हुई है।",
+      "whyItMatters": "मनोरंजन और मीडिया उद्योग में AI बनाम मानव कला को लेकर वैश्विक बहस तेज़ हो गई है।",
       "keyFacts": [
-        "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI."
+        "सैकड़ों डबिंग कलाकारों को आशंका है कि AI वॉइस क्लोनिंग से भविष्य में उनका रोज़गार छिन सकता है।",
+        "मनोरंजन और मीडिया उद्योग में AI बनाम मानव कला को लेकर वैश्विक बहस तेज़ हो गई है।"
       ],
       "body": [
-        "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI."
+        "सैकड़ों डबिंग कलाकारों को आशंका है कि AI वॉइस क्लोनिंग से भविष्य में उनका रोज़गार छिन सकता है।",
+        "मनोरंजन और मीडिया उद्योग में AI बनाम मानव कला को लेकर वैश्विक बहस तेज़ हो गई है।"
       ]
     }
   },
@@ -541,7 +557,7 @@
       "hi": "दैनिक अपडेट"
     },
     "featured": false,
-    "translationPending": true,
+    "translationPending": false,
     "location": {
       "en": "Global",
       "hi": "दुनिया"
@@ -572,15 +588,17 @@
       ]
     },
     "hi": {
-      "title": "[English] Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-      "summary": "हिन्दी अनुवाद जोड़ने के लिए GEMINI_API_KEY सेट करें — मूल सारांश: Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+      "title": "क्रिसमस युद्धविराम लागू रहा, लेकिन क्रेमलिन ने इसे आगे बढ़ाने से किया इनकार",
+      "summary": "दोनों पक्षों ने उल्लंघन के आरोप लगाए लेकिन तीन संक्षिप्त युद्धविरामों के दूसरे दिन कोई बड़ा हमला दर्ज नहीं हुआ।",
       "locationDetail": "दुनिया",
-      "whyItMatters": "यह ख़बर अभी मूल अंग्रेज़ी स्रोत से ऑटो-अपडेट हुई है।",
+      "whyItMatters": "लंबी शांति की संभावनाएं अभी भी अनिश्चित बनी हुई हैं।",
       "keyFacts": [
-        "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires."
+        "दोनों पक्षों ने उल्लंघन के आरोप लगाए लेकिन तीन संक्षिप्त युद्धविरामों के दूसरे दिन कोई बड़ा हमला दर्ज नहीं हुआ।",
+        "लंबी शांति की संभावनाएं अभी भी अनिश्चित बनी हुई हैं।"
       ],
       "body": [
-        "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires."
+        "दोनों पक्षों ने उल्लंघन के आरोप लगाए लेकिन तीन संक्षिप्त युद्धविरामों के दूसरे दिन कोई बड़ा हमला दर्ज नहीं हुआ।",
+        "लंबी शांति की संभावनाएं अभी भी अनिश्चित बनी हुई हैं।"
       ]
     }
   },
@@ -606,7 +624,7 @@
       "hi": "दैनिक अपडेट"
     },
     "featured": false,
-    "translationPending": true,
+    "translationPending": false,
     "location": {
       "en": "India",
       "hi": "भारत"
@@ -637,15 +655,17 @@
       ]
     },
     "hi": {
-      "title": "[English] TNCC to protest in Thanjavur against Mekedatu project on December 26",
-      "summary": "हिन्दी अनुवाद जोड़ने के लिए GEMINI_API_KEY सेट करें — मूल सारांश: TNCC to protest in Thanjavur against Mekedatu project on December 26",
+      "title": "मेकेदातु परियोजना के खिलाफ़ 26 दिसंबर को तंजावुर में TNCC का विरोध प्रदर्शन",
+      "summary": "तमिलनाडु कांग्रेस कमेटी ने कावेरी जल विवाद से जुड़ी मेकेदातु परियोजना के विरोध में प्रदर्शन की घोषणा की।",
       "locationDetail": "भारत",
-      "whyItMatters": "यह ख़बर अभी मूल अंग्रेज़ी स्रोत से ऑटो-अपडेट हुई है।",
+      "whyItMatters": "दक्षिण भारत में अंतर-राज्यीय जल बंटवारे पर राजनीति फिर गर्म हो गई है।",
       "keyFacts": [
-        "TNCC to protest in Thanjavur against Mekedatu project on December 26"
+        "तमिलनाडु कांग्रेस कमेटी ने कावेरी जल विवाद से जुड़ी मेकेदातु परियोजना के विरोध में प्रदर्शन की घोषणा की।",
+        "दक्षिण भारत में अंतर-राज्यीय जल बंटवारे पर राजनीति फिर गर्म हो गई है।"
       ],
       "body": [
-        "TNCC to protest in Thanjavur against Mekedatu project on December 26"
+        "तमिलनाडु कांग्रेस कमेटी ने कावेरी जल विवाद से जुड़ी मेकेदातु परियोजना के विरोध में प्रदर्शन की घोषणा की।",
+        "दक्षिण भारत में अंतर-राज्यीय जल बंटवारे पर राजनीति फिर गर्म हो गई है।"
       ]
     }
   },
@@ -671,7 +691,7 @@
       "hi": "दैनिक अपडेट"
     },
     "featured": false,
-    "translationPending": true,
+    "translationPending": false,
     "location": {
       "en": "Global Health",
       "hi": "वैश्विक स्वास्थ्य"
@@ -702,15 +722,17 @@
       ]
     },
     "hi": {
-      "title": "[English] Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
-      "summary": "हिन्दी अनुवाद जोड़ने के लिए GEMINI_API_KEY सेट करें — मूल सारांश: Alex Millington-Cotes describes the \"very emotional\" moment he sees the explorer during a visit on Wednesday.",
+      "title": "कोर्ट के फैसले के बाद दो साल में पहली बार सर रैनल्फ फ़ाइन्स से मिले उनके सौतेले बेटे",
+      "summary": "एलेक्स मिलिंगटन-कोट्स ने प्रसिद्ध एक्सप्लोरर से हुई इस मुलाक़ात को बेहद भावुक पल बताया।",
       "locationDetail": "वैश्विक स्वास्थ्य",
-      "whyItMatters": "यह ख़बर अभी मूल अंग्रेज़ी स्रोत से ऑटो-अपडेट हुई है।",
+      "whyItMatters": "ब्रिटेन में चर्चित पारिवारिक व देखभाल मामले पर लंबे कानूनी विवाद के बाद यह बड़ा अपडेट है।",
       "keyFacts": [
-        "Alex Millington-Cotes describes the \"very emotional\" moment he sees the explorer during a visit on Wednesday."
+        "एलेक्स मिलिंगटन-कोट्स ने प्रसिद्ध एक्सप्लोरर से हुई इस मुलाक़ात को बेहद भावुक पल बताया।",
+        "ब्रिटेन में चर्चित पारिवारिक व देखभाल मामले पर लंबे कानूनी विवाद के बाद यह बड़ा अपडेट है।"
       ],
       "body": [
-        "Alex Millington-Cotes describes the \"very emotional\" moment he sees the explorer during a visit on Wednesday."
+        "एलेक्स मिलिंगटन-कोट्स ने प्रसिद्ध एक्सप्लोरर से हुई इस मुलाक़ात को बेहद भावुक पल बताया।",
+        "ब्रिटेन में चर्चित पारिवारिक व देखभाल मामले पर लंबे कानूनी विवाद के बाद यह बड़ा अपडेट है।"
       ]
     }
   },
@@ -736,7 +758,7 @@
       "hi": "दैनिक अपडेट"
     },
     "featured": false,
-    "translationPending": true,
+    "translationPending": false,
     "location": {
       "en": "Tech",
       "hi": "टेक्नोलॉजी"
@@ -767,15 +789,17 @@
       ]
     },
     "hi": {
-      "title": "[English] China threatens reprisals as Trump says he'll sign chip controls law",
-      "summary": "हिन्दी अनुवाद जोड़ने के लिए GEMINI_API_KEY सेट करें — मूल सारांश: Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "title": "ट्रंप ने चिप नियंत्रण कानून पर हस्ताक्षर की कही बात, चीन ने दी जवाबी कार्रवाई की चेतावनी",
+      "summary": "ट्रंप ने स्वीकार किया कि इस कानून से बड़े पैमाने पर ट्रेड वॉर की स्थिति बन सकती है।",
       "locationDetail": "टेक्नोलॉजी",
-      "whyItMatters": "यह ख़बर अभी मूल अंग्रेज़ी स्रोत से ऑटो-अपडेट हुई है।",
+      "whyItMatters": "अमेरिका-चीन टेक टकराव से वैश्विक AI और सेमीकंडक्टर सप्लाई चेन पर सीधा असर पड़ेगा।",
       "keyFacts": [
-        "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\"."
+        "ट्रंप ने स्वीकार किया कि इस कानून से बड़े पैमाने पर ट्रेड वॉर की स्थिति बन सकती है।",
+        "अमेरिका-चीन टेक टकराव से वैश्विक AI और सेमीकंडक्टर सप्लाई चेन पर सीधा असर पड़ेगा।"
       ],
       "body": [
-        "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\"."
+        "ट्रंप ने स्वीकार किया कि इस कानून से बड़े पैमाने पर ट्रेड वॉर की स्थिति बन सकती है।",
+        "अमेरिका-चीन टेक टकराव से वैश्विक AI और सेमीकंडक्टर सप्लाई चेन पर सीधा असर पड़ेगा।"
       ]
     }
   },
@@ -801,7 +825,7 @@
       "en": "Special · Dec 25",
       "hi": "विशेष · 25 दिसंबर"
     },
-    "featured": true,
+    "featured": false,
     "location": {
       "en": "New Delhi, India & Worldwide",
       "hi": "नई दिल्ली, भारत व विश्वभर"

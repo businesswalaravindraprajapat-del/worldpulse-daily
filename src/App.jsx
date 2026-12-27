@@ -70,9 +70,9 @@ export default function App() {
 
   const articles = useMemo(() => {
     return [...customArticles, ...initialArticles].sort((a, b) => {
-      if (Boolean(a.featured) !== Boolean(b.featured)) return a.featured ? -1 : 1;
       const d = (b.date || '').localeCompare(a.date || '');
       if (d !== 0) return d;
+      if (Boolean(a.featured) !== Boolean(b.featured)) return a.featured ? -1 : 1;
       return (b.publishedAt || '').localeCompare(a.publishedAt || '');
     });
   }, [customArticles]);
