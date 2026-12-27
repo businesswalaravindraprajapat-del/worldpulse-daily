@@ -1,5 +1,135 @@
 [
   {
+    "id": "us-ambassador-says-cuba-s-regime-is-shaky-as-military-activi-2026-12-27",
+    "slug": "us-ambassador-says-cuba-s-regime-is-shaky-as-military-activi-2026-12-27",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T13:21:07.724Z",
+    "timeIst": "18:51 IST",
+    "category": "world",
+    "tags": [
+      "trending",
+      "world"
+    ],
+    "countryCode": "GLOBAL",
+    "countryLabel": {
+      "en": "Global",
+      "hi": "दुनिया"
+    },
+    "countryFlag": "🌐",
+    "badge": {
+      "en": "Live Auto",
+      "hi": "ऑटो अपडेट"
+    },
+    "featured": true,
+    "translationPending": false,
+    "location": {
+      "en": "Global",
+      "hi": "दुनिया"
+    },
+    "image": "./images/hormuz_maritime_watch.jpg",
+    "imageCaption": {
+      "en": "Representative editorial visual for BBC News report.",
+      "hi": "BBC News की रिपोर्ट के लिए प्रतीकात्मक चित्र।"
+    },
+    "sourceName": "BBC News",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo",
+    "readTime": "Brief · 1 min",
+    "keywords": [
+      "world",
+      "Global",
+      "2026-12-27"
+    ],
+    "en": {
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+      "locationDetail": "Global",
+      "whyItMatters": "Verified international development tracked live by WorldPulse Daily.",
+      "keyFacts": [
+        "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
+      ],
+      "body": [
+        "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
+      ]
+    },
+    "hi": {
+      "title": "अमेरिकी राजदूत का कहना है कि क्यूबा का शासन 'अस्थिर' है क्योंकि सैन्य गतिविधि ध्यान खींचती है",
+      "summary": "संयुक्त राष्ट्र के राजदूत माइक वाल्ट्ज की टिप्पणी ऐसे समय आई है जब अटकलें तेज हो गई हैं कि अमेरिका अपने कैरेबियाई पड़ोसी के खिलाफ सैन्य कार्रवाई करने पर विचार कर रहा है।",
+      "locationDetail": "दुनिया",
+      "whyItMatters": "WorldPulse Daily द्वारा लाइव ट्रैक की गई प्रमुख ख़बर।",
+      "keyFacts": [
+        "संयुक्त राष्ट्र के राजदूत माइक वाल्ट्ज की टिप्पणी ऐसे समय आई है जब अटकलें तेज हो गई हैं कि अमेरिका अपने कैरेबियाई पड़ोसी के खिलाफ सैन्य कार्रवाई करने पर विचार कर रहा है।"
+      ],
+      "body": [
+        "संयुक्त राष्ट्र के राजदूत माइक वाल्ट्ज की टिप्पणी ऐसे समय आई है जब अटकलें तेज हो गई हैं कि अमेरिका अपने कैरेबियाई पड़ोसी के खिलाफ सैन्य कार्रवाई करने पर विचार कर रहा है।"
+      ]
+    }
+  },
+  {
+    "id": "coalition-government-committed-to-welfare-of-bcs-savitha-2026-12-27",
+    "slug": "coalition-government-committed-to-welfare-of-bcs-savitha-2026-12-27",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T13:21:08.783Z",
+    "timeIst": "18:51 IST",
+    "category": "world",
+    "tags": [
+      "trending",
+      "world"
+    ],
+    "countryCode": "IN",
+    "countryLabel": {
+      "en": "India",
+      "hi": "भारत"
+    },
+    "countryFlag": "🇮🇳",
+    "badge": {
+      "en": "Live Auto",
+      "hi": "ऑटो अपडेट"
+    },
+    "featured": false,
+    "translationPending": false,
+    "location": {
+      "en": "India",
+      "hi": "भारत"
+    },
+    "image": "./images/delhi_fog_airport.jpg",
+    "imageCaption": {
+      "en": "Representative editorial visual for The Hindu report.",
+      "hi": "The Hindu की रिपोर्ट के लिए प्रतीकात्मक चित्र।"
+    },
+    "sourceName": "The Hindu",
+    "sourceUrl": "https://www.thehindu.com/news/national/andhra-pradesh/coalition-government-committed-to-welfare-of-bcs-savitha/article71861928.ece",
+    "readTime": "Brief · 1 min",
+    "keywords": [
+      "world",
+      "India",
+      "2026-12-27"
+    ],
+    "en": {
+      "title": "Coalition government committed to welfare of BCs: Savitha",
+      "summary": "Minister stresses education, political representation and collective efforts for the community’s empowerment",
+      "locationDetail": "India",
+      "whyItMatters": "Verified international development tracked live by WorldPulse Daily.",
+      "keyFacts": [
+        "Minister stresses education, political representation and collective efforts for the community’s empowerment"
+      ],
+      "body": [
+        "Minister stresses education, political representation and collective efforts for the community’s empowerment"
+      ]
+    },
+    "hi": {
+      "title": "गठबंधन सरकार बीसी के कल्याण के लिए प्रतिबद्ध: सविता",
+      "summary": "मंत्री ने समुदाय के सशक्तिकरण के लिए शिक्षा, राजनीतिक प्रतिनिधित्व और सामूहिक प्रयासों पर जोर दिया",
+      "locationDetail": "भारत",
+      "whyItMatters": "WorldPulse Daily द्वारा लाइव ट्रैक की गई प्रमुख ख़बर।",
+      "keyFacts": [
+        "मंत्री ने समुदाय के सशक्तिकरण के लिए शिक्षा, राजनीतिक प्रतिनिधित्व और सामूहिक प्रयासों पर जोर दिया"
+      ],
+      "body": [
+        "मंत्री ने समुदाय के सशक्तिकरण के लिए शिक्षा, राजनीतिक प्रतिनिधित्व और सामूहिक प्रयासों पर जोर दिया"
+      ]
+    }
+  },
+  {
     "id": "scores-injured-as-pro-netanyahu-protesters-clash-with-israel-2026-12-27",
     "slug": "scores-injured-as-pro-netanyahu-protesters-clash-with-israel-2026-12-27",
     "date": "2026-12-27",
@@ -20,7 +150,7 @@
       "en": "Live Auto",
       "hi": "ऑटो अपडेट"
     },
-    "featured": true,
+    "featured": false,
     "translationPending": false,
     "location": {
       "en": "Global",
