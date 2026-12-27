@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/article/hezbollah-s-top-military-commander-targeted-in-air-strike-is-2026-12-27/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>WorldPulse Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Hezbollah&apos;s top military commander targeted in air strike, Israel says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/article/tvk-removes-ammk-functionary-s-name-from-office-bearers-list-2026-12-27/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>WorldPulse Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>TVK removes AMMK functionary’s name from office-bearers’ list following criticism over erroneous inclusion</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/article/boko-haram-kills-56-chad-soldiers-near-niger-border-army-say-2026-12-26/</loc>
     <news:news>
       <news:publication>
@@ -274,39 +296,6 @@
       </news:publication>
       <news:publication_date>2026-12-24</news:publication_date>
       <news:title>Global Markets Rise Ahead of Christmas Eve as Asia Gains, Oil Eases and India Eyes Cautious Open</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/article/delhi-dense-fog-airport-delays-dec-23/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>WorldPulse Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23</news:publication_date>
-      <news:title>Dense Fog Disrupts Delhi IGI Airport: Over 150 Flights Delayed, 20+ Cancelled</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/article/clint-eastwood-passes-away-at-96/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>WorldPulse Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23</news:publication_date>
-      <news:title>Cinema Icon Clint Eastwood Dies at 96: Remembering Seven Decades of Unforgettable Film</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://businesswalaravindraprajapat-del.github.io/worldpulse-daily/article/kenya-declared-ebola-free-dec-23/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>WorldPulse Daily</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23</news:publication_date>
-      <news:title>Good Health News: Kenya Officially Declared Free of Ebola Bundibugyo Virus</news:title>
     </news:news>
   </url>
 </urlset>

@@ -1,5 +1,135 @@
 [
   {
+    "id": "hezbollah-s-top-military-commander-targeted-in-air-strike-is-2026-12-27",
+    "slug": "hezbollah-s-top-military-commander-targeted-in-air-strike-is-2026-12-27",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T03:14:14.321Z",
+    "timeIst": "08:44 IST",
+    "category": "world",
+    "tags": [
+      "trending",
+      "world"
+    ],
+    "countryCode": "GLOBAL",
+    "countryLabel": {
+      "en": "Global",
+      "hi": "दुनिया"
+    },
+    "countryFlag": "🌐",
+    "badge": {
+      "en": "Auto Digest",
+      "hi": "दैनिक अपडेट"
+    },
+    "featured": false,
+    "translationPending": true,
+    "location": {
+      "en": "Global",
+      "hi": "दुनिया"
+    },
+    "image": "./images/hormuz_maritime_watch.jpg",
+    "imageCaption": {
+      "en": "Representative illustration for BBC News dispatch.",
+      "hi": "BBC News की रिपोर्ट के लिए प्रतीकात्मक चित्र।"
+    },
+    "sourceName": "BBC News",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+    "readTime": "Brief · 1 min",
+    "keywords": [
+      "world",
+      "Global",
+      "2026-12-27"
+    ],
+    "en": {
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "locationDetail": "Global",
+      "whyItMatters": "Verified international development tracked by WorldPulse Daily.",
+      "keyFacts": [
+        "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+      ],
+      "body": [
+        "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+      ]
+    },
+    "hi": {
+      "title": "[English] Hezbollah's top military commander targeted in air strike, Israel says",
+      "summary": "हिन्दी अनुवाद जोड़ने के लिए GEMINI_API_KEY सेट करें — मूल सारांश: It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "locationDetail": "दुनिया",
+      "whyItMatters": "यह ख़बर अभी मूल अंग्रेज़ी स्रोत से ऑटो-अपडेट हुई है।",
+      "keyFacts": [
+        "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+      ],
+      "body": [
+        "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+      ]
+    }
+  },
+  {
+    "id": "tvk-removes-ammk-functionary-s-name-from-office-bearers-list-2026-12-27",
+    "slug": "tvk-removes-ammk-functionary-s-name-from-office-bearers-list-2026-12-27",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T03:14:14.484Z",
+    "timeIst": "08:44 IST",
+    "category": "world",
+    "tags": [
+      "trending",
+      "world"
+    ],
+    "countryCode": "IN",
+    "countryLabel": {
+      "en": "India",
+      "hi": "भारत"
+    },
+    "countryFlag": "🇮🇳",
+    "badge": {
+      "en": "Auto Digest",
+      "hi": "दैनिक अपडेट"
+    },
+    "featured": false,
+    "translationPending": true,
+    "location": {
+      "en": "India",
+      "hi": "भारत"
+    },
+    "image": "./images/delhi_fog_airport.jpg",
+    "imageCaption": {
+      "en": "Representative illustration for The Hindu dispatch.",
+      "hi": "The Hindu की रिपोर्ट के लिए प्रतीकात्मक चित्र।"
+    },
+    "sourceName": "The Hindu",
+    "sourceUrl": "https://www.thehindu.com/news/national/tamil-nadu/tvk-removes-ammk-functionarys-name-from-office-bearers-list-following-criticism-over-erroneous-inclusion/article71861234.ece",
+    "readTime": "Brief · 1 min",
+    "keywords": [
+      "world",
+      "India",
+      "2026-12-27"
+    ],
+    "en": {
+      "title": "TVK removes AMMK functionary’s name from office-bearers’ list following criticism over erroneous inclusion",
+      "summary": "The initial list had also included the name of former DMK MLA from Alandur late C. Shanmugam as joint organiser of the party’s campaign and propaganda wing",
+      "locationDetail": "India",
+      "whyItMatters": "Verified international development tracked by WorldPulse Daily.",
+      "keyFacts": [
+        "The initial list had also included the name of former DMK MLA from Alandur late C. Shanmugam as joint organiser of the party’s campaign and propaganda wing"
+      ],
+      "body": [
+        "The initial list had also included the name of former DMK MLA from Alandur late C. Shanmugam as joint organiser of the party’s campaign and propaganda wing"
+      ]
+    },
+    "hi": {
+      "title": "[English] TVK removes AMMK functionary’s name from office-bearers’ list following criticism over erroneous inclusion",
+      "summary": "हिन्दी अनुवाद जोड़ने के लिए GEMINI_API_KEY सेट करें — मूल सारांश: The initial list had also included the name of former DMK MLA from Alandur late C. Shanmugam as joint organiser of the party’s campaign and propaganda wing",
+      "locationDetail": "भारत",
+      "whyItMatters": "यह ख़बर अभी मूल अंग्रेज़ी स्रोत से ऑटो-अपडेट हुई है।",
+      "keyFacts": [
+        "The initial list had also included the name of former DMK MLA from Alandur late C. Shanmugam as joint organiser of the party’s campaign and propaganda wing"
+      ],
+      "body": [
+        "The initial list had also included the name of former DMK MLA from Alandur late C. Shanmugam as joint organiser of the party’s campaign and propaganda wing"
+      ]
+    }
+  },
+  {
     "id": "boko-haram-kills-56-chad-soldiers-near-niger-border-army-say-2026-12-26",
     "slug": "boko-haram-kills-56-chad-soldiers-near-niger-border-army-say-2026-12-26",
     "date": "2026-12-26",
