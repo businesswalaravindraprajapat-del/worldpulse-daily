@@ -1,5 +1,135 @@
 [
   {
+    "id": "cubans-tell-of-anxiety-and-fears-over-what-could-follow-us-s-2026-12-30",
+    "slug": "cubans-tell-of-anxiety-and-fears-over-what-could-follow-us-s-2026-12-30",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T13:28:24.829Z",
+    "timeIst": "18:58 IST",
+    "category": "world",
+    "tags": [
+      "trending",
+      "world"
+    ],
+    "countryCode": "GLOBAL",
+    "countryLabel": {
+      "en": "Global",
+      "hi": "दुनिया"
+    },
+    "countryFlag": "🌐",
+    "badge": {
+      "en": "Live Auto",
+      "hi": "ऑटो अपडेट"
+    },
+    "featured": true,
+    "translationPending": false,
+    "location": {
+      "en": "Global",
+      "hi": "दुनिया"
+    },
+    "image": "./images/hormuz_maritime_watch.jpg",
+    "imageCaption": {
+      "en": "Representative editorial visual for BBC News report.",
+      "hi": "BBC News की रिपोर्ट के लिए प्रतीकात्मक चित्र।"
+    },
+    "sourceName": "BBC News",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/crx22gw8891wo",
+    "readTime": "Brief · 1 min",
+    "keywords": [
+      "world",
+      "Global",
+      "2026-12-30"
+    ],
+    "en": {
+      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+      "locationDetail": "Global",
+      "whyItMatters": "Verified international development tracked live by WorldPulse Daily.",
+      "keyFacts": [
+        "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next."
+      ],
+      "body": [
+        "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next."
+      ]
+    },
+    "hi": {
+      "title": "क्यूबा के लोग अमेरिकी हमलों के बाद क्या हो सकता है, इस पर चिंता और भय के बारे में बताते हैं",
+      "summary": "हवाना शिपयार्ड पर अमेरिकी हमले ने क्यूबावासियों को अनिश्चित बना दिया है कि आगे क्या होगा।",
+      "locationDetail": "दुनिया",
+      "whyItMatters": "WorldPulse Daily द्वारा लाइव ट्रैक की गई प्रमुख ख़बर।",
+      "keyFacts": [
+        "हवाना शिपयार्ड पर अमेरिकी हमले ने क्यूबावासियों को अनिश्चित बना दिया है कि आगे क्या होगा।"
+      ],
+      "body": [
+        "हवाना शिपयार्ड पर अमेरिकी हमले ने क्यूबावासियों को अनिश्चित बना दिया है कि आगे क्या होगा।"
+      ]
+    }
+  },
+  {
+    "id": "jaleel-flays-iuml-president-for-defending-keralam-cm-for-att-2026-12-30",
+    "slug": "jaleel-flays-iuml-president-for-defending-keralam-cm-for-att-2026-12-30",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T13:28:26.178Z",
+    "timeIst": "18:58 IST",
+    "category": "world",
+    "tags": [
+      "trending",
+      "world"
+    ],
+    "countryCode": "IN",
+    "countryLabel": {
+      "en": "India",
+      "hi": "भारत"
+    },
+    "countryFlag": "🇮🇳",
+    "badge": {
+      "en": "Live Auto",
+      "hi": "ऑटो अपडेट"
+    },
+    "featured": false,
+    "translationPending": false,
+    "location": {
+      "en": "India",
+      "hi": "भारत"
+    },
+    "image": "./images/delhi_fog_airport.jpg",
+    "imageCaption": {
+      "en": "Representative editorial visual for The Hindu report.",
+      "hi": "The Hindu की रिपोर्ट के लिए प्रतीकात्मक चित्र।"
+    },
+    "sourceName": "The Hindu",
+    "sourceUrl": "https://www.thehindu.com/news/national/kerala/jaleel-flays-syed-sadikali-for-defending-keralam-cm-for-attending-wedding-reception-of-right-wing-leader/article71872137.ece",
+    "readTime": "Brief · 1 min",
+    "keywords": [
+      "world",
+      "India",
+      "2026-12-30"
+    ],
+    "en": {
+      "title": "Jaleel flays IUML president for defending Keralam CM for attending wedding reception of right wing leader",
+      "summary": "Jaleel accuses Thangal of defending the Chief Minister despite E. Krishnaraj’s alleged record of anti-Muslim statements",
+      "locationDetail": "India",
+      "whyItMatters": "Verified international development tracked live by WorldPulse Daily.",
+      "keyFacts": [
+        "Jaleel accuses Thangal of defending the Chief Minister despite E. Krishnaraj’s alleged record of anti-Muslim statements"
+      ],
+      "body": [
+        "Jaleel accuses Thangal of defending the Chief Minister despite E. Krishnaraj’s alleged record of anti-Muslim statements"
+      ]
+    },
+    "hi": {
+      "title": "जलील ने दक्षिणपंथी नेता के विवाह समारोह में भाग लेने के लिए केरल के मुख्यमंत्री का बचाव करने के लिए आईयूएमएल अध्यक्ष की आलोचना की",
+      "summary": "जलील ने थंगल पर ई. कृष्णराज के मुस्लिम विरोधी बयानों के कथित रिकॉर्ड के बावजूद मुख्यमंत्री का बचाव करने का आरोप लगाया",
+      "locationDetail": "भारत",
+      "whyItMatters": "WorldPulse Daily द्वारा लाइव ट्रैक की गई प्रमुख ख़बर।",
+      "keyFacts": [
+        "जलील ने थंगल पर ई. कृष्णराज के मुस्लिम विरोधी बयानों के कथित रिकॉर्ड के बावजूद मुख्यमंत्री का बचाव करने का आरोप लगाया"
+      ],
+      "body": [
+        "जलील ने थंगल पर ई. कृष्णराज के मुस्लिम विरोधी बयानों के कथित रिकॉर्ड के बावजूद मुख्यमंत्री का बचाव करने का आरोप लगाया"
+      ]
+    }
+  },
+  {
     "id": "us-defends-attack-on-cuba-after-fierce-criticism-from-china--2026-12-30",
     "slug": "us-defends-attack-on-cuba-after-fierce-criticism-from-china--2026-12-30",
     "date": "2026-12-30",
@@ -20,7 +150,7 @@
       "en": "Live Auto",
       "hi": "ऑटो अपडेट"
     },
-    "featured": true,
+    "featured": false,
     "translationPending": false,
     "location": {
       "en": "Global",
