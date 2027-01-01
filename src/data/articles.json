@@ -1,5 +1,200 @@
 [
   {
+    "id": "ra-l-castro-says-cuba-will-overcome-obstacles-as-trump-says--2027-01-01",
+    "slug": "ra-l-castro-says-cuba-will-overcome-obstacles-as-trump-says--2027-01-01",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T13:26:46.710Z",
+    "timeIst": "18:56 IST",
+    "category": "world",
+    "tags": [
+      "trending",
+      "world"
+    ],
+    "countryCode": "GLOBAL",
+    "countryLabel": {
+      "en": "Global",
+      "hi": "दुनिया"
+    },
+    "countryFlag": "🌐",
+    "badge": {
+      "en": "Live Auto",
+      "hi": "ऑटो अपडेट"
+    },
+    "featured": true,
+    "translationPending": false,
+    "location": {
+      "en": "Global",
+      "hi": "दुनिया"
+    },
+    "image": "./images/hormuz_maritime_watch.jpg",
+    "imageCaption": {
+      "en": "Representative editorial visual for BBC News report.",
+      "hi": "BBC News की रिपोर्ट के लिए प्रतीकात्मक चित्र।"
+    },
+    "sourceName": "BBC News",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
+    "readTime": "Brief · 1 min",
+    "keywords": [
+      "world",
+      "Global",
+      "2027-01-01"
+    ],
+    "en": {
+      "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+      "summary": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+      "locationDetail": "Global",
+      "whyItMatters": "Verified international development tracked live by WorldPulse Daily.",
+      "keyFacts": [
+        "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table."
+      ],
+      "body": [
+        "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table."
+      ]
+    },
+    "hi": {
+      "title": "राउल कास्त्रो का कहना है कि क्यूबा 'बाधाओं पर काबू पा लेगा' क्योंकि ट्रम्प का कहना है कि कास्त्रो देश छोड़ सकते हैं",
+      "summary": "राष्ट्रपति ट्रम्प का कहना है कि उन्हें उम्मीद है कि कास्त्रो परिवार \"क्यूबा छोड़ देगा\" और \"सभी विकल्प\" मेज पर बने रहेंगे।",
+      "locationDetail": "दुनिया",
+      "whyItMatters": "WorldPulse Daily द्वारा लाइव ट्रैक की गई प्रमुख ख़बर।",
+      "keyFacts": [
+        "राष्ट्रपति ट्रम्प का कहना है कि उन्हें उम्मीद है कि कास्त्रो परिवार \"क्यूबा छोड़ देगा\" और \"सभी विकल्प\" मेज पर बने रहेंगे।"
+      ],
+      "body": [
+        "राष्ट्रपति ट्रम्प का कहना है कि उन्हें उम्मीद है कि कास्त्रो परिवार \"क्यूबा छोड़ देगा\" और \"सभी विकल्प\" मेज पर बने रहेंगे।"
+      ]
+    }
+  },
+  {
+    "id": "karnataka-r-ashok-condemns-delay-in-social-security-pensions-2027-01-01",
+    "slug": "karnataka-r-ashok-condemns-delay-in-social-security-pensions-2027-01-01",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T13:26:48.670Z",
+    "timeIst": "18:56 IST",
+    "category": "world",
+    "tags": [
+      "trending",
+      "world"
+    ],
+    "countryCode": "IN",
+    "countryLabel": {
+      "en": "India",
+      "hi": "भारत"
+    },
+    "countryFlag": "🇮🇳",
+    "badge": {
+      "en": "Live Auto",
+      "hi": "ऑटो अपडेट"
+    },
+    "featured": false,
+    "translationPending": false,
+    "location": {
+      "en": "India",
+      "hi": "भारत"
+    },
+    "image": "./images/delhi_fog_airport.jpg",
+    "imageCaption": {
+      "en": "Representative editorial visual for The Hindu report.",
+      "hi": "The Hindu की रिपोर्ट के लिए प्रतीकात्मक चित्र।"
+    },
+    "sourceName": "The Hindu",
+    "sourceUrl": "https://www.thehindu.com/news/national/karnataka/karnataka-r-ashok-condemns-delay-in-social-security-pensions/article71880338.ece",
+    "readTime": "Brief · 1 min",
+    "keywords": [
+      "world",
+      "India",
+      "2027-01-01"
+    ],
+    "en": {
+      "title": "Karnataka: R. Ashok condemns delay in social security pensions",
+      "summary": "Stop hiding behind ‘verification drives’ and bureaucratic excuses, says BJP leader R. Ashok",
+      "locationDetail": "India",
+      "whyItMatters": "Verified international development tracked live by WorldPulse Daily.",
+      "keyFacts": [
+        "Stop hiding behind ‘verification drives’ and bureaucratic excuses, says BJP leader R. Ashok"
+      ],
+      "body": [
+        "Stop hiding behind ‘verification drives’ and bureaucratic excuses, says BJP leader R. Ashok"
+      ]
+    },
+    "hi": {
+      "title": "कर्नाटक: आर. अशोक ने सामाजिक सुरक्षा पेंशन में देरी की निंदा की",
+      "summary": "भाजपा नेता आर. अशोक का कहना है कि 'सत्यापन अभियान' और नौकरशाही बहानों के पीछे छिपना बंद करें",
+      "locationDetail": "भारत",
+      "whyItMatters": "WorldPulse Daily द्वारा लाइव ट्रैक की गई प्रमुख ख़बर।",
+      "keyFacts": [
+        "भाजपा नेता आर. अशोक का कहना है कि 'सत्यापन अभियान' और नौकरशाही बहानों के पीछे छिपना बंद करें"
+      ],
+      "body": [
+        "भाजपा नेता आर. अशोक का कहना है कि 'सत्यापन अभियान' और नौकरशाही बहानों के पीछे छिपना बंद करें"
+      ]
+    }
+  },
+  {
+    "id": "meta-ai-boss-apologises-for-using-slur-and-calling-humans-st-2027-01-01",
+    "slug": "meta-ai-boss-apologises-for-using-slur-and-calling-humans-st-2027-01-01",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T13:26:48.870Z",
+    "timeIst": "18:56 IST",
+    "category": "tech",
+    "tags": [
+      "trending",
+      "tech"
+    ],
+    "countryCode": "GLOBAL",
+    "countryLabel": {
+      "en": "Tech",
+      "hi": "टेक्नोलॉजी"
+    },
+    "countryFlag": "🌐",
+    "badge": {
+      "en": "Live Auto",
+      "hi": "ऑटो अपडेट"
+    },
+    "featured": false,
+    "translationPending": false,
+    "location": {
+      "en": "Tech",
+      "hi": "टेक्नोलॉजी"
+    },
+    "image": "./images/ces_2027_tech_preview.jpg",
+    "imageCaption": {
+      "en": "Representative editorial visual for BBC Tech report.",
+      "hi": "BBC Tech की रिपोर्ट के लिए प्रतीकात्मक चित्र।"
+    },
+    "sourceName": "BBC Tech",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo",
+    "readTime": "Brief · 1 min",
+    "keywords": [
+      "tech",
+      "Tech",
+      "2027-01-01"
+    ],
+    "en": {
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+      "locationDetail": "Tech",
+      "whyItMatters": "Verified international development tracked live by WorldPulse Daily.",
+      "keyFacts": [
+        "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\"."
+      ],
+      "body": [
+        "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\"."
+      ]
+    },
+    "hi": {
+      "title": "मेटा एआई बॉस ने लीक हुए ऑडियो में अपशब्दों का इस्तेमाल करने और इंसानों को 'बेवकूफ' कहने के लिए माफ़ी मांगी है",
+      "summary": "एलेक्जेंडर वांग ने अपनी भाषा के लिए माफ़ी मांगी और कहा कि उनकी टिप्पणियों को \"संदर्भ से बाहर\" लिया गया है।",
+      "locationDetail": "टेक्नोलॉजी",
+      "whyItMatters": "WorldPulse Daily द्वारा लाइव ट्रैक की गई प्रमुख ख़बर।",
+      "keyFacts": [
+        "एलेक्जेंडर वांग ने अपनी भाषा के लिए माफ़ी मांगी और कहा कि उनकी टिप्पणियों को \"संदर्भ से बाहर\" लिया गया है।"
+      ],
+      "body": [
+        "एलेक्जेंडर वांग ने अपनी भाषा के लिए माफ़ी मांगी और कहा कि उनकी टिप्पणियों को \"संदर्भ से बाहर\" लिया गया है।"
+      ]
+    }
+  },
+  {
     "id": "trump-raises-us-auto-tariffs-on-canada-in-trade-war-escalati-2027-01-01",
     "slug": "trump-raises-us-auto-tariffs-on-canada-in-trade-war-escalati-2027-01-01",
     "date": "2027-01-01",
@@ -20,7 +215,7 @@
       "en": "Live Auto",
       "hi": "ऑटो अपडेट"
     },
-    "featured": true,
+    "featured": false,
     "translationPending": false,
     "location": {
       "en": "Global",
