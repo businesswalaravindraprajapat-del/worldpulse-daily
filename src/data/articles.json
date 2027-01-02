@@ -1,5 +1,135 @@
 [
   {
+    "id": "what-we-know-about-us-and-israel-s-latest-strikes-on-iran-2027-01-02",
+    "slug": "what-we-know-about-us-and-israel-s-latest-strikes-on-iran-2027-01-02",
+    "date": "2027-01-02",
+    "publishedAt": "2027-01-02T13:17:52.123Z",
+    "timeIst": "18:47 IST",
+    "category": "world",
+    "tags": [
+      "trending",
+      "world"
+    ],
+    "countryCode": "GLOBAL",
+    "countryLabel": {
+      "en": "Global",
+      "hi": "दुनिया"
+    },
+    "countryFlag": "🌐",
+    "badge": {
+      "en": "Live Auto",
+      "hi": "ऑटो अपडेट"
+    },
+    "featured": true,
+    "translationPending": false,
+    "location": {
+      "en": "Global",
+      "hi": "दुनिया"
+    },
+    "image": "./images/hormuz_maritime_watch.jpg",
+    "imageCaption": {
+      "en": "Representative editorial visual for BBC News report.",
+      "hi": "BBC News की रिपोर्ट के लिए प्रतीकात्मक चित्र।"
+    },
+    "sourceName": "BBC News",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
+    "readTime": "Brief · 1 min",
+    "keywords": [
+      "world",
+      "Global",
+      "2027-01-02"
+    ],
+    "en": {
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "locationDetail": "Global",
+      "whyItMatters": "Verified international development tracked live by WorldPulse Daily.",
+      "keyFacts": [
+        "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition."
+      ],
+      "body": [
+        "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition."
+      ]
+    },
+    "hi": {
+      "title": "हम ईरान पर अमेरिका और इज़राइल के नवीनतम हमलों के बारे में क्या जानते हैं",
+      "summary": "अमेरिका का कहना है कि उसने ईरान पर 'मदर ऑफ ऑल बम' गिराया, जो उनका सबसे शक्तिशाली गैर-परमाणु हथियार बताया गया।",
+      "locationDetail": "दुनिया",
+      "whyItMatters": "WorldPulse Daily द्वारा लाइव ट्रैक की गई प्रमुख ख़बर।",
+      "keyFacts": [
+        "अमेरिका का कहना है कि उसने ईरान पर 'मदर ऑफ ऑल बम' गिराया, जो उनका सबसे शक्तिशाली गैर-परमाणु हथियार बताया गया।"
+      ],
+      "body": [
+        "अमेरिका का कहना है कि उसने ईरान पर 'मदर ऑफ ऑल बम' गिराया, जो उनका सबसे शक्तिशाली गैर-परमाणु हथियार बताया गया।"
+      ]
+    }
+  },
+  {
+    "id": "mekedatu-project-tamil-nadu-minister-condemns-karnataka-gove-2027-01-02",
+    "slug": "mekedatu-project-tamil-nadu-minister-condemns-karnataka-gove-2027-01-02",
+    "date": "2027-01-02",
+    "publishedAt": "2027-01-02T13:17:54.080Z",
+    "timeIst": "18:47 IST",
+    "category": "world",
+    "tags": [
+      "trending",
+      "world"
+    ],
+    "countryCode": "IN",
+    "countryLabel": {
+      "en": "India",
+      "hi": "भारत"
+    },
+    "countryFlag": "🇮🇳",
+    "badge": {
+      "en": "Live Auto",
+      "hi": "ऑटो अपडेट"
+    },
+    "featured": false,
+    "translationPending": false,
+    "location": {
+      "en": "India",
+      "hi": "भारत"
+    },
+    "image": "./images/delhi_fog_airport.jpg",
+    "imageCaption": {
+      "en": "Representative editorial visual for The Hindu report.",
+      "hi": "The Hindu की रिपोर्ट के लिए प्रतीकात्मक चित्र।"
+    },
+    "sourceName": "The Hindu",
+    "sourceUrl": "https://www.thehindu.com/news/national/tamil-nadu/mekedatu-project-tamil-nadu-minister-condemns-karnataka-governments-permission-for-exploratory-drilling/article71883226.ece",
+    "readTime": "Brief · 1 min",
+    "keywords": [
+      "world",
+      "India",
+      "2027-01-02"
+    ],
+    "en": {
+      "title": "Mekedatu project: Tamil Nadu Minister condemns Karnataka government’s permission for exploratory drilling",
+      "summary": "Tamil Nadu would not compromise on its rights under any circumstances and would continue to pursue its legal battle against such actions with utmost urgency and intensity, State’s Water Resources Minister N. Anand said",
+      "locationDetail": "India",
+      "whyItMatters": "Verified international development tracked live by WorldPulse Daily.",
+      "keyFacts": [
+        "Tamil Nadu would not compromise on its rights under any circumstances and would continue to pursue its legal battle against such actions with utmost urgency and intensity, State’s Water Resources Minister N. Anand said"
+      ],
+      "body": [
+        "Tamil Nadu would not compromise on its rights under any circumstances and would continue to pursue its legal battle against such actions with utmost urgency and intensity, State’s Water Resources Minister N. Anand said"
+      ]
+    },
+    "hi": {
+      "title": "मेकेदातु परियोजना: तमिलनाडु के मंत्री ने खोजपूर्ण ड्रिलिंग के लिए कर्नाटक सरकार की अनुमति की निंदा की",
+      "summary": "राज्य के जल संसाधन मंत्री एन. आनंद ने कहा कि तमिलनाडु किसी भी परिस्थिति में अपने अधिकारों से समझौता नहीं करेगा और इस तरह के कार्यों के खिलाफ अपनी कानूनी लड़ाई पूरी तत्परता और तीव्रता के साथ जारी रखेगा।",
+      "locationDetail": "भारत",
+      "whyItMatters": "WorldPulse Daily द्वारा लाइव ट्रैक की गई प्रमुख ख़बर।",
+      "keyFacts": [
+        "राज्य के जल संसाधन मंत्री एन. आनंद ने कहा कि तमिलनाडु किसी भी परिस्थिति में अपने अधिकारों से समझौता नहीं करेगा और इस तरह के कार्यों के खिलाफ अपनी कानूनी लड़ाई पूरी तत्परता और तीव्रता के साथ जारी रखेगा।"
+      ],
+      "body": [
+        "राज्य के जल संसाधन मंत्री एन. आनंद ने कहा कि तमिलनाडु किसी भी परिस्थिति में अपने अधिकारों से समझौता नहीं करेगा और इस तरह के कार्यों के खिलाफ अपनी कानूनी लड़ाई पूरी तत्परता और तीव्रता के साथ जारी रखेगा।"
+      ]
+    }
+  },
+  {
     "id": "kashmir-villagers-tell-bbc-they-dug-for-avalanche-survivors--2027-01-02",
     "slug": "kashmir-villagers-tell-bbc-they-dug-for-avalanche-survivors--2027-01-02",
     "date": "2027-01-02",
@@ -20,7 +150,7 @@
       "en": "Live Auto",
       "hi": "ऑटो अपडेट"
     },
-    "featured": true,
+    "featured": false,
     "translationPending": false,
     "location": {
       "en": "Global",
