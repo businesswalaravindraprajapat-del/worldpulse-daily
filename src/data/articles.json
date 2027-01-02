@@ -1,5 +1,135 @@
 [
   {
+    "id": "kashmir-villagers-tell-bbc-they-dug-for-avalanche-survivors--2027-01-02",
+    "slug": "kashmir-villagers-tell-bbc-they-dug-for-avalanche-survivors--2027-01-02",
+    "date": "2027-01-02",
+    "publishedAt": "2027-01-02T03:11:21.454Z",
+    "timeIst": "08:41 IST",
+    "category": "world",
+    "tags": [
+      "trending",
+      "world"
+    ],
+    "countryCode": "GLOBAL",
+    "countryLabel": {
+      "en": "Global",
+      "hi": "दुनिया"
+    },
+    "countryFlag": "🌐",
+    "badge": {
+      "en": "Live Auto",
+      "hi": "ऑटो अपडेट"
+    },
+    "featured": true,
+    "translationPending": false,
+    "location": {
+      "en": "Global",
+      "hi": "दुनिया"
+    },
+    "image": "./images/hormuz_maritime_watch.jpg",
+    "imageCaption": {
+      "en": "Representative editorial visual for BBC News report.",
+      "hi": "BBC News की रिपोर्ट के लिए प्रतीकात्मक चित्र।"
+    },
+    "sourceName": "BBC News",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o",
+    "readTime": "Brief · 1 min",
+    "keywords": [
+      "world",
+      "Global",
+      "2027-01-02"
+    ],
+    "en": {
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "locationDetail": "Global",
+      "whyItMatters": "Verified international development tracked live by WorldPulse Daily.",
+      "keyFacts": [
+        "Local people were left to search for survivors on their own as mobile networks were down and roads blocked."
+      ],
+      "body": [
+        "Local people were left to search for survivors on their own as mobile networks were down and roads blocked."
+      ]
+    },
+    "hi": {
+      "title": "कश्मीर के ग्रामीणों ने बीबीसी को बताया कि उन्होंने हिमस्खलन से बचे लोगों के लिए कई दिनों तक खुदाई की",
+      "summary": "मोबाइल नेटवर्क बंद होने और सड़कें अवरुद्ध होने के कारण स्थानीय लोगों को अकेले ही जीवित बचे लोगों की तलाश करनी पड़ी।",
+      "locationDetail": "दुनिया",
+      "whyItMatters": "WorldPulse Daily द्वारा लाइव ट्रैक की गई प्रमुख ख़बर।",
+      "keyFacts": [
+        "मोबाइल नेटवर्क बंद होने और सड़कें अवरुद्ध होने के कारण स्थानीय लोगों को अकेले ही जीवित बचे लोगों की तलाश करनी पड़ी।"
+      ],
+      "body": [
+        "मोबाइल नेटवर्क बंद होने और सड़कें अवरुद्ध होने के कारण स्थानीय लोगों को अकेले ही जीवित बचे लोगों की तलाश करनी पड़ी।"
+      ]
+    }
+  },
+  {
+    "id": "acb-to-use-ai-to-track-assets-held-by-benamis-of-corrupt-off-2027-01-02",
+    "slug": "acb-to-use-ai-to-track-assets-held-by-benamis-of-corrupt-off-2027-01-02",
+    "date": "2027-01-02",
+    "publishedAt": "2027-01-02T03:11:21.660Z",
+    "timeIst": "08:41 IST",
+    "category": "world",
+    "tags": [
+      "trending",
+      "world"
+    ],
+    "countryCode": "IN",
+    "countryLabel": {
+      "en": "India",
+      "hi": "भारत"
+    },
+    "countryFlag": "🇮🇳",
+    "badge": {
+      "en": "Live Auto",
+      "hi": "ऑटो अपडेट"
+    },
+    "featured": false,
+    "translationPending": false,
+    "location": {
+      "en": "India",
+      "hi": "भारत"
+    },
+    "image": "./images/delhi_fog_airport.jpg",
+    "imageCaption": {
+      "en": "Representative editorial visual for The Hindu report.",
+      "hi": "The Hindu की रिपोर्ट के लिए प्रतीकात्मक चित्र।"
+    },
+    "sourceName": "The Hindu",
+    "sourceUrl": "https://www.thehindu.com/news/national/andhra-pradesh/acb-to-use-ai-to-track-assets-held-by-benamis-of-corrupt-officials-dg/article71880360.ece",
+    "readTime": "Brief · 1 min",
+    "keywords": [
+      "world",
+      "India",
+      "2027-01-02"
+    ],
+    "en": {
+      "title": "ACB to use AI to track assets held by benamis of corrupt officials: DG",
+      "summary": "Conviction rate rose to 51.6% in 2026; assets worth ₹54.10 crore unearthed in 17 DA cases, says Atul Singh",
+      "locationDetail": "India",
+      "whyItMatters": "Verified international development tracked live by WorldPulse Daily.",
+      "keyFacts": [
+        "Conviction rate rose to 51.6% in 2026; assets worth ₹54.10 crore unearthed in 17 DA cases, says Atul Singh"
+      ],
+      "body": [
+        "Conviction rate rose to 51.6% in 2026; assets worth ₹54.10 crore unearthed in 17 DA cases, says Atul Singh"
+      ]
+    },
+    "hi": {
+      "title": "भ्रष्ट अधिकारियों की बेनामी संपत्ति का पता लगाने के लिए एसीबी एआई का इस्तेमाल करेगी: महानिदेशक",
+      "summary": "2026 में दोषसिद्धि दर बढ़कर 51.6% हो गई; अतुल सिंह का कहना है कि 17 डीए मामलों में ₹54.10 करोड़ की संपत्ति का खुलासा हुआ",
+      "locationDetail": "भारत",
+      "whyItMatters": "WorldPulse Daily द्वारा लाइव ट्रैक की गई प्रमुख ख़बर।",
+      "keyFacts": [
+        "2026 में दोषसिद्धि दर बढ़कर 51.6% हो गई; अतुल सिंह का कहना है कि 17 डीए मामलों में ₹54.10 करोड़ की संपत्ति का खुलासा हुआ"
+      ],
+      "body": [
+        "2026 में दोषसिद्धि दर बढ़कर 51.6% हो गई; अतुल सिंह का कहना है कि 17 डीए मामलों में ₹54.10 करोड़ की संपत्ति का खुलासा हुआ"
+      ]
+    }
+  },
+  {
     "id": "ra-l-castro-says-cuba-will-overcome-obstacles-as-trump-says--2027-01-01",
     "slug": "ra-l-castro-says-cuba-will-overcome-obstacles-as-trump-says--2027-01-01",
     "date": "2027-01-01",
@@ -20,7 +150,7 @@
       "en": "Live Auto",
       "hi": "ऑटो अपडेट"
     },
-    "featured": true,
+    "featured": false,
     "translationPending": false,
     "location": {
       "en": "Global",
